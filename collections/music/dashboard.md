@@ -1,6 +1,6 @@
 # Music subreddit collection dashboard
 
-_Refreshed 2026-08-10 12:29 UTC from MongoDB, `progress.md`, and `data/raw/`._
+_Refreshed 2026-08-10 13:06 UTC from MongoDB, `progress.md`, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux job refreshes this file after every successful load.
 

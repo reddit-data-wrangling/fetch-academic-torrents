@@ -1,6 +1,6 @@
 # Movies subreddit collection dashboard
 
-_Refreshed 2026-08-10 12:29 UTC from MongoDB, the reviewed movies catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
+_Refreshed 2026-08-10 13:06 UTC from MongoDB, the reviewed movies catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The shared tmux worker refreshes this file at every fetch, validation, and load transition.
 

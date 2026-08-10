@@ -107,6 +107,12 @@ warning. Verify the intended inputs and destination before loading.
 - `fetch_archived_torrents.py` retrieves the two withdrawn torrent descriptors
   and optionally their archived HTML detail pages. It never starts a payload
   download.
+- `fetch_huggingface_archive.py` downloads a bounded month selection or an
+  explicitly requested whole archive from the HTTP mirror. It pins the remote
+  revision, resumes `.part` files, verifies SHA-256, and writes atomic progress
+  JSON.
+- `monitor_huggingface_fetch.py` reads that progress JSON without contacting
+  Hugging Face and can watch an active transfer.
 - `torrent_fetch.py` uses the archived descriptor for selective access to the
   withdrawn per-subreddit torrent. It does not support the full-history
   torrent's month-partitioned layout.
@@ -131,6 +137,13 @@ handles but raw-file QA should report.
 
 Use a separate scratch directory for bounded `--after`/`--before` experiments.
 Do not let a partial-range cursor masquerade as full-history progress.
+
+Hugging Face full-corpus files use `data/archive/{comments,submissions}/` by
+default. Preserve `.part` files for HTTP resume and do not rename one to `.zst`
+without the downloader's size and SHA-256 checks. The adjacent
+`.huggingface-fetch-progress.json` is replaced atomically and is safe for the
+monitor to read while downloads are active. A complete archive is about 3.8 TB
+and requires an explicit `--all` selection.
 
 The fetch cursor advances by `created_utc`. Pages with more same-second records
 than the API returns can be skipped by the current tie-handling logic. Do not
@@ -158,7 +171,8 @@ the full-history, subreddit-partitioned torrent used by `torrent_fetch.py` was
 withdrawn and had no peers. Its metadata is now retrieved from a verified
 Wayback capture, but a successful metadata download or `--dry-run` does not
 prove data availability. Revalidate external sources before documenting or
-starting a large acquisition.
+starting a large acquisition. The README also records a tested Hugging Face
+HTTP mirror; pin and verify its manifest rather than assuming it is permanent.
 
 ## Documentation maintenance
 

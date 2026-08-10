@@ -96,8 +96,16 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual(len(selected), 2)
 
     def test_parse_requires_explicit_selection(self) -> None:
-        with self.assertRaises(SystemExit):
-            fetch.parse_args([])
+        with patch.object(sys, "stderr", io.StringIO()):
+            with self.assertRaises(SystemExit):
+                fetch.parse_args([])
+
+    def test_revision_is_resolved_to_immutable_commit(self) -> None:
+        commit = "7e715923f43af9ddb10529ab6e7db00048d90c07"
+        response = FakeResponse(json.dumps({"sha": commit}).encode(), 200, {})
+        with patch.object(fetch.urllib.request, "urlopen", return_value=response):
+            resolved = fetch.resolve_revision("owner/repo", "main", 1)
+        self.assertEqual(resolved, commit)
 
 
 class DownloadTests(unittest.TestCase):

@@ -1,6 +1,6 @@
 # Reddit collection monitor
 
-_Refreshed 2026-08-10 12:29 UTC from collection files and `data/raw/`._
+_Refreshed 2026-08-10 13:06 UTC from collection files and `data/raw/`._
 
 > Open this file with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`).
 

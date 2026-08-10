@@ -246,7 +246,7 @@ idempotent.
 | `smoke_load_to_mongo.py` | Local filesystem only | Preview records or observed schema |
 | `inventory_raw.py` | Local filesystem; writes inventory | Record local raw holdings |
 | `fetch_archived_torrents.py` | Wayback Machine; writes metadata | Retrieve and verify both withdrawn torrent descriptors |
-| `fetch_huggingface_archive.py` | Hugging Face; writes raw monthly files and progress state | Resumably fetch the HTTP mirror by month or range |
+| `fetch_huggingface_archive.py` | Hugging Face; writes raw monthly files and progress state | Fetch the HTTP mirror by month or range with resume support |
 | `monitor_huggingface_fetch.py` | Local progress JSON only | Report or watch an archive HTTP download |
 | `collect.py load` | MongoDB | Load all reviewed targets |
 | `load_to_mongo.py` | MongoDB | Load one or more named subreddits |
@@ -372,12 +372,11 @@ Archive access recovers torrent metadata, not swarm availability. If the
 trackers and DHT report no peers, neither command can recover the underlying
 multi-terabyte payload from the HTML or `.torrent` file alone.
 
-The repository currently implements per-subreddit acquisition through the
-Arctic Shift API. Recent monthly torrents contain whole-month `RC_YYYY-MM.zst`
-and `RS_YYYY-MM.zst` files for all subreddits. This repository does not yet
-implement downloading or filtering those monthly files. The selective
-`torrent_fetch.py` only understands the withdrawn, subreddit-partitioned
-torrent; it does not filter the full-history torrent's monthly files.
+The repository implements per-subreddit acquisition through the Arctic Shift
+API and whole-month `RC_YYYY-MM.zst` / `RS_YYYY-MM.zst` acquisition through the
+Hugging Face HTTP mirror. It does not yet filter those full-corpus monthly
+files into per-subreddit captures. The selective `torrent_fetch.py` only
+understands the withdrawn, subreddit-partitioned torrent.
 
 ## Data format and storage
 
@@ -401,6 +400,12 @@ data/
     <subreddit>_submissions.cursor
   torrent/
     <infohash>.torrent
+  archive/
+    .huggingface-fetch-progress.json
+    comments/
+      RC_YYYY-MM.zst
+    submissions/
+      RS_YYYY-MM.zst
 ```
 
 Parquet normalization, structured QA artefacts, and monthly-torrent filtering
@@ -448,7 +453,7 @@ material. Before collecting, analysing, or redistributing it:
 
 ## Roadmap
 
-- Download and filter recent monthly full-corpus torrents.
+- Filter downloaded monthly full-corpus files into per-subreddit captures.
 - Normalize raw NDJSON into a documented Parquet schema.
 - Emit machine-readable QA reports rather than console-only summaries.
 - Add automated tests, formatting, and JSON Schema validation.

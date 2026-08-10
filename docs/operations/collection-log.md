@@ -253,3 +253,35 @@ into MongoDB `:27019`, database `reddit`.
 
 The refreshed music dashboard reports the awards-and-charts extension as 2/2
 complete. The acquired total is 61,942 records across four validated captures.
+
+## 2026-08-10 — full-corpus HTTP recovery path verified
+
+Rechecked both withdrawn 2005-06→2025-12 torrents from their Wayback-retained
+descriptors. The full-history descriptor (`3d426c…`) verifies at 488 files and
+3,804,096,351,995 bytes; the subreddit-organised descriptor (`3e3f64…`)
+verifies at 79,955 files and 3,965,777,405,390 bytes. Actual bounded BitTorrent
+tests transferred zero bytes: Academic Torrents reported both info hashes as
+unregistered, tracker scrapes returned no entries, and DHT/OpenTrackr found no
+peers during two- and three-minute windows. The tests selected two r/wikipedia
+files from the subreddit-organised torrent and the single 17.7 KB
+`RS_2005-06.zst` file from the full-history torrent, so neither result was
+caused by attempting the entire payload.
+
+A public
+[Hugging Face mirror](https://huggingface.co/datasets/Avni2110/pushshift-reddit/tree/main/original_dump)
+was then enumerated and tested. It exposes all 488 expected monthly paths: 241
+comment files (`RC_2005-12.zst`→`RC_2025-12.zst`) and 247 submission files
+(`RS_2005-06.zst`→`RS_2025-12.zst`), totalling 3,797,698,097,266 bytes. A real
+HTTP fetch of `RS_2005-06.zst` produced 17,742 bytes, matched published SHA-256
+`a757d4c6929de8b0e4bdfdd997d64d01eff1973539f53b55a23294ccaa81fb80`,
+decompressed successfully, and contained 103 records. Its SHA-1 also matched
+the independently hosted Internet Archive copy.
+
+The Hugging Face path set matches the withdrawn full-history manifest, but 42
+files from 2024-04 through 2025-12 have different compressed sizes; the mirror
+is about 6.4 GB smaller overall. Treat it as a coverage-equivalent source, not
+a byte-identical reconstruction. Added `fetch_huggingface_archive.py` for
+commit-pinned, resumable, SHA-256-verified month/range downloads and
+`monitor_huggingface_fetch.py` for atomic JSON progress monitoring. A full
+download remains opt-in via `--all`; no archive-scale transfer was started in
+this session.

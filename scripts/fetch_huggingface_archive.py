@@ -134,6 +134,26 @@ def _next_link(header: str | None) -> str | None:
     return None
 
 
+def resolve_revision(repo_id: str, revision: str, timeout: float) -> str:
+    repo = urllib.parse.quote(repo_id, safe="/")
+    rev = urllib.parse.quote(revision, safe="")
+    url = f"https://huggingface.co/api/datasets/{repo}/revision/{rev}"
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            value = json.load(response)
+    except (OSError, urllib.error.URLError, json.JSONDecodeError) as exc:
+        raise DownloadError(
+            f"could not resolve Hugging Face revision {revision!r}: {exc}"
+        ) from exc
+    commit = str(value.get("sha", "")) if isinstance(value, dict) else ""
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise DownloadError(
+            f"Hugging Face returned an invalid commit for revision {revision!r}"
+        )
+    return commit
+
+
 def fetch_inventory_kind(
     kind: str,
     repo_id: str,
@@ -212,11 +232,12 @@ def fetch_inventory(
     revision: str,
     timeout: float,
 ) -> tuple[list[ArchiveFile], str | None]:
+    resolved_revision = resolve_revision(repo_id, revision, timeout)
     files: list[ArchiveFile] = []
     resolved: set[str] = set()
     for kind in kinds:
         kind_files, commit = fetch_inventory_kind(
-            kind, repo_id, revision, timeout
+            kind, repo_id, resolved_revision, timeout
         )
         files.extend(kind_files)
         if commit:
@@ -225,9 +246,11 @@ def fetch_inventory(
         raise DownloadError(
             "Hugging Face inventories resolved to different repository commits"
         )
-    return sorted(files, key=lambda item: (item.month, item.kind)), next(
-        iter(resolved), None
-    )
+    if resolved and resolved != {resolved_revision}:
+        raise DownloadError(
+            "Hugging Face inventory did not match the resolved repository commit"
+        )
+    return sorted(files, key=lambda item: (item.month, item.kind)), resolved_revision
 
 
 def select_files(
@@ -738,6 +761,7 @@ def main(argv: list[str] | None = None) -> int:
     output_lock = threading.Lock()
     stop_event = threading.Event()
     failures: list[tuple[ArchiveFile, BaseException]] = []
+    download_revision = resolved_revision or args.revision
 
     def notice(message: str) -> None:
         with output_lock:
@@ -749,7 +773,7 @@ def main(argv: list[str] | None = None) -> int:
             item,
             outdir,
             repo_id=args.repo_id,
-            revision=args.revision,
+            revision=download_revision,
             timeout=args.timeout,
             retries=args.retries,
             verify_existing=args.verify_existing,
