@@ -1,16 +1,18 @@
 # Reddit collection monitor
 
-_Refreshed 2026-08-07 13:45 UTC from collection files and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from collection files and `data/raw/`._
 
 > Open this file with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`).
 
 ## Overview
 
-| Themes | Theme/subreddit rows | Unique subreddits | Complete | Active | Partial | Pending | Raw data |
+| Themes | Theme/subreddit rows | Unique subreddits | Complete rows | Active rows | Partial rows | Pending rows | Raw `.zst` on disk |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10 | 708 | 687 | 361 | 2 | 0 | 345 | 56.3 GiB |
+| 10 | 609 | 590 | 504 | 0 | 0 | 105 | 66.9 GiB |
 
-**Overall coverage:** `██████████░░░░░░░░░░` 51%
+**Overall workflow-stage score:** `█████████████████░░░` 83%
+
+Status totals count theme/subreddit rows, so a subreddit tracked by two themes is counted in both; **Unique subreddits** is deduplicated. The workflow-stage score is the unweighted mean of each row's reported progress, not the share of expected records acquired. Raw size covers every matching file currently in `data/raw/`.
 
 ## Progress by theme
 
@@ -19,10 +21,10 @@ _Refreshed 2026-08-07 13:45 UTC from collection files and `data/raw/`._
 | Beer | `active` | `████████████` 100% | 32 | 0 | 0 | 0 |
 | Comics | `active` | `████████████` 100% | 36 | 0 | 0 | 0 |
 | Linux | `active` | `████████████` 100% | 99 | 0 | 0 | 0 |
-| Movies | `active` | `████████████` 98% | 41 | 1 | 0 | 0 |
-| Music | `active` | `████████████` 100% | 130 | 0 | 0 | 0 |
-| Open-source software | `active` | `██░░░░░░░░░░` 17% | 20 | 1 | 0 | 99 |
-| Science fiction | `planning` | `░░░░░░░░░░░░` 1% | 2 | 0 | 0 | 162 |
+| Movies | `active` | `████████████` 100% | 42 | 0 | 0 | 0 |
+| Music | `active` | `████████████` 96% | 125 | 0 | 0 | 5 |
+| Open-source software | `active` | `████████████` 100% | 120 | 0 | 0 | 0 |
+| Science fiction | `active` | `█████████░░░` 75% | 49 | 0 | 0 | 16 |
 | Tabletop games | `planning` | `░░░░░░░░░░░░` 0% | 0 | 0 | 0 | 65 |
 | TV series | `planning` | `░░░░░░░░░░░░` 0% | 0 | 0 | 0 | 1 |
 | Wikipedia | `planning` | `█░░░░░░░░░░░` 5% | 1 | 0 | 0 | 18 |
@@ -235,7 +237,7 @@ _21 discovery candidates are outside the active reviewed scope and are not count
 </details>
 
 <details>
-<summary><strong>Movies</strong> — 41/42 complete · 98%</summary>
+<summary><strong>Movies</strong> — 42/42 complete · 100%</summary>
 
 _Reviewed 42-subreddit stratified pilot; shared low-priority comics/movies worker loads both record kinds into MongoDB on port 27019._
 
@@ -243,7 +245,7 @@ _127 discovery candidates are outside the active reviewed scope and are not coun
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
-| `r/movies` | General discussion, criticism, and recommendations | 🟠 Fetching | `██░░░░░░` 25% | 6.5 GiB |
+| `r/movies` | General discussion, criticism, and recommendations | 🟢 Complete | `████████` 100% | 7.1 GiB |
 | `r/Cinema` | General discussion, criticism, and recommendations | 🟢 Complete | `████████` 100% | 261 MiB |
 | `r/TrueFilm` | General discussion, criticism, and recommendations | 🟢 Complete | `████████` 100% | 251 MiB |
 | `r/flicks` | General discussion, criticism, and recommendations | 🟢 Complete | `████████` 100% | 145 MiB |
@@ -289,7 +291,7 @@ _127 discovery candidates are outside the active reviewed scope and are not coun
 </details>
 
 <details>
-<summary><strong>Music</strong> — 130/130 complete · 100%</summary>
+<summary><strong>Music</strong> — 125/130 complete · 96%</summary>
 
 _Historical 130-subreddit programme resumed smallest-first in tmux; raw captures load into MongoDB on port 27019._
 
@@ -341,16 +343,16 @@ _2 discovery candidates are outside the active reviewed scope and are not counte
 | `r/ifyoulikeblank` | discovery | 🟢 Complete | `████████` 100% | 218 MiB |
 | `r/fantanoforever` | discussion | 🟢 Complete | `████████` 100% | 363 MiB |
 | `r/synthwave` | electronic | 🟢 Complete | `████████` 100% | 7 MiB |
-| `r/housemusic` | electronic | 🟢 Complete | `████████` 100% | 13 MiB |
-| `r/IDM` | electronic | 🟢 Complete | `████████` 100% | 22 MiB |
+| `r/housemusic` | electronic | ⚪ Pending | `░░░░░░░░` 0% | 13 MiB |
+| `r/IDM` | electronic | ⚪ Pending | `░░░░░░░░` 0% | 22 MiB |
 | `r/realdubstep` | electronic | 🟢 Complete | `████████` 100% | 41 MiB |
 | `r/psytrance` | electronic | 🟢 Complete | `████████` 100% | 46 MiB |
 | `r/ambientmusic` | electronic | 🟢 Complete | `████████` 100% | 54 MiB |
 | `r/futurebeats` | electronic | 🟢 Complete | `████████` 100% | 58 MiB |
 | `r/outrun` | electronic | 🟢 Complete | `████████` 100% | 65 MiB |
-| `r/techno` | electronic | 🟢 Complete | `████████` 100% | 122 MiB |
-| `r/dnb` | electronic | 🟢 Complete | `████████` 100% | 151 MiB |
-| `r/edm` | electronic | 🟢 Complete | `████████` 100% | 290 MiB |
+| `r/techno` | electronic | ⚪ Pending | `░░░░░░░░` 0% | 122 MiB |
+| `r/dnb` | electronic | ⚪ Pending | `░░░░░░░░` 0% | 151 MiB |
+| `r/edm` | electronic | ⚪ Pending | `░░░░░░░░` 0% | 290 MiB |
 | `r/sampling` | sampling | 🟢 Complete | `████████` 100% | 1 MiB |
 | `r/Samplehunters` | sampling | 🟢 Complete | `████████` 100% | 6 MiB |
 | `r/soundcloud` | platform | 🟢 Complete | `████████` 100% | 80 MiB |
@@ -431,7 +433,7 @@ _2 discovery candidates are outside the active reviewed scope and are not counte
 </details>
 
 <details>
-<summary><strong>Open-source software</strong> — 20/120 complete · 17%</summary>
+<summary><strong>Open-source software</strong> — 120/120 complete · 100%</summary>
 
 _Verified-community census of 120 subreddits; low-priority acquisition loads into MongoDB on port 27017 and yields to the comics/movies fetcher._
 
@@ -443,218 +445,186 @@ _10 discovery candidates are outside the active reviewed scope and are not count
 | `r/foss` | Open-source and free-software movements | 🟢 Complete | `████████` 100% | 6 MiB |
 | `r/freesoftware` | Open-source and free-software movements | 🟢 Complete | `████████` 100% | 9 MiB |
 | `r/gnu` | Open-source and free-software movements | 🟢 Complete | `████████` 100% | 2 MiB |
-| `r/StallmanWasRight` | Open-source and free-software movements | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/StallmanWasRight` | Open-source and free-software movements | 🟢 Complete | `████████` 100% | 25 MiB |
 | `r/linux` | Open-source and free-software movements | 🟢 Complete | `████████` 100% | — |
-| `r/git` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/github` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/gitlab` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/coolgithubprojects` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tinycode` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/programming` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/learnprogramming` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/devops` | Contribution, collaboration, governance, and documentation | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/git` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 30 MiB |
+| `r/github` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 39 MiB |
+| `r/gitlab` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/coolgithubprojects` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 18 MiB |
+| `r/tinycode` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/programming` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 1.2 GiB |
+| `r/learnprogramming` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 866 MiB |
+| `r/devops` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 153 MiB |
 | `r/selfhosted` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 332 MiB |
 | `r/homelab` | Contribution, collaboration, governance, and documentation | 🟢 Complete | `████████` 100% | 635 MiB |
-| `r/apache` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/eclipse` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/firefox` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/apache` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 3 MiB |
+| `r/eclipse` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/firefox` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 227 MiB |
 | `r/kde` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 106 MiB |
 | `r/gnome` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 51 MiB |
-| `r/blender` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/libreoffice` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/godot` | Foundations and flagship projects | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/blender` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 733 MiB |
+| `r/libreoffice` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 16 MiB |
+| `r/godot` | Foundations and flagship projects | 🟢 Complete | `████████` 100% | 359 MiB |
 | `r/rust` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | — |
-| `r/golang` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Python` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/javascript` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/node` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/cpp` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/C_Programming` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/java` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/swift` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Zig` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/haskell` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ocaml` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/elixir` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/erlang` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/lua` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ruby` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PHP` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Julia` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Rlanguage` | Programming languages and runtimes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/reactjs` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/vuejs` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/angular` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/sveltejs` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/nextjs` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/laravel` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/django` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/flask` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/FastAPI` | Web frameworks and application platforms | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PostgreSQL` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/mysql` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/sqlite` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/redis` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/mongodb` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Clickhouse` | Databases and data systems | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/golang` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 148 MiB |
+| `r/Python` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 247 MiB |
+| `r/javascript` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 156 MiB |
+| `r/node` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 91 MiB |
+| `r/cpp` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 141 MiB |
+| `r/C_Programming` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 106 MiB |
+| `r/java` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 99 MiB |
+| `r/swift` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 61 MiB |
+| `r/Zig` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 9 MiB |
+| `r/haskell` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 91 MiB |
+| `r/ocaml` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/elixir` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 15 MiB |
+| `r/erlang` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/lua` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 12 MiB |
+| `r/ruby` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 47 MiB |
+| `r/PHP` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 121 MiB |
+| `r/Julia` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 8 MiB |
+| `r/Rlanguage` | Programming languages and runtimes | 🟢 Complete | `████████` 100% | 17 MiB |
+| `r/reactjs` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 162 MiB |
+| `r/vuejs` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 41 MiB |
+| `r/angular` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 16 MiB |
+| `r/sveltejs` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 28 MiB |
+| `r/nextjs` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 63 MiB |
+| `r/laravel` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 46 MiB |
+| `r/django` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 70 MiB |
+| `r/flask` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 22 MiB |
+| `r/FastAPI` | Web frameworks and application platforms | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/PostgreSQL` | Databases and data systems | 🟢 Complete | `████████` 100% | 22 MiB |
+| `r/mysql` | Databases and data systems | 🟢 Complete | `████████` 100% | 15 MiB |
+| `r/sqlite` | Databases and data systems | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/redis` | Databases and data systems | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/mongodb` | Databases and data systems | 🟢 Complete | `████████` 100% | 9 MiB |
+| `r/Clickhouse` | Databases and data systems | 🟢 Complete | `████████` 100% | 781 KiB |
 | `r/docker` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 58 MiB |
 | `r/podman` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 3 MiB |
 | `r/kubernetes` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 69 MiB |
-| `r/Terraform` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/opentofu` | Infrastructure, automation, and observability | 🟠 Fetching | `██░░░░░░` 25% | — |
-| `r/ansible` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Puppet` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PrometheusMonitoring` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/grafana` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/OpenTelemetry` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Traefik` | Infrastructure, automation, and observability | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/vim` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/neovim` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/emacs` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/vscode` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/HelixEditor` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ZedEditor` | Editors and developer environments | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/OnlyOffice` | Office, notes, and productivity | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/joplinapp` | Office, notes, and productivity | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/logseq` | Office, notes, and productivity | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/krita` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/GIMP` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Inkscape` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/kdenlive` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/obs` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ffmpeg` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/audacity` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Ardour` | Graphics, video, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/Terraform` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 22 MiB |
+| `r/opentofu` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 90 KiB |
+| `r/ansible` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 23 MiB |
+| `r/Puppet` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/PrometheusMonitoring` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 3 MiB |
+| `r/grafana` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/OpenTelemetry` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 701 KiB |
+| `r/Traefik` | Infrastructure, automation, and observability | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/vim` | Editors and developer environments | 🟢 Complete | `████████` 100% | 64 MiB |
+| `r/neovim` | Editors and developer environments | 🟢 Complete | `████████` 100% | 83 MiB |
+| `r/emacs` | Editors and developer environments | 🟢 Complete | `████████` 100% | 93 MiB |
+| `r/vscode` | Editors and developer environments | 🟢 Complete | `████████` 100% | 37 MiB |
+| `r/HelixEditor` | Editors and developer environments | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/ZedEditor` | Editors and developer environments | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/OnlyOffice` | Office, notes, and productivity | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/joplinapp` | Office, notes, and productivity | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/logseq` | Office, notes, and productivity | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/krita` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 72 MiB |
+| `r/GIMP` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 26 MiB |
+| `r/Inkscape` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 15 MiB |
+| `r/kdenlive` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 6 MiB |
+| `r/obs` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 73 MiB |
+| `r/ffmpeg` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 18 MiB |
+| `r/audacity` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 8 MiB |
+| `r/Ardour` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 491 KiB |
 | `r/pipewire` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 643 KiB |
 | `r/linuxaudio` | Graphics, video, and audio | 🟢 Complete | `████████` 100% | 15 MiB |
-| `r/brave_browser` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/LibreWolf` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Floorp` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Bitwarden` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/KeePass` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/signal` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TOR` | Browsers and privacy tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/NextCloud` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/immich` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Paperlessngx` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Gitea` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/forgejo` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/vaultwarden` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/homeassistant` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Syncthing` | Self-hosted applications and services | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/brave_browser` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 51 MiB |
+| `r/LibreWolf` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/Floorp` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/Bitwarden` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 49 MiB |
+| `r/KeePass` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/signal` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 35 MiB |
+| `r/TOR` | Browsers and privacy tools | 🟢 Complete | `████████` 100% | 45 MiB |
+| `r/NextCloud` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 24 MiB |
+| `r/immich` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 21 MiB |
+| `r/Paperlessngx` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/Gitea` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 378 KiB |
+| `r/forgejo` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 162 KiB |
+| `r/vaultwarden` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 1 MiB |
+| `r/homeassistant` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 350 MiB |
+| `r/Syncthing` | Self-hosted applications and services | 🟢 Complete | `████████` 100% | 4 MiB |
 | `r/Proxmox` | Virtualization, containers, and networking projects | 🟢 Complete | `████████` 100% | 81 MiB |
-| `r/qemu_kvm` | Virtualization, containers, and networking projects | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/qemu_kvm` | Virtualization, containers, and networking projects | 🟢 Complete | `████████` 100% | 3 MiB |
 | `r/LXC` | Virtualization, containers, and networking projects | 🟢 Complete | `████████` 100% | 514 KiB |
-| `r/opnsense` | Virtualization, containers, and networking projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PFSENSE` | Virtualization, containers, and networking projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/pytorch` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tensorflow` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/JAX` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/LocalLLaMA` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ollama` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/huggingface` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Vllm` | Open machine learning and scientific computing | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/opnsense` | Virtualization, containers, and networking projects | 🟢 Complete | `████████` 100% | 21 MiB |
+| `r/PFSENSE` | Virtualization, containers, and networking projects | 🟢 Complete | `████████` 100% | 75 MiB |
+| `r/pytorch` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/tensorflow` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/JAX` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 642 KiB |
+| `r/LocalLLaMA` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 340 MiB |
+| `r/ollama` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 20 MiB |
+| `r/huggingface` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 2 MiB |
+| `r/Vllm` | Open machine learning and scientific computing | 🟢 Complete | `████████` 100% | 708 KiB |
 | `r/NixOS` | Package managers and reproducible systems | 🟢 Complete | `████████` 100% | 36 MiB |
-| `r/chocolatey` | Package managers and reproducible systems | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/chocolatey` | Package managers and reproducible systems | 🟢 Complete | `████████` 100% | 914 KiB |
 | `r/opensourcegames` | Open-source gaming | 🟢 Complete | `████████` 100% | 3 MiB |
 | `r/linux_gaming` | Open-source gaming | 🟢 Complete | `████████` 100% | 401 MiB |
-| `r/homebrew` | Adjacent package-manager comparator | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/homebrew` | Adjacent package-manager comparator | 🟢 Complete | `████████` 100% | 7 MiB |
 
 </details>
 
 <details>
-<summary><strong>Science fiction</strong> — 2/164 complete · 1%</summary>
+<summary><strong>Science fiction</strong> — 49/65 complete · 75%</summary>
 
-_Cross-media science-fiction catalogue; discovery and selection are not complete._
+_Reviewed 65-subreddit stratified cross-media panel; acquisition runs smallest-first._
+
+_99 discovery candidates are outside the active reviewed scope and are not counted as pending._
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
 | `r/scifi` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/sciencefiction` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/printSF` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/sciencefiction` | General discussion and criticism | 🟢 Complete | `████████` 100% | 109 MiB |
+| `r/printSF` | General discussion and criticism | 🟢 Complete | `████████` 100% | 171 MiB |
 | `r/AskScienceFiction` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/speculativefiction` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ScienceFictionBooks` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ScienceFictionMovies` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SciFiTV` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Fantasy` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/scifiwriting` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/ScienceFictionBooks` | General discussion and criticism | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/ScienceFictionMovies` | General discussion and criticism | 🟢 Complete | `████████` 100% | 205 KiB |
+| `r/SciFiTV` | General discussion and criticism | 🟢 Complete | `████████` 100% | 3 MiB |
+| `r/scifiwriting` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 87 MiB |
 | `r/worldbuilding` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WorldbuildingAdvice` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/mapmaking` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/conlangs` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SpeculativeEvolution` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginaryTechnology` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginaryFuturism` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BookPublishing` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/publishing` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PubTips` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/selfpublish` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Cyberpunk` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PostCyberpunk` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/solarpunk` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/spaceopera` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/HardScienceFiction` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/dystopia` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/postapocalyptic` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/AlternateHistory` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TimeTravel` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/RetroFuturism` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Biopunk` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/steampunk` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WeirdLit` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/horrorlit` | Subgenres and movements | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SciFiArt` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginarySciFi` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginaryStarscapes` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginaryLeviathans` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ImaginaryNetwork` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/comicbooks` | Visual media, comics, games, and audio | 🟢 Complete | `████████` 100% | 981 MiB |
-| `r/graphicnovels` | Visual media, comics, games, and audio | 🟢 Complete | `████████` 100% | 89 MiB |
-| `r/SciFi_Games` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/audiodrama` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/audible` | Visual media, comics, games, and audio | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Futurology` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/transhumanism` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/space` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SpaceXLounge` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/nasa` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/IsaacArthur` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Astronomy` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/technology` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ArtificialInteligence` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/artificial` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/singularity` | Science, technology, space, and futures | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/scificollecting` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SciFiModels` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/sciencefictionconventions` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BookCollecting` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/cosplay` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/pulp` | Culture, collecting, and events | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/dune` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/bladerunner` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/alien` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/predator` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TheExpanse` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/SpeculativeEvolution` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 86 MiB |
+| `r/ImaginaryTechnology` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 21 MiB |
+| `r/ImaginaryFuturism` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/Cyberpunk` | Subgenres and movements | 🟢 Complete | `████████` 100% | 216 MiB |
+| `r/PostCyberpunk` | Subgenres and movements | 🟢 Complete | `████████` 100% | 77 KiB |
+| `r/solarpunk` | Subgenres and movements | 🟢 Complete | `████████` 100% | 74 MiB |
+| `r/spaceopera` | Subgenres and movements | 🟢 Complete | `████████` 100% | 425 KiB |
+| `r/dystopia` | Subgenres and movements | 🟢 Complete | `████████` 100% | 8 MiB |
+| `r/postapocalyptic` | Subgenres and movements | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/AlternateHistory` | Subgenres and movements | 🟢 Complete | `████████` 100% | 196 MiB |
+| `r/TimeTravel` | Subgenres and movements | 🟢 Complete | `████████` 100% | 43 MiB |
+| `r/RetroFuturism` | Subgenres and movements | 🟢 Complete | `████████` 100% | 61 MiB |
+| `r/steampunk` | Subgenres and movements | 🟢 Complete | `████████` 100% | 22 MiB |
+| `r/SciFiArt` | Art, collecting, and genre culture | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/ImaginaryStarscapes` | Art, collecting, and genre culture | 🟢 Complete | `████████` 100% | 4 MiB |
+| `r/ImaginaryLeviathans` | Art, collecting, and genre culture | 🟢 Complete | `████████` 100% | 12 MiB |
+| `r/transhumanism` | Science, technology, space, and futures | 🟢 Complete | `████████` 100% | 45 MiB |
+| `r/IsaacArthur` | Science, technology, space, and futures | 🟢 Complete | `████████` 100% | 69 MiB |
+| `r/SciFiModels` | Art, collecting, and genre culture | 🟢 Complete | `████████` 100% | 10 MiB |
+| `r/pulp` | Art, collecting, and genre culture | 🟢 Complete | `████████` 100% | 3 MiB |
+| `r/dune` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 186 MiB |
+| `r/bladerunner` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 43 MiB |
+| `r/alien` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 25 MiB |
+| `r/predator` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 49 MiB |
+| `r/TheExpanse` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 209 MiB |
 | `r/Stargate` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BSG` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/babylon5` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/farscape` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/BSG` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 46 MiB |
+| `r/babylon5` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 67 MiB |
+| `r/farscape` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 12 MiB |
 | `r/doctorwho` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/RedDwarf` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/firefly` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/fringe` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/FoundationTV` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SiloSeries` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/severanceTVshow` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ForAllMankindTV` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/12Monkeys` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/alteredcarbon` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/RedDwarf` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 36 MiB |
+| `r/firefly` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 56 MiB |
+| `r/fringe` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 23 MiB |
+| `r/FoundationTV` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 32 MiB |
+| `r/SiloSeries` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 37 MiB |
+| `r/severanceTVshow` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 16 MiB |
+| `r/ForAllMankindTV` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 46 MiB |
+| `r/12Monkeys` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 8 MiB |
+| `r/alteredcarbon` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 11 MiB |
 | `r/westworld` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
 | `r/Gundam` | Science-fiction anime | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/evangelion` | Science-fiction anime | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Ghost_in_the_Shell` | Science-fiction anime | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ghostintheshell` | Science-fiction anime | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/evangelion` | Science-fiction anime | 🟢 Complete | `████████` 100% | 228 MiB |
+| `r/Ghost_in_the_Shell` | Science-fiction anime | 🟢 Complete | `████████` 100% | 31 MiB |
 | `r/masseffect` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
 | `r/halo` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
 | `r/DestinyTheGame` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
@@ -663,76 +633,11 @@ _Cross-media science-fiction catalogue; discovery and selection are not complete
 | `r/Stellaris` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
 | `r/RimWorld` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
 | `r/StarWars` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsCantina` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/MawInstallation` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsEU` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsLeaks` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarsspeculation` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/andor` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsAndor` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TheMandalorianTV` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/RogueOne` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsAhsoka` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsKenobi` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TheCloneWars` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarsrebels` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/thebadbatch` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BookOfBobaFett` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsSkeletonCrew` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SkeletonCrew` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TheAcolyte` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsVisions` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Highrepublic` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarsbooks` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarscomics` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarsgames` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWarsBattlefront` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SWGalaxyOfHeroes` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/lightsabers` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarscollecting` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarscosplay` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starwarsmemes` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PrequelMemes` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/SequelMemes` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/OTMemes` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/EmpireDidNothingWrong` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/MawInstallation` | Star Wars ecosystem | 🟢 Complete | `████████` 100% | 171 MiB |
+| `r/StarWarsEU` | Star Wars ecosystem | 🟢 Complete | `████████` 100% | 166 MiB |
 | `r/startrek` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Star_Trek` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DaystromInstitute` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekCantina` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ShittyDaystrom` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Treknobabble` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tos` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TheOriginalSeries` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TNG` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DeepSpaceNine` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/voyager` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekEnterprise` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekDiscovery` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekpicard` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/LowerDecks` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekProdigy` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StrangeNewWorlds` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startreksnw` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/starfleetacademy` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Section31` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekMovies` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekBooks` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekComics` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekonline` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/sto` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekfleetcommand` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekTimelines` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekbridgecrew` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekadventures` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekStarships` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekModels` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekuniforms` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarTrekCollecting` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TrekMemes` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/startrekmemes` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/trekkies` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/risa` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/DaystromInstitute` | Star Trek ecosystem | 🟢 Complete | `████████` 100% | 208 MiB |
+| `r/Treknobabble` | Star Trek ecosystem | 🟢 Complete | `████████` 100% | 13 MiB |
 
 </details>
 

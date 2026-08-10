@@ -1,6 +1,6 @@
 # Comics subreddit collection dashboard
 
-_Refreshed 2026-08-07 13:45 UTC from MongoDB, the reviewed comics catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from MongoDB, the reviewed comics catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The shared tmux worker refreshes this file at every fetch, validation, and load transition.
 
@@ -12,7 +12,7 @@ _Refreshed 2026-08-07 13:45 UTC from MongoDB, the reviewed comics catalogue, `ta
 
 **MongoDB completion:** `████████████████████████` 100%
 
-- shared worker: `fetching` — movies `r/movies` (78/78)
+- shared worker: `complete`
 - tmux session: `reddit_comics_movies`
 - runtime log: `data/logs/comics-movies-collection.log`
 - destination: MongoDB `localhost:27019`, database `reddit`

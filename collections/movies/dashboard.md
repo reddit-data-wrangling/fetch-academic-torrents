@@ -1,6 +1,6 @@
 # Movies subreddit collection dashboard
 
-_Refreshed 2026-08-07 13:45 UTC from MongoDB, the reviewed movies catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from MongoDB, the reviewed movies catalogue, `targets.txt`, shared-worker state, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The shared tmux worker refreshes this file at every fetch, validation, and load transition.
 
@@ -8,11 +8,11 @@ _Refreshed 2026-08-07 13:45 UTC from MongoDB, the reviewed movies catalogue, `ta
 
 | Panel | Complete | Active | Partial raw | Remaining | Expected records | Raw data | Workflow |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 42 | 41 | 1 | 0 | 1 | 135,994,073 | 14.3 GiB | `active` |
+| 42 | 42 | 0 | 0 | 0 | 135,994,073 | 15.0 GiB | `active` |
 
-**MongoDB completion:** `████████████████████████` 98%
+**MongoDB completion:** `████████████████████████` 100%
 
-- shared worker: `fetching` — movies `r/movies` (78/78)
+- shared worker: `complete`
 - tmux session: `reddit_comics_movies`
 - runtime log: `data/logs/comics-movies-collection.log`
 - destination: MongoDB `localhost:27019`, database `reddit`
@@ -27,13 +27,13 @@ The shared queue may interleave targets from the other collection.
 
 | # | Subreddit | Stratum | Status | Expected records | Existing raw |
 | ---: | --- | --- | --- | ---: | ---: |
-| 1 | `r/movies` | General discussion, criticism, and recommendations | 🟠 Fetching | 70,561,597 | 2/2 files |
+| — | Queue complete | — | — | — | — |
 
 ## Progress by stratum
 
 | Stratum | Complete | Tracked | Progress | Expected records | Raw data |
 | --- | ---: | ---: | --- | ---: | ---: |
-| General discussion, criticism, and recommendations | 6 | 7 | `█████████░` 86% | 88,085,743 | 8.4 GiB |
+| General discussion, criticism, and recommendations | 7 | 7 | `██████████` 100% | 88,085,743 | 9.1 GiB |
 | Genre and form | 8 | 8 | `██████████` 100% | 17,194,024 | 2.0 GiB |
 | Home viewing, physical media, and preservation | 6 | 6 | `██████████` 100% | 8,091,783 | 1.0 GiB |
 | Industry, exhibition, awards, and festivals | 5 | 5 | `██████████` 100% | 10,565,600 | 1.2 GiB |
@@ -56,11 +56,11 @@ The acquisition panel contains 42 reviewed communities; 127 catalogue candidates
 Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 
 <details>
-<summary><strong>General discussion, criticism, and recommendations</strong> — 6/7 complete</summary>
+<summary><strong>General discussion, criticism, and recommendations</strong> — 7/7 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/movies` | 🟠 Fetching | 70,561,597 | 2/2 | 6.5 GiB |
+| `r/movies` | 🟢 Complete | 70,561,597 | 2/2 | 7.1 GiB |
 | `r/TrueFilm` | 🟢 Complete | 1,207,670 | 2/2 | 251 MiB |
 | `r/flicks` | 🟢 Complete | 1,126,292 | 2/2 | 145 MiB |
 | `r/Cinema` | 🟢 Complete | 2,372,617 | 2/2 | 261 MiB |

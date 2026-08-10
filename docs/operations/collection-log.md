@@ -207,3 +207,49 @@ refreshed after each community, and all 64 panel files are validated again at
 the end. Beer API requests use `--yield-to-parent-command
 resume_music_collection.py`, so the active music fetcher always has priority.
 Runtime output is retained at `data/logs/beer-collection.log`.
+
+## 2026-08-08 — science-fiction panel launched
+
+The project owner requested collection of science-fiction-related communities.
+The 164-row catalogue was reviewed into a 65-community cross-media panel:
+general discussion and criticism; writing and worldbuilding; subgenres; art,
+collecting, and genre culture; a narrow futures stratum; major literary and
+screen universes; anime; games; and compact Star Wars and Star Trek ecosystem
+samples. All targets are Arctic Shift-verified. The 2026-07-30 catalogue
+snapshot estimates 9,923,043 submissions plus 164,654,084 comments
+(174,577,127 records).
+
+Generic science/technology communities and broad fantasy, publishing, audio,
+comics, cosplay, and collecting communities were excluded because
+science-fiction discourse is not central enough to their populations. Missing
+and restricted candidates and most granular Star Wars/Star Trek offshoots also
+remain outside the reviewed allowlist.
+
+Preflight found 485 GB free for raw captures and 320 GB free on the MongoDB
+volume. MongoDB `:27019`, database `reddit`, held 36,660,389 submissions and
+392,446,611 comments in approximately 146.6 GB of collection storage plus
+15.4 GB of indexes, so the panel fits the destination with substantial
+headroom. Acquisition runs smallest-first in tmux session
+`reddit_scifi_collection`, retains raw captures in `data/raw/`, and loads each
+decoded subreddit into `mongodb://localhost:27019/reddit` before advancing.
+Runtime output is retained at `data/logs/scifi-collection.log`.
+
+The first target, `r/PostCyberpunk`, completed end-to-end with 106 submissions
+and 85 comments fetched, decoded, and loaded. The supervisor then advanced to
+`r/ScienceFictionMovies`, confirming the detached queue is operating normally.
+
+## 2026-08-08 — music awards-and-charts extension collected
+
+The project owner selected the previously verified `r/billboard` and
+`r/grammys` candidates as a two-community extension to the historical
+130-subreddit music programme. Full-history Arctic Shift captures were retained
+in `data/raw/`, stream-scanned into the music inventory, and loaded idempotently
+into MongoDB `:27019`, database `reddit`.
+
+| Subreddit | Submissions | Comments | Raw files | Mongo status |
+| --- | ---: | ---: | ---: | --- |
+| `r/billboard` | 789 | 1,772 | 2/2 | present in both collections |
+| `r/grammys` | 2,657 | 56,724 | 2/2 | present in both collections |
+
+The refreshed music dashboard reports the awards-and-charts extension as 2/2
+complete. The acquired total is 61,942 records across four validated captures.

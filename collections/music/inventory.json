@@ -7,10 +7,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1435670436,
+        "last_created_utc": 1785480835
       },
-      "records": null,
+      "records": 938455,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/AppleMusic_comments.zst",
         "bytes": 108308044
@@ -31,10 +31,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1434962899,
+        "last_created_utc": 1785477430
       },
-      "records": null,
+      "records": 115169,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/AppleMusic_submissions.zst",
         "bytes": 36407195
@@ -55,10 +55,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1219358185,
+        "last_created_utc": 1785516300
       },
-      "records": null,
+      "records": 2342606,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/audioengineering_comments.zst",
         "bytes": 346626678
@@ -79,10 +79,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1219358095,
+        "last_created_utc": 1785512317
       },
-      "records": null,
+      "records": 199410,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/audioengineering_submissions.zst",
         "bytes": 49864639
@@ -103,10 +103,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1317100018,
+        "last_created_utc": 1785368180
       },
-      "records": null,
+      "records": 149679,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/BandCamp_comments.zst",
         "bytes": 17485388
@@ -127,13 +127,61 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1317091381,
+        "last_created_utc": 1785356533
       },
-      "records": null,
+      "records": 43206,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/BandCamp_submissions.zst",
         "bytes": 18598033
+      },
+      "mongo": {
+        "uri": "mongodb://localhost:27019",
+        "database": "reddit",
+        "collection": "submissions"
+      },
+      "qa": {
+        "status": "not_run"
+      },
+      "acquired_at": "",
+      "notes": ""
+    },
+    {
+      "subreddit": "billboard",
+      "kind": "comments",
+      "source": "Arctic Shift",
+      "time_range": {
+        "first_created_utc": 1255652542,
+        "last_created_utc": 1786156401
+      },
+      "records": 1772,
+      "raw": {
+        "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/billboard_comments.zst",
+        "bytes": 241238
+      },
+      "mongo": {
+        "uri": "mongodb://localhost:27019",
+        "database": "reddit",
+        "collection": "comments"
+      },
+      "qa": {
+        "status": "not_run"
+      },
+      "acquired_at": "",
+      "notes": ""
+    },
+    {
+      "subreddit": "billboard",
+      "kind": "submissions",
+      "source": "Arctic Shift",
+      "time_range": {
+        "first_created_utc": 1249040763,
+        "last_created_utc": 1786108272
+      },
+      "records": 789,
+      "raw": {
+        "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/billboard_submissions.zst",
+        "bytes": 306163
       },
       "mongo": {
         "uri": "mongodb://localhost:27019",
@@ -151,10 +199,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1346717472,
+        "last_created_utc": 1785488178
       },
-      "records": null,
+      "records": 1171129,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Cd_collectors_comments.zst",
         "bytes": 127247822
@@ -175,10 +223,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1346688381,
+        "last_created_utc": 1785484039
       },
-      "records": null,
+      "records": 109489,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Cd_collectors_submissions.zst",
         "bytes": 65309841
@@ -199,10 +247,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1589909273,
+        "last_created_utc": 1785355588
       },
-      "records": null,
+      "records": 63174,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/DistroKidHelpDesk_comments.zst",
         "bytes": 7403194
@@ -223,10 +271,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1589727684,
+        "last_created_utc": 1785364729
       },
-      "records": null,
+      "records": 15761,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/DistroKidHelpDesk_submissions.zst",
         "bytes": 3683646
@@ -247,10 +295,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1295406005,
+        "last_created_utc": 1785511980
       },
-      "records": null,
+      "records": 2259061,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/edmproduction_comments.zst",
         "bytes": 282345270
@@ -271,13 +319,61 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1295405436,
+        "last_created_utc": 1785506255
       },
-      "records": null,
+      "records": 203117,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/edmproduction_submissions.zst",
         "bytes": 48862010
+      },
+      "mongo": {
+        "uri": "mongodb://localhost:27019",
+        "database": "reddit",
+        "collection": "submissions"
+      },
+      "qa": {
+        "status": "not_run"
+      },
+      "acquired_at": "",
+      "notes": ""
+    },
+    {
+      "subreddit": "grammys",
+      "kind": "comments",
+      "source": "Arctic Shift",
+      "time_range": {
+        "first_created_utc": 1455512049,
+        "last_created_utc": 1786226622
+      },
+      "records": 56724,
+      "raw": {
+        "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/grammys_comments.zst",
+        "bytes": 6842694
+      },
+      "mongo": {
+        "uri": "mongodb://localhost:27019",
+        "database": "reddit",
+        "collection": "comments"
+      },
+      "qa": {
+        "status": "not_run"
+      },
+      "acquired_at": "",
+      "notes": ""
+    },
+    {
+      "subreddit": "grammys",
+      "kind": "submissions",
+      "source": "Arctic Shift",
+      "time_range": {
+        "first_created_utc": 1423506615,
+        "last_created_utc": 1786199673
+      },
+      "records": 2657,
+      "raw": {
+        "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/grammys_submissions.zst",
+        "bytes": 999018
       },
       "mongo": {
         "uri": "mongodb://localhost:27019",
@@ -295,10 +391,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1387901522,
+        "last_created_utc": 1785415157
       },
-      "records": null,
+      "records": 4121204,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/indieheads_comments.zst",
         "bytes": 450568581
@@ -319,10 +415,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1387900913,
+        "last_created_utc": 1785410126
       },
-      "records": null,
+      "records": 349033,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/indieheads_submissions.zst",
         "bytes": 120294063
@@ -343,10 +439,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1321834459,
+        "last_created_utc": 1785379228
       },
-      "records": null,
+      "records": 1120385,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/LetsTalkMusic_comments.zst",
         "bytes": 194737009
@@ -367,10 +463,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1321833330,
+        "last_created_utc": 1785375625
       },
-      "records": null,
+      "records": 61903,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/LetsTalkMusic_submissions.zst",
         "bytes": 21878222
@@ -391,10 +487,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1241588789,
+        "last_created_utc": 1785404956
       },
-      "records": null,
+      "records": 1970239,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/listentothis_comments.zst",
         "bytes": 212782835
@@ -415,10 +511,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1241583058,
+        "last_created_utc": 1785404955
       },
-      "records": null,
+      "records": 1333477,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/listentothis_submissions.zst",
         "bytes": 305320449
@@ -439,10 +535,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1313449923,
+        "last_created_utc": 1785525214
       },
-      "records": null,
+      "records": 2759385,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/makinghiphop_comments.zst",
         "bytes": 290076205
@@ -463,10 +559,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1313449502,
+        "last_created_utc": 1785519990
       },
-      "records": null,
+      "records": 188258,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/makinghiphop_submissions.zst",
         "bytes": 41037373
@@ -487,10 +583,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1201402841,
+        "last_created_utc": 1785780791
       },
-      "records": null,
+      "records": 23721234,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Music_comments.zst",
         "bytes": 2428883335
@@ -511,10 +607,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1201240651,
+        "last_created_utc": 1785766523
       },
-      "records": null,
+      "records": 4471357,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Music_submissions.zst",
         "bytes": 1011037995
@@ -535,10 +631,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1365100212,
+        "last_created_utc": 1785366076
       },
-      "records": null,
+      "records": 40714,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicbusiness_comments.zst",
         "bytes": 6468405
@@ -559,10 +655,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1319991116,
+        "last_created_utc": 1785362989
       },
-      "records": null,
+      "records": 11467,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicbusiness_submissions.zst",
         "bytes": 4102519
@@ -583,10 +679,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1647065430,
+        "last_created_utc": 1785365101
       },
-      "records": null,
+      "records": 14504,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicDistribution_comments.zst",
         "bytes": 1945550
@@ -607,10 +703,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1488162490,
+        "last_created_utc": 1785364828
       },
-      "records": null,
+      "records": 1976,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicDistribution_submissions.zst",
         "bytes": 741287
@@ -631,10 +727,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1297113714,
+        "last_created_utc": 1785367423
       },
-      "records": null,
+      "records": 121888,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicindustry_comments.zst",
         "bytes": 19120677
@@ -655,10 +751,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1295809336,
+        "last_created_utc": 1785366483
       },
-      "records": null,
+      "records": 16787,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicindustry_submissions.zst",
         "bytes": 6336881
@@ -679,10 +775,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1424712748,
+        "last_created_utc": 1784562114
       },
-      "records": null,
+      "records": 69,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musiclaw_comments.zst",
         "bytes": 16899
@@ -703,10 +799,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1424692416,
+        "last_created_utc": 1695756068
       },
-      "records": null,
+      "records": 92,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musiclaw_submissions.zst",
         "bytes": 40845
@@ -727,10 +823,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1360769668,
+        "last_created_utc": 1785368491
       },
-      "records": null,
+      "records": 213696,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicmarketing_comments.zst",
         "bytes": 30093487
@@ -751,10 +847,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1349105005,
+        "last_created_utc": 1785367883
       },
-      "records": null,
+      "records": 27982,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicmarketing_submissions.zst",
         "bytes": 10054852
@@ -775,10 +871,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1344709788,
+        "last_created_utc": 1785383053
       },
-      "records": null,
+      "records": 1229349,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicproduction_comments.zst",
         "bytes": 154285599
@@ -799,10 +895,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1263474534,
+        "last_created_utc": 1785380573
       },
-      "records": null,
+      "records": 226151,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicproduction_submissions.zst",
         "bytes": 58380221
@@ -823,10 +919,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1305814372,
+        "last_created_utc": 1785369583
       },
-      "records": null,
+      "records": 581746,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicPromotion_comments.zst",
         "bytes": 47216654
@@ -847,10 +943,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1305775623,
+        "last_created_utc": 1785364567
       },
-      "records": null,
+      "records": 178738,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicPromotion_submissions.zst",
         "bytes": 65992031
@@ -871,10 +967,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1453994948,
+        "last_created_utc": 1784871507
       },
-      "records": null,
+      "records": 628,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicpublishing_comments.zst",
         "bytes": 109942
@@ -895,10 +991,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1429807127,
+        "last_created_utc": 1784665543
       },
-      "records": null,
+      "records": 331,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicpublishing_submissions.zst",
         "bytes": 125655
@@ -919,10 +1015,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1484850450,
+        "last_created_utc": 1785519602
       },
-      "records": null,
+      "records": 2808967,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicRecommendations_comments.zst",
         "bytes": 272551292
@@ -943,10 +1039,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1363817066,
+        "last_created_utc": 1785513952
       },
-      "records": null,
+      "records": 66587,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/MusicRecommendations_submissions.zst",
         "bytes": 18834270
@@ -967,10 +1063,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1343165750,
+        "last_created_utc": 1785425837
       },
-      "records": null,
+      "records": 5619620,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicsuggestions_comments.zst",
         "bytes": 524173126
@@ -991,10 +1087,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1343160242,
+        "last_created_utc": 1785414110
       },
-      "records": null,
+      "records": 220255,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/musicsuggestions_submissions.zst",
         "bytes": 72715584
@@ -1015,10 +1111,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1440282603,
+        "last_created_utc": 1785719189
       },
-      "records": null,
+      "records": 7280496,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/popheads_comments.zst",
         "bytes": 853428137
@@ -1039,10 +1135,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1440282422,
+        "last_created_utc": 1785709679
       },
-      "records": null,
+      "records": 300136,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/popheads_submissions.zst",
         "bytes": 105489209
@@ -1063,10 +1159,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1506929716,
+        "last_created_utc": 1785347382
       },
-      "records": null,
+      "records": 7227,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/recordlabels_comments.zst",
         "bytes": 921712
@@ -1087,10 +1183,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1343697518,
+        "last_created_utc": 1785283876
       },
-      "records": null,
+      "records": 1638,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/recordlabels_submissions.zst",
         "bytes": 713290
@@ -1111,10 +1207,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1569531352,
+        "last_created_utc": 1760528443
       },
-      "records": null,
+      "records": 38,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/SellingBeats_comments.zst",
         "bytes": 6440
@@ -1135,10 +1231,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1568318299,
+        "last_created_utc": 1587421413
       },
-      "records": null,
+      "records": 57,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/SellingBeats_submissions.zst",
         "bytes": 20123
@@ -1159,10 +1255,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1322540071,
+        "last_created_utc": 1785378751
       },
-      "records": null,
+      "records": 875747,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Songwriting_comments.zst",
         "bytes": 120611353
@@ -1183,10 +1279,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1215839340,
+        "last_created_utc": 1785375081
       },
-      "records": null,
+      "records": 124046,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/Songwriting_submissions.zst",
         "bytes": 47860137
@@ -1207,10 +1303,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1487262729,
+        "last_created_utc": 1785338737
       },
-      "records": null,
+      "records": 9044,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/SoundCloudMusic_comments.zst",
         "bytes": 797714
@@ -1231,10 +1327,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1451897243,
+        "last_created_utc": 1785360845
       },
-      "records": null,
+      "records": 16829,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/SoundCloudMusic_submissions.zst",
         "bytes": 6044971
@@ -1255,10 +1351,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1226989152,
+        "last_created_utc": 1785504064
       },
-      "records": null,
+      "records": 1687616,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/spotify_comments.zst",
         "bytes": 166674712
@@ -1279,10 +1375,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1226407930,
+        "last_created_utc": 1785502242
       },
-      "records": null,
+      "records": 508968,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/spotify_submissions.zst",
         "bytes": 131067283
@@ -1303,10 +1399,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1635211896,
+        "last_created_utc": 1785248617
       },
-      "records": null,
+      "records": 3997,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/synclicensing_comments.zst",
         "bytes": 614297
@@ -1327,10 +1423,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1630432585,
+        "last_created_utc": 1785219685
       },
-      "records": null,
+      "records": 569,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/synclicensing_submissions.zst",
         "bytes": 243693
@@ -1351,10 +1447,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1427761242,
+        "last_created_utc": 1785448150
       },
-      "records": null,
+      "records": 240123,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/TIdaL_comments.zst",
         "bytes": 30429497
@@ -1375,10 +1471,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1427712244,
+        "last_created_utc": 1785433124
       },
-      "records": null,
+      "records": 24229,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/TIdaL_submissions.zst",
         "bytes": 7916068
@@ -1399,10 +1495,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1293549055,
+        "last_created_utc": 1785352693
       },
-      "records": null,
+      "records": 32624,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/TouringMusicians_comments.zst",
         "bytes": 4882864
@@ -1423,10 +1519,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1293548839,
+        "last_created_utc": 1785333862
       },
-      "records": null,
+      "records": 4952,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/TouringMusicians_submissions.zst",
         "bytes": 1819538
@@ -1447,10 +1543,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1581373642,
+        "last_created_utc": 1785185742
       },
-      "records": null,
+      "records": 12944,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/UnitedMasters_comments.zst",
         "bytes": 1079773
@@ -1471,10 +1567,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1565555123,
+        "last_created_utc": 1785330481
       },
-      "records": null,
+      "records": 3714,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/UnitedMasters_submissions.zst",
         "bytes": 1201457
@@ -1495,10 +1591,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1226806595,
+        "last_created_utc": 1785708701
       },
-      "records": null,
+      "records": 5694569,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/vinyl_comments.zst",
         "bytes": 635755743
@@ -1519,10 +1615,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1203465996,
+        "last_created_utc": 1785703143
       },
-      "records": null,
+      "records": 492996,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/vinyl_submissions.zst",
         "bytes": 181394289
@@ -1543,10 +1639,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1220988774,
+        "last_created_utc": 1785375602
       },
-      "records": null,
+      "records": 3341329,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/WeAreTheMusicMakers_comments.zst",
         "bytes": 437080082
@@ -1567,10 +1663,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1220986137,
+        "last_created_utc": 1785370128
       },
-      "records": null,
+      "records": 403665,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/WeAreTheMusicMakers_submissions.zst",
         "bytes": 106946044
@@ -1591,10 +1687,10 @@
       "kind": "comments",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1324226003,
+        "last_created_utc": 1785464426
       },
-      "records": null,
+      "records": 364032,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/YoutubeMusic_comments.zst",
         "bytes": 43790575
@@ -1615,10 +1711,10 @@
       "kind": "submissions",
       "source": "Arctic Shift",
       "time_range": {
-        "first_created_utc": null,
-        "last_created_utc": null
+        "first_created_utc": 1317848613,
+        "last_created_utc": 1785445854
       },
-      "records": null,
+      "records": 52486,
       "raw": {
         "path": "/home/simone/githubRepos/fetch-academic-torrents/data/raw/YoutubeMusic_submissions.zst",
         "bytes": 15820823

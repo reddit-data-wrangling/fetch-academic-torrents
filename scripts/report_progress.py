@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import tomllib
 from collections import Counter
 from datetime import datetime, timezone
@@ -18,6 +19,7 @@ COLLECTIONS_DIR = ROOT / "collections"
 MUSIC_DIR = COLLECTIONS_DIR / "music"
 LINUX_DIR = COLLECTIONS_DIR / "linux"
 BEER_DIR = COLLECTIONS_DIR / "beer"
+SCIFI_DIR = COLLECTIONS_DIR / "sci-fi"
 COMICS_DIR = COLLECTIONS_DIR / "comics"
 MOVIES_DIR = COLLECTIONS_DIR / "movies"
 OSS_DIR = COLLECTIONS_DIR / "oss"
@@ -26,7 +28,11 @@ COMICS_MOVIES_STATE = ROOT / "data" / "logs" / "comics-movies-state.json"
 OSS_STATE = ROOT / "data" / "logs" / "oss-state.json"
 DEFAULT_OUTPUT = ROOT / "COLLECTION_PROGRESS.md"
 DEFAULT_COMICS_MOVIES_OUTPUT = ROOT / "COMICS_MOVIES_PROGRESS.md"
-MONGO_COMPLETE_CACHE: dict[tuple[str, str], set[str]] = {}
+MONGO_COMPLETE_CACHE: dict[tuple[str, str, tuple[str, ...]], set[str]] = {}
+
+
+class MongoCompletionUnavailable(RuntimeError):
+    """Raised when Mongo completion cannot be checked without guessing."""
 
 
 def read_names(path: Path) -> tuple[list[str], dict[str, str]]:
@@ -141,33 +147,74 @@ def raw_files() -> tuple[dict[tuple[str, str], int], int]:
     return files, total_bytes
 
 
-def completed_in_mongo(config: dict) -> set[str]:
-    """Return communities present in both Mongo collections when available."""
+def completed_in_mongo(config: dict, names: list[str]) -> set[str]:
+    """Return requested communities present in both Mongo collections.
+
+    Restricting ``distinct`` to the requested subreddit names lets MongoDB use
+    the leading ``subreddit`` index.  An unfiltered distinct over hundreds of
+    millions of documents used to exceed ``maxTimeMS`` while a load was active;
+    the resulting exception was then mistaken for an empty database.
+    """
     mongo_uri = config.get("mongo_uri")
     database = config.get("mongo_database")
     if not mongo_uri or not database:
         return set()
-    cache_key = (str(mongo_uri), str(database))
+
+    requested_variants: dict[str, set[str]] = {}
+    for name in names:
+        value = str(name).strip()
+        if value:
+            requested_variants.setdefault(value.casefold(), set()).add(value)
+    requested = sorted(
+        value for variants in requested_variants.values() for value in variants
+    )
+    if not requested:
+        return set()
+
+    cache_key = (
+        str(mongo_uri),
+        str(database),
+        tuple(requested),
+    )
     if cache_key in MONGO_COMPLETE_CACHE:
         return MONGO_COMPLETE_CACHE[cache_key]
+
+    client = MongoClient(mongo_uri, serverSelectionTimeoutMS=1_500)
     try:
-        client = MongoClient(mongo_uri, serverSelectionTimeoutMS=1_500)
         db = client[database]
-        submissions = {
-            str(name).casefold()
-            for name in db.submissions.distinct("subreddit", maxTimeMS=10_000)
-        }
-        comments = {
-            str(name).casefold()
-            for name in db.comments.distinct("subreddit", maxTimeMS=10_000)
-        }
-        client.close()
+        query = {"subreddit": {"$in": requested}}
+
+        def present_in(collection) -> set[str]:
+            try:
+                values = collection.distinct(
+                    "subreddit", query, maxTimeMS=10_000
+                )
+                return {str(value).casefold() for value in values}
+            except PyMongoError:
+                # A busy server can still time out a distinct.  Point lookups
+                # use the same index and avoid collapsing the whole result to
+                # an incorrect empty set.
+                found: set[str] = set()
+                for key, variants in requested_variants.items():
+                    if collection.find_one(
+                        {"subreddit": {"$in": sorted(variants)}},
+                        {"_id": 1},
+                        max_time_ms=2_000,
+                    ):
+                        found.add(key)
+                return found
+
+        submissions = present_in(db.submissions)
+        comments = present_in(db.comments)
         complete = submissions & comments
         MONGO_COMPLETE_CACHE[cache_key] = complete
         return complete
-    except PyMongoError:
-        MONGO_COMPLETE_CACHE[cache_key] = set()
-        return MONGO_COMPLETE_CACHE[cache_key]
+    except PyMongoError as exc:
+        raise MongoCompletionUnavailable(
+            f"could not check MongoDB completion for {mongo_uri}/{database}: {exc}"
+        ) from exc
+    finally:
+        client.close()
 
 
 def human_bytes(value: int) -> str:
@@ -221,6 +268,11 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
         worker_state = (
             oss_worker_state if slug == "oss" else comics_movies_worker_state
         )
+        mongo_names = [
+            *candidates,
+            *(item["subreddit"] for item in catalog.values()),
+            *(item["name"] for item in progress.values()),
+        ]
         if slug == "oss" and isinstance(
             oss_worker_state.get("complete_names"), list
         ):
@@ -228,8 +280,16 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
                 str(name).casefold()
                 for name in oss_worker_state["complete_names"]
             }
-        elif slug in {"beer", "comics", "linux", "movies", "music", "oss"}:
-            mongo_complete = completed_in_mongo(config)
+        elif slug in {
+            "beer",
+            "comics",
+            "linux",
+            "movies",
+            "music",
+            "oss",
+            "sci-fi",
+        }:
+            mongo_complete = completed_in_mongo(config, mongo_names)
         else:
             mongo_complete = set()
 
@@ -289,7 +349,14 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
                 status = progress_row["status"]
                 percent = progress_row["percent"]
                 category = progress_row["category"]
-            elif slug in {"beer", "comics", "movies", "oss"}:
+            elif slug in {
+                "beer",
+                "comics",
+                "movies",
+                "music",
+                "oss",
+                "sci-fi",
+            }:
                 status = "loading" if present == 2 else "partial" if present else "pending"
                 percent = 75 if present == 2 else 50 if present else 0
                 category = (
@@ -406,11 +473,17 @@ def render(themes: list[dict], total_raw_bytes: int) -> str:
         "",
         "## Overview",
         "",
-        "| Themes | Theme/subreddit rows | Unique subreddits | Complete | Active | Partial | Pending | Raw data |",
+        "| Themes | Theme/subreddit rows | Unique subreddits | Complete rows | Active rows | Partial rows | Pending rows | Raw `.zst` on disk |",
         "| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
         f"| {len(themes)} | {total:,} | {unique:,} | {complete:,} | {active:,} | {partial:,} | {pending:,} | {human_bytes(total_raw_bytes)} |",
         "",
-        f"**Overall coverage:** {progress_bar(overall, 20)}",
+        f"**Overall workflow-stage score:** {progress_bar(overall, 20)}",
+        "",
+        "Status totals count theme/subreddit rows, so a subreddit tracked by two themes "
+        "is counted in both; **Unique subreddits** is deduplicated. The workflow-stage "
+        "score is the unweighted mean of each row's reported progress, not the share of "
+        "expected records acquired. Raw size covers every matching file currently in "
+        "`data/raw/`.",
         "",
         "## Progress by theme",
         "",
@@ -512,7 +585,13 @@ def render_music_dashboard(themes: list[dict]) -> str:
             for category, items in categories.items()
         ]
         + [
-            ("Candidate", category, items)
+            (
+                "Extension"
+                if all(item["selected"] for item in items)
+                else "Candidate",
+                category,
+                items,
+            )
             for category, items in candidate_categories.items()
         ],
         key=lambda row: (row[1].casefold(), row[0]),
@@ -557,10 +636,11 @@ def render_music_dashboard(themes: list[dict]) -> str:
     lines.extend(
         [
             "",
-            "## Pending candidates",
+            "## Programme extensions and candidates",
             "",
-            "These catalogue entries are outside the authorised 130-subreddit "
-            "programme and are not in its acquisition queue.",
+            "These catalogue entries are outside the historical 130-subreddit "
+            "programme. Selected entries are authorised extensions; unselected "
+            "entries remain candidates pending review.",
             "",
             "| Subreddit | Category | Verification | Expected archive records | Selection |",
             "| --- | --- | --- | ---: | --- |",
@@ -608,7 +688,7 @@ def render_music_dashboard(themes: list[dict]) -> str:
     for scope, category, items in category_rows:
         items.sort(key=lambda item: item["order"] or 10**9)
         category_complete = sum(item["status"] == "complete" for item in items)
-        scope_suffix = "" if scope == "Programme" else " · candidate"
+        scope_suffix = "" if scope == "Programme" else f" · {scope.casefold()}"
         lines.extend(
             [
                 "<details>",
@@ -622,9 +702,7 @@ def render_music_dashboard(themes: list[dict]) -> str:
         for item in items:
             status = (
                 status_label(item["status"])
-                if scope == "Programme"
-                else "🟠 Selected"
-                if item["selected"]
+                if scope == "Programme" or item["selected"]
                 else "⚪ Pending review"
             )
             lines.append(
@@ -925,6 +1003,152 @@ def render_beer_dashboard(themes: list[dict]) -> str:
                 "<details>",
                 f"<summary><strong>{markdown(category)}</strong> — "
                 f"{category_complete}/{len(items)} complete</summary>",
+                "",
+                "| Subreddit | Status | Expected records | Raw files | Raw size |",
+                "| --- | --- | ---: | ---: | ---: |",
+            ]
+        )
+        for item in items:
+            lines.append(
+                f"| `r/{markdown(item['name'])}` | {status_label(item['status'])} | "
+                f"{item['expected']:,} | {item['raw_files']}/2 | "
+                f"{human_bytes(item['raw_bytes']) if item['raw_bytes'] else '—'} |"
+            )
+        lines.extend(["", "</details>", ""])
+
+    lines.extend(
+        [
+            "---",
+            "",
+            "🟢 present in both MongoDB collections · 🟠 two raw captures awaiting/under load · "
+            "🟡 one raw file present · ⚪ pending",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
+def render_scifi_dashboard(themes: list[dict]) -> str:
+    theme = next(item for item in themes if item["slug"] == "sci-fi")
+    panel = [
+        item for item in theme["subreddits"] if item["target_order"] is not None
+    ]
+    excluded = [item for item in theme["subreddits"] if not item["selected"]]
+    complete = sum(item["status"] == "complete" for item in panel)
+    active = sum(item["status"] in {"fetching", "loading"} for item in panel)
+    partial = sum(item["status"] == "partial" for item in panel)
+    remaining = len(panel) - complete
+    completion_percent = round(complete / len(panel) * 100) if panel else 0
+    expected = sum(item["expected"] for item in panel)
+    raw_bytes = sum(item["raw_bytes"] for item in panel)
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    queue = sorted(
+        (item for item in panel if item["status"] != "complete"),
+        key=lambda item: (
+            item["expected"] or 10**30,
+            item["target_order"] or 10**9,
+        ),
+    )
+    strata: dict[str, list[dict]] = {}
+    for item in panel:
+        strata.setdefault(item["category"], []).append(item)
+    excluded_by_verification = Counter(
+        item["verification"] or "uncatalogued" for item in excluded
+    )
+
+    lines = [
+        "# Science fiction subreddit collection dashboard",
+        "",
+        f"_Refreshed {generated_at} from MongoDB, the sci-fi catalogue, "
+        "`targets.txt`, and `data/raw/`._",
+        "",
+        "> Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). "
+        "The tmux worker refreshes this file after every successful load.",
+        "",
+        "## Status",
+        "",
+        "| Panel | Complete | Active capture/load | Partial raw | Remaining | Expected records | Raw data | Workflow |",
+        "| ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |",
+        f"| {len(panel)} | {complete} | {active} | {partial} | {remaining} | "
+        f"{expected:,} | {human_bytes(raw_bytes)} | `{theme['state']}` |",
+        "",
+        f"**MongoDB completion:** {progress_bar(completion_percent, 24)}",
+        "",
+        "- tmux session: `reddit_scifi_collection`",
+        "- runtime log: `data/logs/scifi-collection.log`",
+        "- destination: MongoDB `localhost:27019`, database `reddit`",
+        "- queue policy: one worker, smallest expected capture first",
+        "- completion gate: both MongoDB collections plus 130 decodable raw files",
+        "",
+        "## Next in queue",
+        "",
+        "| # | Subreddit | Stratum | Status | Expected records | Existing raw |",
+        "| ---: | --- | --- | --- | ---: | ---: |",
+    ]
+    for position, item in enumerate(queue[:15], start=1):
+        lines.append(
+            f"| {position} | `r/{markdown(item['name'])}` | "
+            f"{markdown(item['category'])} | {status_label(item['status'])} | "
+            f"{item['expected']:,} | {item['raw_files']}/2 files |"
+        )
+    if not queue:
+        lines.append("| — | Queue complete | — | — | — | — |")
+
+    lines.extend(
+        [
+            "",
+            "## Progress by stratum",
+            "",
+            "| Stratum | Complete | Tracked | Progress | Expected records | Raw data |",
+            "| --- | ---: | ---: | --- | ---: | ---: |",
+        ]
+    )
+    for stratum, items in sorted(strata.items(), key=lambda row: row[0].casefold()):
+        stratum_complete = sum(item["status"] == "complete" for item in items)
+        stratum_percent = round(stratum_complete / len(items) * 100)
+        lines.append(
+            f"| {markdown(stratum)} | {stratum_complete} | {len(items)} | "
+            f"{progress_bar(stratum_percent, 10)} | "
+            f"{sum(item['expected'] for item in items):,} | "
+            f"{human_bytes(sum(item['raw_bytes'] for item in items))} |"
+        )
+
+    lines.extend(
+        [
+            "",
+            "## Selection boundary",
+            "",
+            f"The acquisition panel contains {len(panel)} reviewed communities; "
+            f"{len(excluded)} catalogue candidates are outside it.",
+            "",
+            "| Excluded catalogue status | Communities |",
+            "| --- | ---: |",
+        ]
+    )
+    for verification, count in sorted(excluded_by_verification.items()):
+        lines.append(f"| {markdown(verification)} | {count} |")
+
+    lines.extend(
+        [
+            "",
+            "The cross-media strata are separate analytical populations. Generic "
+            "science and technology communities and most granular franchise "
+            "offshoots remain outside the acquisition panel.",
+            "",
+            "## All panel communities",
+            "",
+            "Expand a stratum below. Use VS Code search to jump directly to a subreddit.",
+            "",
+        ]
+    )
+    for stratum, items in sorted(strata.items(), key=lambda row: row[0].casefold()):
+        items.sort(key=lambda item: item["target_order"] or 10**9)
+        stratum_complete = sum(item["status"] == "complete" for item in items)
+        lines.extend(
+            [
+                "<details>",
+                f"<summary><strong>{markdown(stratum)}</strong> — "
+                f"{stratum_complete}/{len(items)} complete</summary>",
                 "",
                 "| Subreddit | Status | Expected records | Raw files | Raw size |",
                 "| --- | --- | ---: | ---: | ---: |",
@@ -1480,6 +1704,11 @@ def main() -> None:
         default=BEER_DIR / "dashboard.md",
     )
     parser.add_argument(
+        "--scifi-output",
+        type=Path,
+        default=SCIFI_DIR / "dashboard.md",
+    )
+    parser.add_argument(
         "--comics-movies-output",
         type=Path,
         default=DEFAULT_COMICS_MOVIES_OUTPUT,
@@ -1505,11 +1734,19 @@ def main() -> None:
         help="refresh only the OSS dashboard without querying other collections",
     )
     args = parser.parse_args()
-    themes, total_raw_bytes = collect_state("oss" if args.only_oss else None)
+    try:
+        themes, total_raw_bytes = collect_state("oss" if args.only_oss else None)
+    except MongoCompletionUnavailable as exc:
+        # A transient database problem must not replace a correct dashboard
+        # with made-up zeroes.  Leave the last successful reports in place and
+        # let acquisition continue.
+        print(f"Dashboard refresh skipped: {exc}", file=sys.stderr)
+        return
     output = args.output.resolve()
     music_output = args.music_output.resolve()
     linux_output = args.linux_output.resolve()
     beer_output = args.beer_output.resolve()
+    scifi_output = args.scifi_output.resolve()
     comics_movies_output = args.comics_movies_output.resolve()
     comics_output = args.comics_output.resolve()
     movies_output = args.movies_output.resolve()
@@ -1521,6 +1758,7 @@ def main() -> None:
     write_report(music_output, render_music_dashboard(themes))
     write_report(linux_output, render_linux_dashboard(themes))
     write_report(beer_output, render_beer_dashboard(themes))
+    write_report(scifi_output, render_scifi_dashboard(themes))
     write_report(
         comics_movies_output,
         render_comics_movies_dashboard(themes),

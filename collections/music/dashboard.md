@@ -1,6 +1,6 @@
 # Music subreddit collection dashboard
 
-_Refreshed 2026-08-07 13:45 UTC from MongoDB, `progress.md`, and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from MongoDB, `progress.md`, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux job refreshes this file after every successful load.
 
@@ -8,9 +8,9 @@ _Refreshed 2026-08-07 13:45 UTC from MongoDB, `progress.md`, and `data/raw/`._
 
 | Programme | Complete | Remaining | Expected records | Raw data | Workflow |
 | ---: | ---: | ---: | ---: | ---: | --- |
-| 130 | 130 | 0 | 207,057,531 | 24.9 GiB | `active` |
+| 130 | 125 | 5 | 207,057,531 | 24.9 GiB | `active` |
 
-**Subreddit completion:** `████████████████████████` 100%
+**Subreddit completion:** `███████████████████████░` 96%
 
 - tmux session: `reddit_music_resume`
 - runtime log: `data/logs/music-resume.log`
@@ -21,16 +21,20 @@ _Refreshed 2026-08-07 13:45 UTC from MongoDB, `progress.md`, and `data/raw/`._
 
 | # | Subreddit | Category | Expected records | Existing raw |
 | ---: | --- | --- | ---: | ---: |
-| — | Queue complete | — | — | — |
+| 1 | `r/housemusic` | electronic | 70,102 | 2/2 files |
+| 2 | `r/IDM` | electronic | 125,870 | 2/2 files |
+| 3 | `r/techno` | electronic | 839,519 | 2/2 files |
+| 4 | `r/dnb` | electronic | 1,008,284 | 2/2 files |
+| 5 | `r/edm` | electronic | 2,240,987 | 2/2 files |
 
-## Pending candidates
+## Programme extensions and candidates
 
-These catalogue entries are outside the authorised 130-subreddit programme and are not in its acquisition queue.
+These catalogue entries are outside the historical 130-subreddit programme. Selected entries are authorised extensions; unselected entries remain candidates pending review.
 
 | Subreddit | Category | Verification | Expected archive records | Selection |
 | --- | --- | --- | ---: | --- |
-| `r/billboard` | awards-and-charts | verified | 2,532 | Pending review |
-| `r/grammys` | awards-and-charts | verified | 51,816 | Pending review |
+| `r/billboard` | awards-and-charts | verified | 2,532 | Selected |
+| `r/grammys` | awards-and-charts | verified | 51,816 | Selected |
 
 ## Progress by category
 
@@ -38,13 +42,13 @@ These catalogue entries are outside the authorised 130-subreddit programme and a
 | --- | --- | ---: | ---: | --- | ---: | ---: |
 | adjacent | Programme | 5 | 5 | `██████████` 100% | 5,290,131 | 805 MiB |
 | audiophile | Programme | 4 | 4 | `██████████` 100% | 10,853,554 | 1.5 GiB |
-| awards-and-charts | Candidate | 0 | 2 | `░░░░░░░░░░` 0% | 54,348 | 0 B |
+| awards-and-charts | Extension | 2 | 2 | `██████████` 100% | 54,348 | 8 MiB |
 | classical | Programme | 5 | 5 | `██████████` 100% | 5,700,478 | 904 MiB |
 | core | Programme | 13 | 13 | `██████████` 100% | 1,352,605 | 205 MiB |
 | country | Programme | 5 | 5 | `██████████` 100% | 575,118 | 96 MiB |
 | discovery | Programme | 9 | 9 | `██████████` 100% | 42,452,568 | 4.8 GiB |
 | discussion | Programme | 5 | 5 | `██████████` 100% | 17,869,063 | 2.1 GiB |
-| electronic | Programme | 18 | 18 | `██████████` 100% | 14,412,154 | 2.0 GiB |
+| electronic | Programme | 13 | 18 | `███████░░░` 72% | 14,412,154 | 2.0 GiB |
 | hiphop | Programme | 10 | 10 | `██████████` 100% | 48,989,048 | 4.7 GiB |
 | indie-artists | Programme | 5 | 5 | `██████████` 100% | 1,753,125 | 381 MiB |
 | jazz | Programme | 6 | 6 | `██████████` 100% | 1,806,484 | 259 MiB |
@@ -88,12 +92,12 @@ Expand a category below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>awards-and-charts</strong> — 0/2 complete · candidate</summary>
+<summary><strong>awards-and-charts</strong> — 2/2 complete · extension</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/grammys` | ⚪ Pending review | 51,816 | 0/2 | — |
-| `r/billboard` | ⚪ Pending review | 2,532 | 0/2 | — |
+| `r/grammys` | 🟢 Complete | 51,816 | 2/2 | 7 MiB |
+| `r/billboard` | 🟢 Complete | 2,532 | 2/2 | 535 KiB |
 
 </details>
 
@@ -175,7 +179,7 @@ Expand a category below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>electronic</strong> — 18/18 complete</summary>
+<summary><strong>electronic</strong> — 13/18 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
@@ -183,16 +187,16 @@ Expand a category below. Use VS Code search to jump directly to a subreddit.
 | `r/vaporwave` | 🟢 Complete | 553,397 | 2/2 | 81 MiB |
 | `r/electronicmusic` | 🟢 Complete | 1,682,465 | 2/2 | 220 MiB |
 | `r/synthwave` | 🟢 Complete | 31,880 | 2/2 | 7 MiB |
-| `r/housemusic` | 🟢 Complete | 70,102 | 2/2 | 13 MiB |
-| `r/IDM` | 🟢 Complete | 125,870 | 2/2 | 22 MiB |
+| `r/housemusic` | ⚪ Pending | 70,102 | 2/2 | 13 MiB |
+| `r/IDM` | ⚪ Pending | 125,870 | 2/2 | 22 MiB |
 | `r/realdubstep` | 🟢 Complete | 289,732 | 2/2 | 41 MiB |
 | `r/psytrance` | 🟢 Complete | 301,434 | 2/2 | 46 MiB |
 | `r/ambientmusic` | 🟢 Complete | 331,158 | 2/2 | 54 MiB |
 | `r/futurebeats` | 🟢 Complete | 351,807 | 2/2 | 58 MiB |
 | `r/outrun` | 🟢 Complete | 485,435 | 2/2 | 65 MiB |
-| `r/techno` | 🟢 Complete | 839,519 | 2/2 | 122 MiB |
-| `r/dnb` | 🟢 Complete | 1,008,284 | 2/2 | 151 MiB |
-| `r/edm` | 🟢 Complete | 2,240,987 | 2/2 | 290 MiB |
+| `r/techno` | ⚪ Pending | 839,519 | 2/2 | 122 MiB |
+| `r/dnb` | ⚪ Pending | 1,008,284 | 2/2 | 151 MiB |
+| `r/edm` | ⚪ Pending | 2,240,987 | 2/2 | 290 MiB |
 | `r/House` | 🟢 Complete | 368,008 | 2/2 | 63 MiB |
 | `r/trance` | 🟢 Complete | 691,677 | 2/2 | 95 MiB |
 | `r/modular` | 🟢 Complete | 845,133 | 2/2 | 127 MiB |

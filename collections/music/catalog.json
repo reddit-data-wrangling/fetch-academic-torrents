@@ -30,9 +30,9 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=billboard"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
-      "notes": ""
+      "notes": "Selected for acquisition by the project owner on 2026-08-08."
     },
     {
       "subreddit": "grammys",
@@ -62,9 +62,9 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=grammys"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
-      "notes": ""
+      "notes": "Selected for acquisition by the project owner on 2026-08-08."
     }
   ]
 }

@@ -1,1 +1,86 @@
-# Populate only after catalogue verification and panel selection.
+# Reviewed broad cross-media panel approved 2026-08-08.
+
+## General discussion and criticism
+AskScienceFiction
+printSF
+sciencefiction
+ScienceFictionBooks
+ScienceFictionMovies
+scifi
+SciFiTV
+
+## Writing, worldbuilding, and publishing
+scifiwriting
+SpeculativeEvolution
+ImaginaryTechnology
+ImaginaryFuturism
+worldbuilding
+
+## Subgenres and movements
+AlternateHistory
+Cyberpunk
+dystopia
+postapocalyptic
+PostCyberpunk
+RetroFuturism
+solarpunk
+spaceopera
+steampunk
+timetravel
+
+## Art, collecting, and genre culture
+SciFiArt
+ImaginaryStarscapes
+ImaginaryLeviathans
+SciFiModels
+pulp
+
+## Science, technology, space, and futures
+IsaacArthur
+transhumanism
+
+## Major literary and screen universes
+12Monkeys
+alien
+alteredcarbon
+babylon5
+bladerunner
+BSG
+doctorwho
+dune
+farscape
+firefly
+ForAllMankindTV
+FoundationTV
+fringe
+predator
+RedDwarf
+severanceTVshow
+SiloSeries
+Stargate
+TheExpanse
+westworld
+
+## Science-fiction anime
+evangelion
+Ghost_in_the_Shell
+Gundam
+
+## Science-fiction games
+DestinyTheGame
+EliteDangerous
+halo
+masseffect
+NoMansSkyTheGame
+RimWorld
+Stellaris
+
+## Star Wars ecosystem
+StarWars
+MawInstallation
+StarWarsEU
+
+## Star Trek ecosystem
+startrek
+DaystromInstitute
+Treknobabble

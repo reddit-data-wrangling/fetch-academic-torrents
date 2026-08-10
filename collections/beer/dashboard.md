@@ -1,6 +1,6 @@
 # Beer subreddit collection dashboard
 
-_Refreshed 2026-08-07 13:45 UTC from MongoDB, the beer catalogue, `targets.txt`, and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from MongoDB, the beer catalogue, `targets.txt`, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux worker refreshes this file after every successful load.
 

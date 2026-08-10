@@ -45,6 +45,8 @@ raw files.
 - MongoDB only when using the loader
 - `aria2c` only when starting a payload download with the selective torrent
   script; archived metadata retrieval uses the Python standard library
+- no additional dependency for Hugging Face archive downloads; the resumable
+  HTTP client uses the Python standard library
 
 From the repository root:
 
@@ -56,7 +58,8 @@ python -m pip install -r requirements.txt
 ```
 
 The Python dependencies are `zstandard` and `pymongo`. There is no package
-installation step, test suite, linter configuration, or build step.
+installation step, linter configuration, or build step. Unit tests use the
+standard-library `unittest` runner.
 
 ## Safe first steps
 
@@ -243,6 +246,8 @@ idempotent.
 | `smoke_load_to_mongo.py` | Local filesystem only | Preview records or observed schema |
 | `inventory_raw.py` | Local filesystem; writes inventory | Record local raw holdings |
 | `fetch_archived_torrents.py` | Wayback Machine; writes metadata | Retrieve and verify both withdrawn torrent descriptors |
+| `fetch_huggingface_archive.py` | Hugging Face; writes raw monthly files and progress state | Resumably fetch the HTTP mirror by month or range |
+| `monitor_huggingface_fetch.py` | Local progress JSON only | Report or watch an archive HTTP download |
 | `collect.py load` | MongoDB | Load all reviewed targets |
 | `load_to_mongo.py` | MongoDB | Load one or more named subreddits |
 | `torrent_fetch.py` | Wayback metadata and BitTorrent | Select files from the withdrawn subreddit-organised torrent |
@@ -274,8 +279,17 @@ not prove that peers can serve the data.
 
 ### Archived torrent metadata
 
-The Wayback Machine retained the detail pages and valid `.torrent` descriptors
-for both withdrawn 2005-06 to 2025-12 datasets. Retrieve the descriptors without
+The two source captures considered for the 2005-06 to 2025-12 archive are:
+
+- [Full-history comments/submissions](https://web.archive.org/web/20260218065408/https://academictorrents.com/details/3d426c47c767d40f82c7ef0f47c3acacedd2bf44)
+  (`3d426c47c767d40f82c7ef0f47c3acacedd2bf44`), organised as monthly
+  full-corpus files.
+- [Subreddit-organised comments/submissions](https://web.archive.org/web/20260301075857/https://academictorrents.com/details/3e3f64dee22dc304cdd2546254ca1f8e8ae542b4)
+  (`3e3f64dee22dc304cdd2546254ca1f8e8ae542b4`), organised as selective
+  per-subreddit files.
+
+The Wayback Machine retained these detail pages and valid `.torrent`
+descriptors for both withdrawn datasets. Retrieve the descriptors without
 starting a payload transfer:
 
 ```bash
@@ -294,6 +308,55 @@ fixed, known-good captures, asks the Wayback availability API for a nearby
 capture if necessary, and rejects a descriptor unless its reconstructed info
 hash matches the expected Academic Torrents identifier. It downloads indexes
 only, not dataset payloads.
+
+### Hugging Face HTTP recovery
+
+The public
+[Hugging Face raw-file mirror](https://huggingface.co/datasets/Avni2110/pushshift-reddit/tree/main/original_dump)
+exposes the same 488-path monthly layout without requiring a live BitTorrent
+swarm: 241 comment files from 2005-12 through 2025-12 and 247 submission files
+from 2005-06 through 2025-12. Its raw payload is approximately 3.8 TB. Fetch a
+bounded selection first:
+
+```bash
+# Resolve sizes and hashes without creating download state.
+python scripts/fetch_huggingface_archive.py --month 2005-12 --dry-run
+
+# Fetch both comments and submissions for one month.
+python scripts/fetch_huggingface_archive.py --month 2005-12
+
+# Fetch an inclusive range with two concurrent HTTP transfers.
+python scripts/fetch_huggingface_archive.py \
+  --from-month 2025-01 --through-month 2025-12 \
+  --kind comments --workers 2 --outdir data/archive
+
+# A whole-archive transfer must be requested explicitly.
+python scripts/fetch_huggingface_archive.py \
+  --all --outdir /path/with/at-least-4TB-free
+```
+
+Files are stored under `<outdir>/comments/` and `<outdir>/submissions/`.
+Interrupted transfers remain as `.part` files and resume with HTTP Range
+requests. Every newly completed file is checked against Hugging Face's
+published SHA-256 before its `.part` suffix is removed. Complete destination
+files are skipped by size; add `--verify-existing` to hash them again.
+
+The downloader atomically updates
+`<outdir>/.huggingface-fetch-progress.json`. Inspect it once or watch it from a
+second shell:
+
+```bash
+python scripts/monitor_huggingface_fetch.py \
+  --state-file data/archive/.huggingface-fetch-progress.json
+
+python scripts/monitor_huggingface_fetch.py \
+  --state-file data/archive/.huggingface-fetch-progress.json --watch
+```
+
+The mirror has the same filenames as the withdrawn full-history torrent, but
+some 2024-04 through 2025-12 files have different compressed sizes. Treat it as
+a coverage-equivalent recovery source, not a byte-identical reconstruction of
+the withdrawn torrent.
 
 `torrent_fetch.py` now uses the archived, verified descriptor automatically:
 
@@ -394,8 +457,6 @@ material. Before collecting, analysing, or redistributing it:
 ## References
 
 - [Academic Torrents legacy subreddit dump](https://academictorrents.com/details/3e3f64dee22dc304cdd2546254ca1f8e8ae542b4)
-- [Wayback full-history dump](https://web.archive.org/web/20260218065408/https://academictorrents.com/details/3d426c47c767d40f82c7ef0f47c3acacedd2bf44)
-- [Wayback subreddit-organised dump](https://web.archive.org/web/20260301075857/https://academictorrents.com/details/3e3f64dee22dc304cdd2546254ca1f8e8ae542b4)
 - [Withdrawal announcement](https://www.reddit.com/r/pushshift/comments/1v50ved/upon_reddits_request_i_am_taking_down_my_academic/)
 - [Watchful1/PushshiftDumps](https://github.com/Watchful1/PushshiftDumps)
 - [ArthurHeitmann/arctic_shift](https://github.com/ArthurHeitmann/arctic_shift)

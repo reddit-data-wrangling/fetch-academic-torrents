@@ -30,7 +30,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=12Monkeys"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -62,7 +62,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Alien"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -94,7 +94,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=AlteredCarbon"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -126,7 +126,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=AlternateHistory"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -158,7 +158,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=andor"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -190,7 +190,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=artificial"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -222,7 +222,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ArtificialInteligence"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -254,7 +254,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=AskScienceFiction"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -286,7 +286,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=astronomy"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -318,7 +318,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=audible"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -350,7 +350,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=audiodrama"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -382,7 +382,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Babylon5"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -414,7 +414,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Biopunk"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -446,7 +446,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=bladerunner"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -478,7 +478,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=bookcollecting"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -510,7 +510,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=BookOfBobaFett"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -542,7 +542,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=bookpublishing"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -574,7 +574,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=BSG"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -606,7 +606,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=comicbooks"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -638,7 +638,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=conlangs"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -670,7 +670,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=cosplay"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -702,7 +702,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Cyberpunk"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -734,7 +734,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DaystromInstitute"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -766,7 +766,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DeepSpaceNine"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -798,7 +798,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DestinyTheGame"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -830,7 +830,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DoctorWho"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -862,7 +862,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Dune"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -894,7 +894,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=dystopia"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -926,7 +926,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=EliteDangerous"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -958,7 +958,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=EmpireDidNothingWrong"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -990,7 +990,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=evangelion"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1022,7 +1022,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Fantasy"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1054,7 +1054,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Farscape"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1086,7 +1086,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Firefly"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1118,7 +1118,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ForAllMankindTV"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1150,7 +1150,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=FoundationTV"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1182,7 +1182,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Fringe"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1214,7 +1214,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Futurology"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1246,7 +1246,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Ghost_in_the_Shell"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1278,7 +1278,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ghostintheshell"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1310,7 +1310,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=graphicnovels"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1342,7 +1342,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Gundam"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1374,7 +1374,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=halo"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1406,7 +1406,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=HardScienceFiction"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1438,7 +1438,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Highrepublic"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1470,7 +1470,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=horrorlit"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1502,7 +1502,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginaryFuturism"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1534,7 +1534,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginaryLeviathans"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1566,7 +1566,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginaryNetwork"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1598,7 +1598,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginarySciFi"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1630,7 +1630,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginaryStarscapes"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1662,7 +1662,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ImaginaryTechnology"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1694,7 +1694,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=IsaacArthur"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1726,7 +1726,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=lightsabers"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1758,7 +1758,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=LowerDecks"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1790,7 +1790,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=mapmaking"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1822,7 +1822,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=masseffect"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1854,7 +1854,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MawInstallation"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1886,7 +1886,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=nasa"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1918,7 +1918,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=NoMansSkyTheGame"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1950,7 +1950,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=OTMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -1982,7 +1982,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=PostApocalyptic"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2014,7 +2014,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=postcyberpunk"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2046,7 +2046,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=predator"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2078,7 +2078,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=PrequelMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2110,7 +2110,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=printSF"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2142,7 +2142,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=publishing"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2174,7 +2174,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=PubTips"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2206,7 +2206,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=pulp"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2238,7 +2238,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=RedDwarf"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2270,7 +2270,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=RetroFuturism"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2302,7 +2302,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=rimworld"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2334,7 +2334,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Risa"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2366,7 +2366,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=RogueOne"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2398,7 +2398,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=sciencefiction"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2430,7 +2430,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ScienceFictionBooks"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2462,7 +2462,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=sciencefictionconventions"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2494,7 +2494,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ScienceFictionMovies"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2526,7 +2526,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=scifi"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2558,7 +2558,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=scifi_games"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2590,7 +2590,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SciFiArt"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2622,7 +2622,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=scificollecting"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2654,7 +2654,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SciFiModels"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2686,7 +2686,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SciFiTV"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2718,7 +2718,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=scifiwriting"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2750,7 +2750,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Section31"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2782,7 +2782,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=selfpublish"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2814,7 +2814,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SequelMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2846,7 +2846,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=severanceTVshow"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2878,7 +2878,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ShittyDaystrom"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2910,7 +2910,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SiloSeries"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2942,7 +2942,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=singularity"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -2974,7 +2974,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SkeletonCrew"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3006,7 +3006,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=solarpunk"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3038,7 +3038,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=space"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3070,7 +3070,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SpaceOpera"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3102,7 +3102,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SpaceXLounge"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3134,7 +3134,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=speculativeevolution"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3166,7 +3166,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SpeculativeFiction"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3198,7 +3198,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Star_Trek"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3230,7 +3230,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarfleetAcademy"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3262,7 +3262,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Stargate"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3294,7 +3294,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=startrek"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3326,7 +3326,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekAdventures"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3358,7 +3358,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekBooks"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3390,7 +3390,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekBridgeCrew"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3422,7 +3422,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekCantina"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3454,7 +3454,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekCollecting"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3486,7 +3486,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekComics"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3518,7 +3518,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekDiscovery"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3550,7 +3550,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekEnterprise"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3582,7 +3582,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekFleetCommand"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3614,7 +3614,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3646,7 +3646,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekModels"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3678,7 +3678,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekMovies"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3710,7 +3710,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekOnline"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3742,7 +3742,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekPicard"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3774,7 +3774,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekProdigy"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3806,7 +3806,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekSNW"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3838,7 +3838,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekStarships"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3870,7 +3870,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekTimelines"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3902,7 +3902,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarTrekUniforms"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3934,7 +3934,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWars"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -3966,7 +3966,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsAhsoka"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -3998,7 +3998,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsAndor"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4030,7 +4030,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsBattlefront"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4062,7 +4062,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsBooks"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4094,7 +4094,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsCantina"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4126,7 +4126,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsCollecting"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4158,7 +4158,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsComics"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4190,7 +4190,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsCosplay"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4222,7 +4222,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsEU"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -4254,7 +4254,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsGames"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4286,7 +4286,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsKenobi"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4318,7 +4318,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsLeaks"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4350,7 +4350,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4382,7 +4382,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsRebels"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4414,7 +4414,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsSkeletonCrew"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4446,7 +4446,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsSpeculation"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4478,7 +4478,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StarWarsVisions"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4510,7 +4510,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Steampunk"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -4542,7 +4542,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Stellaris"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -4574,7 +4574,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=sto"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4606,7 +4606,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=StrangeNewWorlds"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4638,7 +4638,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=SWGalaxyOfHeroes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4670,7 +4670,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=technology"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4702,7 +4702,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheAcolyte"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4734,7 +4734,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheBadBatch"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4766,7 +4766,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheCloneWars"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4798,7 +4798,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheExpanse"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -4830,7 +4830,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheMandalorianTV"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4862,7 +4862,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TheOriginalSeries"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4894,7 +4894,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TimeTravel"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -4926,7 +4926,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TNG"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4958,7 +4958,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TOS"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -4990,7 +4990,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=transhumanism"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -5022,7 +5022,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Trekkies"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -5054,7 +5054,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TrekMemes"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -5086,7 +5086,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Treknobabble"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -5118,7 +5118,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Voyager"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -5150,7 +5150,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=weirdlit"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -5182,7 +5182,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Westworld"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -5214,7 +5214,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=worldbuilding"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -5246,7 +5246,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=WorldbuildingAdvice"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     }

@@ -1,6 +1,6 @@
 # Open-source software subreddit collection dashboard
 
-_Refreshed 2026-08-07 13:45 UTC from the OSS worker state, catalogue, `targets.txt`, MongoDB evidence, and `data/raw/`._
+_Refreshed 2026-08-10 12:29 UTC from the OSS worker state, catalogue, `targets.txt`, MongoDB evidence, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux worker refreshes this file at each acquisition stage.
 
@@ -8,12 +8,12 @@ _Refreshed 2026-08-07 13:45 UTC from the OSS worker state, catalogue, `targets.t
 
 | Panel N | Available in MongoDB | Active/staged | Partial raw | Remaining | Expected records | Raw data | Workflow |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 120 | 20 | 1 | 0 | 100 | 66,377,368 | 1.8 GiB | `active` |
+| 120 | 120 | 0 | 0 | 0 | 66,377,368 | 8.9 GiB | `active` |
 
-**MongoDB availability:** `████░░░░░░░░░░░░░░░░░░░░` 17%
+**MongoDB availability:** `████████████████████████` 100%
 
-- worker activity: `fetching r/opentofu`
-- worker state updated: `2026-08-07T08:29:17.815740+00:00`
+- worker activity: `complete`
+- worker state updated: `2026-08-08T07:17:11.690554+00:00`
 - tmux session: `reddit_oss_collection`
 - runtime log: `data/logs/oss-collection.log`
 - destination: MongoDB `localhost:27017`, database `reddit`
@@ -24,43 +24,29 @@ _Refreshed 2026-08-07 13:45 UTC from the OSS worker state, catalogue, `targets.t
 
 | # | Subreddit | Category | Expected records | Existing raw |
 | ---: | --- | --- | ---: | ---: |
-| 1 | `r/opentofu` | Infrastructure, automation, and observability | 254 | 0/2 files |
-| 2 | `r/forgejo` | Self-hosted applications and services | 536 | 0/2 files |
-| 3 | `r/Gitea` | Self-hosted applications and services | 1,746 | 0/2 files |
-| 4 | `r/Vllm` | Open machine learning and scientific computing | 2,225 | 0/2 files |
-| 5 | `r/OpenTelemetry` | Infrastructure, automation, and observability | 2,327 | 0/2 files |
-| 6 | `r/Ardour` | Graphics, video, and audio | 2,391 | 0/2 files |
-| 7 | `r/Clickhouse` | Databases and data systems | 3,032 | 0/2 files |
-| 8 | `r/JAX` | Open machine learning and scientific computing | 3,750 | 0/2 files |
-| 9 | `r/chocolatey` | Package managers and reproducible systems | 4,521 | 0/2 files |
-| 10 | `r/vaultwarden` | Self-hosted applications and services | 5,882 | 0/2 files |
-| 11 | `r/huggingface` | Open machine learning and scientific computing | 7,939 | 0/2 files |
-| 12 | `r/Paperlessngx` | Self-hosted applications and services | 8,405 | 0/2 files |
-| 13 | `r/OnlyOffice` | Office, notes, and productivity | 8,608 | 0/2 files |
-| 14 | `r/redis` | Databases and data systems | 8,972 | 0/2 files |
-| 15 | `r/sqlite` | Databases and data systems | 10,814 | 0/2 files |
+| — | Queue complete | — | — | — |
 
 ## Progress by category
 
 | Category | Available | Tracked | Progress | Expected records | Raw data |
 | --- | ---: | ---: | --- | ---: | ---: |
-| Adjacent package-manager comparator | 0 | 1 | `░░░░░░░░░░` 0% | 57,472 | 0 B |
-| Browsers and privacy tools | 0 | 7 | `░░░░░░░░░░` 0% | 1,409,052 | 0 B |
-| Contribution, collaboration, governance, and documentation | 2 | 10 | `██░░░░░░░░` 20% | 22,081,131 | 967 MiB |
-| Databases and data systems | 0 | 6 | `░░░░░░░░░░` 0% | 284,624 | 0 B |
-| Editors and developer environments | 0 | 6 | `░░░░░░░░░░` 0% | 1,848,593 | 0 B |
-| Foundations and flagship projects | 2 | 8 | `██░░░░░░░░` 25% | 9,429,624 | 157 MiB |
-| Graphics, video, and audio | 2 | 10 | `██░░░░░░░░` 20% | 1,405,495 | 15 MiB |
-| Infrastructure, automation, and observability | 3 | 11 | `███░░░░░░░` 27% | 1,077,231 | 129 MiB |
-| Office, notes, and productivity | 0 | 3 | `░░░░░░░░░░` 0% | 47,193 | 0 B |
-| Open machine learning and scientific computing | 0 | 7 | `░░░░░░░░░░` 0% | 2,228,598 | 0 B |
-| Open-source and free-software movements | 5 | 6 | `████████░░` 83% | 6,421,806 | 93 MiB |
+| Adjacent package-manager comparator | 1 | 1 | `██████████` 100% | 57,472 | 7 MiB |
+| Browsers and privacy tools | 7 | 7 | `██████████` 100% | 1,409,052 | 193 MiB |
+| Contribution, collaboration, governance, and documentation | 10 | 10 | `██████████` 100% | 22,081,131 | 3.2 GiB |
+| Databases and data systems | 6 | 6 | `██████████` 100% | 284,624 | 51 MiB |
+| Editors and developer environments | 6 | 6 | `██████████` 100% | 1,848,593 | 286 MiB |
+| Foundations and flagship projects | 8 | 8 | `██████████` 100% | 9,429,624 | 1.5 GiB |
+| Graphics, video, and audio | 10 | 10 | `██████████` 100% | 1,405,495 | 235 MiB |
+| Infrastructure, automation, and observability | 11 | 11 | `██████████` 100% | 1,077,231 | 190 MiB |
+| Office, notes, and productivity | 3 | 3 | `██████████` 100% | 47,193 | 8 MiB |
+| Open machine learning and scientific computing | 7 | 7 | `██████████` 100% | 2,228,598 | 375 MiB |
+| Open-source and free-software movements | 6 | 6 | `██████████` 100% | 6,421,806 | 118 MiB |
 | Open-source gaming | 2 | 2 | `██████████` 100% | 2,843,319 | 403 MiB |
-| Package managers and reproducible systems | 1 | 2 | `█████░░░░░` 50% | 207,150 | 36 MiB |
-| Programming languages and runtimes | 1 | 19 | `░░░░░░░░░░` 5% | 10,743,102 | 0 B |
-| Self-hosted applications and services | 0 | 8 | `░░░░░░░░░░` 0% | 2,437,951 | 0 B |
-| Virtualization, containers, and networking projects | 2 | 5 | `████░░░░░░` 40% | 1,075,325 | 81 MiB |
-| Web frameworks and application platforms | 0 | 9 | `░░░░░░░░░░` 0% | 2,779,702 | 0 B |
+| Package managers and reproducible systems | 2 | 2 | `██████████` 100% | 207,150 | 37 MiB |
+| Programming languages and runtimes | 19 | 19 | `██████████` 100% | 10,743,102 | 1.3 GiB |
+| Self-hosted applications and services | 8 | 8 | `██████████` 100% | 2,437,951 | 402 MiB |
+| Virtualization, containers, and networking projects | 5 | 5 | `██████████` 100% | 1,075,325 | 180 MiB |
+| Web frameworks and application platforms | 9 | 9 | `██████████` 100% | 2,779,702 | 452 MiB |
 
 ## Selection boundary
 
@@ -71,156 +57,156 @@ The active census contains all 120 catalogue-verified communities. Excluded unre
 Expand a category below. Use VS Code search to jump directly to a subreddit.
 
 <details>
-<summary><strong>Adjacent package-manager comparator</strong> — 0/1 available</summary>
+<summary><strong>Adjacent package-manager comparator</strong> — 1/1 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/homebrew` | ⚪ Pending | 57,472 | 0/2 | — |
+| `r/homebrew` | 🟢 Complete | 57,472 | 2/2 | 7 MiB |
 
 </details>
 
 <details>
-<summary><strong>Browsers and privacy tools</strong> — 0/7 available</summary>
+<summary><strong>Browsers and privacy tools</strong> — 7/7 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/brave_browser` | ⚪ Pending | 369,989 | 0/2 | — |
-| `r/LibreWolf` | ⚪ Pending | 28,569 | 0/2 | — |
-| `r/Floorp` | ⚪ Pending | 11,957 | 0/2 | — |
-| `r/Bitwarden` | ⚪ Pending | 329,323 | 0/2 | — |
-| `r/KeePass` | ⚪ Pending | 44,744 | 0/2 | — |
-| `r/signal` | ⚪ Pending | 266,888 | 0/2 | — |
-| `r/TOR` | ⚪ Pending | 357,582 | 0/2 | — |
+| `r/brave_browser` | 🟢 Complete | 369,989 | 2/2 | 51 MiB |
+| `r/LibreWolf` | 🟢 Complete | 28,569 | 2/2 | 4 MiB |
+| `r/Floorp` | 🟢 Complete | 11,957 | 2/2 | 2 MiB |
+| `r/Bitwarden` | 🟢 Complete | 329,323 | 2/2 | 49 MiB |
+| `r/KeePass` | 🟢 Complete | 44,744 | 2/2 | 7 MiB |
+| `r/signal` | 🟢 Complete | 266,888 | 2/2 | 35 MiB |
+| `r/TOR` | 🟢 Complete | 357,582 | 2/2 | 45 MiB |
 
 </details>
 
 <details>
-<summary><strong>Contribution, collaboration, governance, and documentation</strong> — 2/10 available</summary>
+<summary><strong>Contribution, collaboration, governance, and documentation</strong> — 10/10 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/git` | ⚪ Pending | 176,617 | 0/2 | — |
-| `r/github` | ⚪ Pending | 229,544 | 0/2 | — |
-| `r/gitlab` | ⚪ Pending | 39,852 | 0/2 | — |
-| `r/coolgithubprojects` | ⚪ Pending | 96,465 | 0/2 | — |
-| `r/tinycode` | ⚪ Pending | 11,427 | 0/2 | — |
-| `r/programming` | ⚪ Pending | 9,079,458 | 0/2 | — |
-| `r/learnprogramming` | ⚪ Pending | 5,234,389 | 0/2 | — |
-| `r/devops` | ⚪ Pending | 927,982 | 0/2 | — |
+| `r/git` | 🟢 Complete | 176,617 | 2/2 | 30 MiB |
+| `r/github` | 🟢 Complete | 229,544 | 2/2 | 39 MiB |
+| `r/gitlab` | 🟢 Complete | 39,852 | 2/2 | 7 MiB |
+| `r/coolgithubprojects` | 🟢 Complete | 96,465 | 2/2 | 18 MiB |
+| `r/tinycode` | 🟢 Complete | 11,427 | 2/2 | 2 MiB |
+| `r/programming` | 🟢 Complete | 9,079,458 | 2/2 | 1.2 GiB |
+| `r/learnprogramming` | 🟢 Complete | 5,234,389 | 2/2 | 866 MiB |
+| `r/devops` | 🟢 Complete | 927,982 | 2/2 | 153 MiB |
 | `r/selfhosted` | 🟢 Complete | 2,139,762 | 2/2 | 332 MiB |
 | `r/homelab` | 🟢 Complete | 4,145,635 | 2/2 | 635 MiB |
 
 </details>
 
 <details>
-<summary><strong>Databases and data systems</strong> — 0/6 available</summary>
+<summary><strong>Databases and data systems</strong> — 6/6 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/PostgreSQL` | ⚪ Pending | 125,145 | 0/2 | — |
-| `r/mysql` | ⚪ Pending | 89,532 | 0/2 | — |
-| `r/sqlite` | ⚪ Pending | 10,814 | 0/2 | — |
-| `r/redis` | ⚪ Pending | 8,972 | 0/2 | — |
-| `r/mongodb` | ⚪ Pending | 47,129 | 0/2 | — |
-| `r/Clickhouse` | ⚪ Pending | 3,032 | 0/2 | — |
+| `r/PostgreSQL` | 🟢 Complete | 125,145 | 2/2 | 22 MiB |
+| `r/mysql` | 🟢 Complete | 89,532 | 2/2 | 15 MiB |
+| `r/sqlite` | 🟢 Complete | 10,814 | 2/2 | 2 MiB |
+| `r/redis` | 🟢 Complete | 8,972 | 2/2 | 2 MiB |
+| `r/mongodb` | 🟢 Complete | 47,129 | 2/2 | 9 MiB |
+| `r/Clickhouse` | 🟢 Complete | 3,032 | 2/2 | 781 KiB |
 
 </details>
 
 <details>
-<summary><strong>Editors and developer environments</strong> — 0/6 available</summary>
+<summary><strong>Editors and developer environments</strong> — 6/6 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/vim` | ⚪ Pending | 476,156 | 0/2 | — |
-| `r/neovim` | ⚪ Pending | 532,203 | 0/2 | — |
-| `r/emacs` | ⚪ Pending | 560,048 | 0/2 | — |
-| `r/vscode` | ⚪ Pending | 229,079 | 0/2 | — |
-| `r/HelixEditor` | ⚪ Pending | 25,454 | 0/2 | — |
-| `r/ZedEditor` | ⚪ Pending | 25,653 | 0/2 | — |
+| `r/vim` | 🟢 Complete | 476,156 | 2/2 | 64 MiB |
+| `r/neovim` | 🟢 Complete | 532,203 | 2/2 | 83 MiB |
+| `r/emacs` | 🟢 Complete | 560,048 | 2/2 | 93 MiB |
+| `r/vscode` | 🟢 Complete | 229,079 | 2/2 | 37 MiB |
+| `r/HelixEditor` | 🟢 Complete | 25,454 | 2/2 | 4 MiB |
+| `r/ZedEditor` | 🟢 Complete | 25,653 | 2/2 | 4 MiB |
 
 </details>
 
 <details>
-<summary><strong>Foundations and flagship projects</strong> — 2/8 available</summary>
+<summary><strong>Foundations and flagship projects</strong> — 8/8 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/apache` | ⚪ Pending | 13,885 | 0/2 | — |
-| `r/eclipse` | ⚪ Pending | 11,427 | 0/2 | — |
-| `r/firefox` | ⚪ Pending | 1,703,058 | 0/2 | — |
+| `r/apache` | 🟢 Complete | 13,885 | 2/2 | 3 MiB |
+| `r/eclipse` | 🟢 Complete | 11,427 | 2/2 | 2 MiB |
+| `r/firefox` | 🟢 Complete | 1,703,058 | 2/2 | 227 MiB |
 | `r/kde` | 🟢 Complete | 748,192 | 2/2 | 106 MiB |
 | `r/gnome` | 🟢 Complete | 361,169 | 2/2 | 51 MiB |
-| `r/blender` | ⚪ Pending | 4,493,411 | 0/2 | — |
-| `r/libreoffice` | ⚪ Pending | 85,534 | 0/2 | — |
-| `r/godot` | ⚪ Pending | 2,012,948 | 0/2 | — |
+| `r/blender` | 🟢 Complete | 4,493,411 | 2/2 | 733 MiB |
+| `r/libreoffice` | 🟢 Complete | 85,534 | 2/2 | 16 MiB |
+| `r/godot` | 🟢 Complete | 2,012,948 | 2/2 | 359 MiB |
 
 </details>
 
 <details>
-<summary><strong>Graphics, video, and audio</strong> — 2/10 available</summary>
+<summary><strong>Graphics, video, and audio</strong> — 10/10 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/krita` | ⚪ Pending | 389,742 | 0/2 | — |
-| `r/GIMP` | ⚪ Pending | 155,643 | 0/2 | — |
-| `r/Inkscape` | ⚪ Pending | 87,066 | 0/2 | — |
-| `r/kdenlive` | ⚪ Pending | 37,002 | 0/2 | — |
-| `r/obs` | ⚪ Pending | 501,033 | 0/2 | — |
-| `r/ffmpeg` | ⚪ Pending | 100,367 | 0/2 | — |
-| `r/audacity` | ⚪ Pending | 50,254 | 0/2 | — |
-| `r/Ardour` | ⚪ Pending | 2,391 | 0/2 | — |
+| `r/krita` | 🟢 Complete | 389,742 | 2/2 | 72 MiB |
+| `r/GIMP` | 🟢 Complete | 155,643 | 2/2 | 26 MiB |
+| `r/Inkscape` | 🟢 Complete | 87,066 | 2/2 | 15 MiB |
+| `r/kdenlive` | 🟢 Complete | 37,002 | 2/2 | 6 MiB |
+| `r/obs` | 🟢 Complete | 501,033 | 2/2 | 73 MiB |
+| `r/ffmpeg` | 🟢 Complete | 100,367 | 2/2 | 18 MiB |
+| `r/audacity` | 🟢 Complete | 50,254 | 2/2 | 8 MiB |
+| `r/Ardour` | 🟢 Complete | 2,391 | 2/2 | 491 KiB |
 | `r/pipewire` | 🟢 Complete | 2,600 | 2/2 | 643 KiB |
 | `r/linuxaudio` | 🟢 Complete | 79,397 | 2/2 | 15 MiB |
 
 </details>
 
 <details>
-<summary><strong>Infrastructure, automation, and observability</strong> — 3/11 available</summary>
+<summary><strong>Infrastructure, automation, and observability</strong> — 11/11 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
 | `r/docker` | 🟢 Complete | 332,812 | 2/2 | 58 MiB |
 | `r/podman` | 🟢 Complete | 14,544 | 2/2 | 3 MiB |
 | `r/kubernetes` | 🟢 Complete | 398,826 | 2/2 | 69 MiB |
-| `r/Terraform` | ⚪ Pending | 124,262 | 0/2 | — |
-| `r/opentofu` | 🟠 Fetching | 254 | 0/2 | — |
-| `r/ansible` | ⚪ Pending | 131,379 | 0/2 | — |
-| `r/Puppet` | ⚪ Pending | 13,309 | 0/2 | — |
-| `r/PrometheusMonitoring` | ⚪ Pending | 13,239 | 0/2 | — |
-| `r/grafana` | ⚪ Pending | 26,754 | 0/2 | — |
-| `r/OpenTelemetry` | ⚪ Pending | 2,327 | 0/2 | — |
-| `r/Traefik` | ⚪ Pending | 19,525 | 0/2 | — |
+| `r/Terraform` | 🟢 Complete | 124,262 | 2/2 | 22 MiB |
+| `r/opentofu` | 🟢 Complete | 254 | 2/2 | 90 KiB |
+| `r/ansible` | 🟢 Complete | 131,379 | 2/2 | 23 MiB |
+| `r/Puppet` | 🟢 Complete | 13,309 | 2/2 | 2 MiB |
+| `r/PrometheusMonitoring` | 🟢 Complete | 13,239 | 2/2 | 3 MiB |
+| `r/grafana` | 🟢 Complete | 26,754 | 2/2 | 5 MiB |
+| `r/OpenTelemetry` | 🟢 Complete | 2,327 | 2/2 | 701 KiB |
+| `r/Traefik` | 🟢 Complete | 19,525 | 2/2 | 4 MiB |
 
 </details>
 
 <details>
-<summary><strong>Office, notes, and productivity</strong> — 0/3 available</summary>
+<summary><strong>Office, notes, and productivity</strong> — 3/3 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/OnlyOffice` | ⚪ Pending | 8,608 | 0/2 | — |
-| `r/joplinapp` | ⚪ Pending | 15,030 | 0/2 | — |
-| `r/logseq` | ⚪ Pending | 23,555 | 0/2 | — |
+| `r/OnlyOffice` | 🟢 Complete | 8,608 | 2/2 | 2 MiB |
+| `r/joplinapp` | 🟢 Complete | 15,030 | 2/2 | 2 MiB |
+| `r/logseq` | 🟢 Complete | 23,555 | 2/2 | 4 MiB |
 
 </details>
 
 <details>
-<summary><strong>Open machine learning and scientific computing</strong> — 0/7 available</summary>
+<summary><strong>Open machine learning and scientific computing</strong> — 7/7 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/pytorch` | ⚪ Pending | 18,543 | 0/2 | — |
-| `r/tensorflow` | ⚪ Pending | 34,315 | 0/2 | — |
-| `r/JAX` | ⚪ Pending | 3,750 | 0/2 | — |
-| `r/LocalLLaMA` | ⚪ Pending | 2,056,695 | 0/2 | — |
-| `r/ollama` | ⚪ Pending | 105,131 | 0/2 | — |
-| `r/huggingface` | ⚪ Pending | 7,939 | 0/2 | — |
-| `r/Vllm` | ⚪ Pending | 2,225 | 0/2 | — |
+| `r/pytorch` | 🟢 Complete | 18,543 | 2/2 | 4 MiB |
+| `r/tensorflow` | 🟢 Complete | 34,315 | 2/2 | 7 MiB |
+| `r/JAX` | 🟢 Complete | 3,750 | 2/2 | 642 KiB |
+| `r/LocalLLaMA` | 🟢 Complete | 2,056,695 | 2/2 | 340 MiB |
+| `r/ollama` | 🟢 Complete | 105,131 | 2/2 | 20 MiB |
+| `r/huggingface` | 🟢 Complete | 7,939 | 2/2 | 2 MiB |
+| `r/Vllm` | 🟢 Complete | 2,225 | 2/2 | 708 KiB |
 
 </details>
 
 <details>
-<summary><strong>Open-source and free-software movements</strong> — 5/6 available</summary>
+<summary><strong>Open-source and free-software movements</strong> — 6/6 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
@@ -228,7 +214,7 @@ Expand a category below. Use VS Code search to jump directly to a subreddit.
 | `r/foss` | 🟢 Complete | 27,232 | 2/2 | 6 MiB |
 | `r/freesoftware` | 🟢 Complete | 50,103 | 2/2 | 9 MiB |
 | `r/gnu` | 🟢 Complete | 15,632 | 2/2 | 2 MiB |
-| `r/StallmanWasRight` | ⚪ Pending | 172,562 | 0/2 | — |
+| `r/StallmanWasRight` | 🟢 Complete | 172,562 | 2/2 | 25 MiB |
 | `r/linux` | 🟢 Complete | 5,716,560 | 0/2 | — |
 
 </details>
@@ -244,85 +230,85 @@ Expand a category below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>Package managers and reproducible systems</strong> — 1/2 available</summary>
+<summary><strong>Package managers and reproducible systems</strong> — 2/2 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
 | `r/NixOS` | 🟢 Complete | 202,629 | 2/2 | 36 MiB |
-| `r/chocolatey` | ⚪ Pending | 4,521 | 0/2 | — |
+| `r/chocolatey` | 🟢 Complete | 4,521 | 2/2 | 914 KiB |
 
 </details>
 
 <details>
-<summary><strong>Programming languages and runtimes</strong> — 1/19 available</summary>
+<summary><strong>Programming languages and runtimes</strong> — 19/19 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
 | `r/rust` | 🟢 Complete | 1,758,457 | 0/2 | — |
-| `r/golang` | ⚪ Pending | 902,755 | 0/2 | — |
-| `r/Python` | ⚪ Pending | 1,785,861 | 0/2 | — |
-| `r/javascript` | ⚪ Pending | 1,090,069 | 0/2 | — |
-| `r/node` | ⚪ Pending | 562,361 | 0/2 | — |
-| `r/cpp` | ⚪ Pending | 894,710 | 0/2 | — |
-| `r/C_Programming` | ⚪ Pending | 625,423 | 0/2 | — |
-| `r/java` | ⚪ Pending | 681,303 | 0/2 | — |
-| `r/swift` | ⚪ Pending | 379,505 | 0/2 | — |
-| `r/Zig` | ⚪ Pending | 49,585 | 0/2 | — |
-| `r/haskell` | ⚪ Pending | 554,312 | 0/2 | — |
-| `r/ocaml` | ⚪ Pending | 23,938 | 0/2 | — |
-| `r/elixir` | ⚪ Pending | 83,687 | 0/2 | — |
-| `r/erlang` | ⚪ Pending | 10,883 | 0/2 | — |
-| `r/lua` | ⚪ Pending | 68,728 | 0/2 | — |
-| `r/ruby` | ⚪ Pending | 291,041 | 0/2 | — |
-| `r/PHP` | ⚪ Pending | 837,812 | 0/2 | — |
-| `r/Julia` | ⚪ Pending | 48,750 | 0/2 | — |
-| `r/Rlanguage` | ⚪ Pending | 93,922 | 0/2 | — |
+| `r/golang` | 🟢 Complete | 902,755 | 2/2 | 148 MiB |
+| `r/Python` | 🟢 Complete | 1,785,861 | 2/2 | 247 MiB |
+| `r/javascript` | 🟢 Complete | 1,090,069 | 2/2 | 156 MiB |
+| `r/node` | 🟢 Complete | 562,361 | 2/2 | 91 MiB |
+| `r/cpp` | 🟢 Complete | 894,710 | 2/2 | 141 MiB |
+| `r/C_Programming` | 🟢 Complete | 625,423 | 2/2 | 106 MiB |
+| `r/java` | 🟢 Complete | 681,303 | 2/2 | 99 MiB |
+| `r/swift` | 🟢 Complete | 379,505 | 2/2 | 61 MiB |
+| `r/Zig` | 🟢 Complete | 49,585 | 2/2 | 9 MiB |
+| `r/haskell` | 🟢 Complete | 554,312 | 2/2 | 91 MiB |
+| `r/ocaml` | 🟢 Complete | 23,938 | 2/2 | 4 MiB |
+| `r/elixir` | 🟢 Complete | 83,687 | 2/2 | 15 MiB |
+| `r/erlang` | 🟢 Complete | 10,883 | 2/2 | 2 MiB |
+| `r/lua` | 🟢 Complete | 68,728 | 2/2 | 12 MiB |
+| `r/ruby` | 🟢 Complete | 291,041 | 2/2 | 47 MiB |
+| `r/PHP` | 🟢 Complete | 837,812 | 2/2 | 121 MiB |
+| `r/Julia` | 🟢 Complete | 48,750 | 2/2 | 8 MiB |
+| `r/Rlanguage` | 🟢 Complete | 93,922 | 2/2 | 17 MiB |
 
 </details>
 
 <details>
-<summary><strong>Self-hosted applications and services</strong> — 0/8 available</summary>
+<summary><strong>Self-hosted applications and services</strong> — 8/8 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/NextCloud` | ⚪ Pending | 148,605 | 0/2 | — |
-| `r/immich` | ⚪ Pending | 124,682 | 0/2 | — |
-| `r/Paperlessngx` | ⚪ Pending | 8,405 | 0/2 | — |
-| `r/Gitea` | ⚪ Pending | 1,746 | 0/2 | — |
-| `r/forgejo` | ⚪ Pending | 536 | 0/2 | — |
-| `r/vaultwarden` | ⚪ Pending | 5,882 | 0/2 | — |
-| `r/homeassistant` | ⚪ Pending | 2,126,527 | 0/2 | — |
-| `r/Syncthing` | ⚪ Pending | 21,568 | 0/2 | — |
+| `r/NextCloud` | 🟢 Complete | 148,605 | 2/2 | 24 MiB |
+| `r/immich` | 🟢 Complete | 124,682 | 2/2 | 21 MiB |
+| `r/Paperlessngx` | 🟢 Complete | 8,405 | 2/2 | 2 MiB |
+| `r/Gitea` | 🟢 Complete | 1,746 | 2/2 | 378 KiB |
+| `r/forgejo` | 🟢 Complete | 536 | 2/2 | 162 KiB |
+| `r/vaultwarden` | 🟢 Complete | 5,882 | 2/2 | 1 MiB |
+| `r/homeassistant` | 🟢 Complete | 2,126,527 | 2/2 | 350 MiB |
+| `r/Syncthing` | 🟢 Complete | 21,568 | 2/2 | 4 MiB |
 
 </details>
 
 <details>
-<summary><strong>Virtualization, containers, and networking projects</strong> — 2/5 available</summary>
+<summary><strong>Virtualization, containers, and networking projects</strong> — 5/5 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
 | `r/Proxmox` | 🟢 Complete | 464,854 | 2/2 | 81 MiB |
-| `r/qemu_kvm` | ⚪ Pending | 11,727 | 0/2 | — |
+| `r/qemu_kvm` | 🟢 Complete | 11,727 | 2/2 | 3 MiB |
 | `r/LXC` | 🟢 Complete | 3,319 | 2/2 | 514 KiB |
-| `r/opnsense` | ⚪ Pending | 118,764 | 0/2 | — |
-| `r/PFSENSE` | ⚪ Pending | 476,661 | 0/2 | — |
+| `r/opnsense` | 🟢 Complete | 118,764 | 2/2 | 21 MiB |
+| `r/PFSENSE` | 🟢 Complete | 476,661 | 2/2 | 75 MiB |
 
 </details>
 
 <details>
-<summary><strong>Web frameworks and application platforms</strong> — 0/9 available</summary>
+<summary><strong>Web frameworks and application platforms</strong> — 9/9 available</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/reactjs` | ⚪ Pending | 990,669 | 0/2 | — |
-| `r/vuejs` | ⚪ Pending | 258,523 | 0/2 | — |
-| `r/angular` | ⚪ Pending | 92,720 | 0/2 | — |
-| `r/sveltejs` | ⚪ Pending | 171,407 | 0/2 | — |
-| `r/nextjs` | ⚪ Pending | 374,602 | 0/2 | — |
-| `r/laravel` | ⚪ Pending | 305,805 | 0/2 | — |
-| `r/django` | ⚪ Pending | 436,184 | 0/2 | — |
-| `r/flask` | ⚪ Pending | 126,123 | 0/2 | — |
-| `r/FastAPI` | ⚪ Pending | 23,669 | 0/2 | — |
+| `r/reactjs` | 🟢 Complete | 990,669 | 2/2 | 162 MiB |
+| `r/vuejs` | 🟢 Complete | 258,523 | 2/2 | 41 MiB |
+| `r/angular` | 🟢 Complete | 92,720 | 2/2 | 16 MiB |
+| `r/sveltejs` | 🟢 Complete | 171,407 | 2/2 | 28 MiB |
+| `r/nextjs` | 🟢 Complete | 374,602 | 2/2 | 63 MiB |
+| `r/laravel` | 🟢 Complete | 305,805 | 2/2 | 46 MiB |
+| `r/django` | 🟢 Complete | 436,184 | 2/2 | 70 MiB |
+| `r/flask` | 🟢 Complete | 126,123 | 2/2 | 22 MiB |
+| `r/FastAPI` | 🟢 Complete | 23,669 | 2/2 | 4 MiB |
 
 </details>
 
