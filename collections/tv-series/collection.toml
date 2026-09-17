@@ -1,4 +1,5 @@
 title = "TV series"
-state = "planning"
+state = "active"
+mongo_uri = "mongodb://localhost:27019"
 mongo_database = "reddit"
-notes = "Catalogue and selection are not complete."
+notes = "Deliberately bounded one-subreddit TV-series collection: r/bigbangtheory only."

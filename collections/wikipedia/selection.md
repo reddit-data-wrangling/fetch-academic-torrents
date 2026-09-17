@@ -1,23 +1,31 @@
 # Wikipedia panel selection
 
-Status: not selected; discovery and catalogue review are incomplete.
+Status: acquisition approved on 2026-08-13.
 
-Do not populate `targets.txt` directly from the candidate seed. First expand
-and verify discovery, then document:
+The reviewed panel contains all 16 Arctic Shift-verified communities in the
+current Wikipedia/Wikimedia candidate frame. The 2026-07-31 catalogue snapshot
+records approximately 146,137 submissions and 1,351,984 comments (1,498,121
+records total). It is a bounded ecosystem panel, not a comprehensive census of
+all language editions or regional Wikimedia contributor communities.
 
-- whether the panel studies content discovery, editors and governance,
-  Wikimedia projects, technical infrastructure, or a stratified combination;
-- how general discussion, vandalism, humour, and criticism will be separated;
-- whether article-discovery communities and bot-support communities represent
-  the study population or separately analysed modes of Wikipedia reuse;
-- whether sister projects are sampled individually or treated as one stratum;
-- whether Internet Archive and open-data communities belong in the main panel
-  or a separately analysed comparison stratum;
-- the treatment of restricted, inactive, and very small communities;
-- the multilingual and regional sampling frame;
-- minimum activity and archive-volume thresholds; and
-- how existing raw and MongoDB holdings affect acquisition without determining
-  the research sample.
+## Strata
 
-The existing `r/wikipedia` holding is evidence of prior acquisition, not by
-itself a selection decision.
+- General Wikipedia and Wikimedia discussion
+- Article discovery and themed excerpts
+- Wikimedia Commons, structured data, and sister projects
+- MediaWiki software, offline access, bots, and preservation
+- Vandalism, humour, and cultural response
+- The Internet Archive as an explicitly separate comparison community
+
+## Exclusions and limitations
+
+The restricted `r/opendata`, `r/Wikidata`, and `r/wikipedians` candidates are
+excluded because acquisition targets must be verified and accessible. Very
+small verified sister-project communities remain selected because they provide
+distinct historical records. The current frame is primarily English-language;
+it does not support claims about multilingual or regional representation.
+
+The existing `r/wikipedia` raw and MongoDB holding counts as prior acquisition
+evidence and prevents redundant work, but did not determine the broader panel.
+Acquisition runs smallest-first and loads into MongoDB `reddit` at
+`mongodb://localhost:27017`.

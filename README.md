@@ -2,7 +2,8 @@
 
 This repository contains research plans and command-line tools for building
 topic-based Reddit datasets. It currently covers open-source software, Linux,
-movies, science fiction, music, comics, TV series, beer, and tabletop games.
+movies, science fiction, music, comics, TV series, beer, tabletop games, and
+Wikipedia.
 
 The project is a data-collection workspace, not a Python package. It keeps four
 different concepts separate:

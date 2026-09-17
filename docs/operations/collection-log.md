@@ -285,3 +285,24 @@ commit-pinned, resumable, SHA-256-verified month/range downloads and
 `monitor_huggingface_fetch.py` for atomic JSON progress monitoring. A full
 download remains opt-in via `--all`; no archive-scale transfer was started in
 this session.
+
+## 2026-08-13 — tabletop, TBBT, and Wikipedia panels approved
+
+The project owner approved proceeding with the tabletop-games and
+Wikipedia-related catalogues and explicitly bounded the TV-series collection
+to `r/bigbangtheory` alone. The reviewed allowlists contain 60 verified
+tabletop communities, one verified TV-series community, and 16 verified
+Wikipedia/Wikimedia communities. Missing and restricted catalogue entries are
+excluded.
+
+Catalogue snapshots estimate approximately 141.3 million tabletop records,
+944,923 TBBT records, and 1.5 million Wikipedia/Wikimedia records. The existing
+`r/wikipedia` raw and MongoDB holding is reused. The shared supervisor runs all
+remaining targets globally smallest-first in tmux session
+`reddit_tabletop_tv_wikipedia`, validates both zstd captures, and loads each
+target before advancing. Tabletop and TBBT use MongoDB `:27019`; Wikipedia
+retains MongoDB `:27017`. Runtime output is retained at
+`data/logs/tabletop-tv-wikipedia-collection.log`. The first two new targets,
+`r/historicalgaming` and `r/Wikibooks`, completed end-to-end and the worker
+advanced to `r/wikivoyage`, confirming successful queue operation and both
+MongoDB destinations.

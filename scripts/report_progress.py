@@ -23,9 +23,13 @@ SCIFI_DIR = COLLECTIONS_DIR / "sci-fi"
 COMICS_DIR = COLLECTIONS_DIR / "comics"
 MOVIES_DIR = COLLECTIONS_DIR / "movies"
 OSS_DIR = COLLECTIONS_DIR / "oss"
+TABLETOP_DIR = COLLECTIONS_DIR / "tabletop-games"
 RAW_DIR = ROOT / "data" / "raw"
 COMICS_MOVIES_STATE = ROOT / "data" / "logs" / "comics-movies-state.json"
 OSS_STATE = ROOT / "data" / "logs" / "oss-state.json"
+TABLETOP_TV_WIKIPEDIA_STATE = (
+    ROOT / "data" / "logs" / "tabletop-tv-wikipedia-state.json"
+)
 DEFAULT_OUTPUT = ROOT / "COLLECTION_PROGRESS.md"
 DEFAULT_COMICS_MOVIES_OUTPUT = ROOT / "COMICS_MOVIES_PROGRESS.md"
 MONGO_COMPLETE_CACHE: dict[tuple[str, str, tuple[str, ...]], set[str]] = {}
@@ -132,6 +136,18 @@ def read_oss_state() -> dict:
         return {}
 
 
+def read_tabletop_tv_wikipedia_state() -> dict:
+    if not TABLETOP_TV_WIKIPEDIA_STATE.is_file():
+        return {}
+    try:
+        payload = json.loads(
+            TABLETOP_TV_WIKIPEDIA_STATE.read_text(encoding="utf-8")
+        )
+        return payload if isinstance(payload, dict) else {}
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+
 def raw_files() -> tuple[dict[tuple[str, str], int], int]:
     files: dict[tuple[str, str], int] = {}
     total_bytes = 0
@@ -147,7 +163,11 @@ def raw_files() -> tuple[dict[tuple[str, str], int], int]:
     return files, total_bytes
 
 
-def completed_in_mongo(config: dict, names: list[str]) -> set[str]:
+def completed_in_mongo(
+    config: dict,
+    names: list[str],
+    catalog: dict[str, dict] | None = None,
+) -> set[str]:
     """Return requested communities present in both Mongo collections.
 
     Restricting ``distinct`` to the requested subreddit names lets MongoDB use
@@ -206,7 +226,26 @@ def completed_in_mongo(config: dict, names: list[str]) -> set[str]:
 
         submissions = present_in(db.submissions)
         comments = present_in(db.comments)
-        complete = submissions & comments
+        catalogue = catalog or {}
+        complete = {
+            key
+            for key in requested_variants
+            if (
+                key in submissions
+                or (
+                    key in catalogue
+                    and catalogue[key].get("archive", {}).get("posts") in {None, 0}
+                )
+            )
+            and (
+                key in comments
+                or (
+                    key in catalogue
+                    and catalogue[key].get("archive", {}).get("comments")
+                    in {None, 0}
+                )
+            )
+        }
         MONGO_COMPLETE_CACHE[cache_key] = complete
         return complete
     except PyMongoError as exc:
@@ -249,6 +288,7 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
     raw, total_raw_bytes = raw_files()
     comics_movies_worker_state = read_comics_movies_state()
     oss_worker_state = read_oss_state()
+    tabletop_tv_wikipedia_worker_state = read_tabletop_tv_wikipedia_state()
     themes: list[dict] = []
 
     for config_path in sorted(COLLECTIONS_DIR.glob("*/collection.toml")):
@@ -265,9 +305,12 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
         }
         catalog = read_catalog(directory / "catalog.json")
         progress = read_progress(directory / "progress.md")
-        worker_state = (
-            oss_worker_state if slug == "oss" else comics_movies_worker_state
-        )
+        if slug == "oss":
+            worker_state = oss_worker_state
+        elif slug in {"tabletop-games", "tv-series", "wikipedia"}:
+            worker_state = tabletop_tv_wikipedia_worker_state
+        else:
+            worker_state = comics_movies_worker_state
         mongo_names = [
             *candidates,
             *(item["subreddit"] for item in catalog.values()),
@@ -288,8 +331,11 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
             "music",
             "oss",
             "sci-fi",
+            "tabletop-games",
+            "tv-series",
+            "wikipedia",
         }:
-            mongo_complete = completed_in_mongo(config, mongo_names)
+            mongo_complete = completed_in_mongo(config, mongo_names, catalog)
         else:
             mongo_complete = set()
 
@@ -356,6 +402,9 @@ def collect_state(only_slug: str | None = None) -> tuple[list[dict], int]:
                 "music",
                 "oss",
                 "sci-fi",
+                "tabletop-games",
+                "tv-series",
+                "wikipedia",
             }:
                 status = "loading" if present == 2 else "partial" if present else "pending"
                 percent = 75 if present == 2 else 50 if present else 0
@@ -1677,6 +1726,171 @@ def render_oss_dashboard(themes: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def render_tabletop_dashboard(themes: list[dict]) -> str:
+    theme = next(item for item in themes if item["slug"] == "tabletop-games")
+    panel = [
+        item for item in theme["subreddits"] if item["target_order"] is not None
+    ]
+    excluded = [item for item in theme["subreddits"] if not item["selected"]]
+    complete = sum(item["status"] == "complete" for item in panel)
+    active = sum(item["status"] in {"fetching", "loading"} for item in panel)
+    partial = sum(item["status"] == "partial" for item in panel)
+    remaining = len(panel) - complete
+    completion_percent = round(complete / len(panel) * 100) if panel else 0
+    expected = sum(item["expected"] for item in panel)
+    raw_bytes = sum(item["raw_bytes"] for item in panel)
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    worker_state = read_tabletop_tv_wikipedia_state()
+    queue = sorted(
+        (item for item in panel if item["status"] != "complete"),
+        key=lambda item: (
+            item["expected"] or 10**30,
+            item["target_order"] or 10**9,
+        ),
+    )
+
+    categories: dict[str, list[dict]] = {}
+    for item in panel:
+        categories.setdefault(item["category"], []).append(item)
+
+    worker_status = str(worker_state.get("status", "not started"))
+    worker_collection = str(worker_state.get("collection", ""))
+    worker_subreddit = str(worker_state.get("subreddit", ""))
+    worker_activity = worker_status
+    if worker_collection and worker_subreddit:
+        worker_activity = (
+            f"{worker_status} {worker_collection}:r/{worker_subreddit} "
+            f"({worker_state.get('position', '?')}/"
+            f"{worker_state.get('queue_size', '?')})"
+        )
+    updated_at = str(worker_state.get("updated_at", "not yet recorded"))
+
+    lines = [
+        "# Tabletop games subreddit collection dashboard",
+        "",
+        f"_Refreshed {generated_at} from the shared worker state, tabletop "
+        "catalogue, `targets.txt`, MongoDB evidence, and `data/raw/`._",
+        "",
+        "> Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). "
+        "The shared tmux worker refreshes this file at each acquisition stage.",
+        "",
+        "## Status",
+        "",
+        "| Panel | Complete | Active capture/load | Partial raw | Remaining | Expected records | Raw data | Workflow |",
+        "| ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |",
+        f"| {len(panel)} | {complete} | {active} | {partial} | {remaining} | "
+        f"{expected:,} | {human_bytes(raw_bytes)} | `{theme['state']}` |",
+        "",
+        f"**MongoDB completion:** {progress_bar(completion_percent, 24)}",
+        "",
+        f"- shared worker: `{markdown(worker_activity)}`",
+        f"- worker state updated: `{markdown(updated_at)}`",
+        "- tmux session: `reddit_tabletop_tv_wikipedia`",
+        "- runtime log: `data/logs/tabletop-tv-wikipedia-collection.log`",
+        "- destination: MongoDB `localhost:27019`, database `reddit`",
+        "- payload: submissions and comments",
+        "- queue policy: one low-priority worker, globally smallest expected capture first",
+        "- completion gate: both MongoDB collections and two decodable raw files per target",
+        "",
+        "## Next tabletop targets",
+        "",
+        "The shared queue may interleave targets from TV series and Wikipedia.",
+        "",
+        "| # | Subreddit | Stratum | Status | Expected records | Existing raw |",
+        "| ---: | --- | --- | --- | ---: | ---: |",
+    ]
+    for position, item in enumerate(queue[:20], start=1):
+        lines.append(
+            f"| {position} | `r/{markdown(item['name'])}` | "
+            f"{markdown(item['category'])} | {status_label(item['status'])} | "
+            f"{item['expected']:,} | {item['raw_files']}/2 files |"
+        )
+    if not queue:
+        lines.append("| — | Queue complete | — | — | — | — |")
+
+    lines.extend(
+        [
+            "",
+            "## Progress by stratum",
+            "",
+            "| Stratum | Complete | Tracked | Progress | Expected records | Raw data |",
+            "| --- | ---: | ---: | --- | ---: | ---: |",
+        ]
+    )
+    for category, items in sorted(
+        categories.items(), key=lambda row: row[0].casefold()
+    ):
+        category_complete = sum(item["status"] == "complete" for item in items)
+        category_percent = round(category_complete / len(items) * 100)
+        lines.append(
+            f"| {markdown(category)} | {category_complete} | {len(items)} | "
+            f"{progress_bar(category_percent, 10)} | "
+            f"{sum(item['expected'] for item in items):,} | "
+            f"{human_bytes(sum(item['raw_bytes'] for item in items))} |"
+        )
+
+    excluded_by_verification = Counter(
+        item["verification"] or "uncatalogued" for item in excluded
+    )
+    lines.extend(
+        [
+            "",
+            "## Selection boundary",
+            "",
+            f"The acquisition panel contains {len(panel)} reviewed communities; "
+            f"{len(excluded)} catalogue candidates are outside it.",
+            "",
+            "| Excluded catalogue status | Communities |",
+            "| --- | ---: |",
+        ]
+    )
+    for verification, count in sorted(excluded_by_verification.items()):
+        lines.append(f"| {markdown(verification)} | {count} |")
+
+    lines.extend(
+        [
+            "",
+            "## All panel communities",
+            "",
+            "Expand a stratum below. Use VS Code search to jump directly to a subreddit.",
+            "",
+        ]
+    )
+    for category, items in sorted(
+        categories.items(), key=lambda row: row[0].casefold()
+    ):
+        items.sort(key=lambda item: item["target_order"] or 10**9)
+        category_complete = sum(item["status"] == "complete" for item in items)
+        lines.extend(
+            [
+                "<details>",
+                f"<summary><strong>{markdown(category)}</strong> — "
+                f"{category_complete}/{len(items)} complete</summary>",
+                "",
+                "| Subreddit | Status | Expected records | Raw files | Raw size |",
+                "| --- | --- | ---: | ---: | ---: |",
+            ]
+        )
+        for item in items:
+            lines.append(
+                f"| `r/{markdown(item['name'])}` | {status_label(item['status'])} | "
+                f"{item['expected']:,} | {item['raw_files']}/2 | "
+                f"{human_bytes(item['raw_bytes']) if item['raw_bytes'] else '—'} |"
+            )
+        lines.extend(["", "</details>", ""])
+
+    lines.extend(
+        [
+            "---",
+            "",
+            "🟢 present in both MongoDB collections · 🟠 fetching/validating/loading · "
+            "🟡 one raw file present · ⚪ pending",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
 def write_report(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
@@ -1729,13 +1943,26 @@ def main() -> None:
         default=OSS_DIR / "dashboard.md",
     )
     parser.add_argument(
+        "--tabletop-output",
+        type=Path,
+        default=TABLETOP_DIR / "dashboard.md",
+    )
+    parser.add_argument(
         "--only-oss",
         action="store_true",
         help="refresh only the OSS dashboard without querying other collections",
     )
+    parser.add_argument(
+        "--only-tabletop",
+        action="store_true",
+        help="refresh only the tabletop dashboard without querying other collections",
+    )
     args = parser.parse_args()
+    only_slug = (
+        "oss" if args.only_oss else "tabletop-games" if args.only_tabletop else None
+    )
     try:
-        themes, total_raw_bytes = collect_state("oss" if args.only_oss else None)
+        themes, total_raw_bytes = collect_state(only_slug)
     except MongoCompletionUnavailable as exc:
         # A transient database problem must not replace a correct dashboard
         # with made-up zeroes.  Leave the last successful reports in place and
@@ -1751,8 +1978,12 @@ def main() -> None:
     comics_output = args.comics_output.resolve()
     movies_output = args.movies_output.resolve()
     oss_output = args.oss_output.resolve()
+    tabletop_output = args.tabletop_output.resolve()
     if args.only_oss:
         write_report(oss_output, render_oss_dashboard(themes))
+        return
+    if args.only_tabletop:
+        write_report(tabletop_output, render_tabletop_dashboard(themes))
         return
     write_report(output, render(themes, total_raw_bytes))
     write_report(music_output, render_music_dashboard(themes))
@@ -1772,6 +2003,7 @@ def main() -> None:
         render_comics_movies_track_dashboard(themes, "movies"),
     )
     write_report(oss_output, render_oss_dashboard(themes))
+    write_report(tabletop_output, render_tabletop_dashboard(themes))
 
 
 if __name__ == "__main__":

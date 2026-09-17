@@ -1,4 +1,5 @@
 title = "Tabletop games"
-state = "planning"
+state = "active"
+mongo_uri = "mongodb://localhost:27019"
 mongo_database = "reddit"
-notes = "Catalogue created from the supplied tabletop-games taxonomy; selection is not complete."
+notes = "Reviewed 60-subreddit tabletop census across ten supplied taxonomy strata; acquisition runs smallest-first."

@@ -1,1 +1,29 @@
-# No reviewed acquisition targets yet.
+# Reviewed verified Wikipedia/Wikimedia panel approved 2026-08-13.
+
+## General Wikipedia and Wikimedia discussion
+wikipedia
+wikimedia
+
+## Article discovery and themed excerpts
+CreepyWikipedia
+WikipediaRandomness
+
+## Wikimedia Commons and structured data
+WCommons
+WData
+
+## Wikimedia sister projects
+wiktionary
+wikisource
+wikivoyage
+Wikibooks
+
+## Software, offline access, preservation, and tools
+mediawiki
+Kiwix
+internetarchive
+wikipedia_answer_bot
+
+## Vandalism, humour, and cultural response
+WikipediaVandalism
+wikipediamemes

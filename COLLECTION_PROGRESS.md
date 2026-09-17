@@ -1,6 +1,6 @@
 # Reddit collection monitor
 
-_Refreshed 2026-08-10 13:06 UTC from collection files and `data/raw/`._
+_Refreshed 2026-08-17 12:20 UTC from collection files and `data/raw/`._
 
 > Open this file with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`).
 
@@ -8,9 +8,9 @@ _Refreshed 2026-08-10 13:06 UTC from collection files and `data/raw/`._
 
 | Themes | Theme/subreddit rows | Unique subreddits | Complete rows | Active rows | Partial rows | Pending rows | Raw `.zst` on disk |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10 | 609 | 590 | 504 | 0 | 0 | 105 | 66.9 GiB |
+| 10 | 601 | 582 | 596 | 0 | 0 | 5 | 106.8 GiB |
 
-**Overall workflow-stage score:** `█████████████████░░░` 83%
+**Overall workflow-stage score:** `████████████████████` 99%
 
 Status totals count theme/subreddit rows, so a subreddit tracked by two themes is counted in both; **Unique subreddits** is deduplicated. The workflow-stage score is the unweighted mean of each row's reported progress, not the share of expected records acquired. Raw size covers every matching file currently in `data/raw/`.
 
@@ -24,10 +24,10 @@ Status totals count theme/subreddit rows, so a subreddit tracked by two themes i
 | Movies | `active` | `████████████` 100% | 42 | 0 | 0 | 0 |
 | Music | `active` | `████████████` 96% | 125 | 0 | 0 | 5 |
 | Open-source software | `active` | `████████████` 100% | 120 | 0 | 0 | 0 |
-| Science fiction | `active` | `█████████░░░` 75% | 49 | 0 | 0 | 16 |
-| Tabletop games | `planning` | `░░░░░░░░░░░░` 0% | 0 | 0 | 0 | 65 |
-| TV series | `planning` | `░░░░░░░░░░░░` 0% | 0 | 0 | 0 | 1 |
-| Wikipedia | `planning` | `█░░░░░░░░░░░` 5% | 1 | 0 | 0 | 18 |
+| Science fiction | `active` | `████████████` 100% | 65 | 0 | 0 | 0 |
+| Tabletop games | `active` | `████████████` 100% | 60 | 0 | 0 | 0 |
+| TV series | `active` | `████████████` 100% | 1 | 0 | 0 | 0 |
+| Wikipedia | `active` | `████████████` 100% | 16 | 0 | 0 | 0 |
 
 ## Progress by subreddit
 
@@ -565,7 +565,7 @@ _10 discovery candidates are outside the active reviewed scope and are not count
 </details>
 
 <details>
-<summary><strong>Science fiction</strong> — 49/65 complete · 75%</summary>
+<summary><strong>Science fiction</strong> — 65/65 complete · 100%</summary>
 
 _Reviewed 65-subreddit stratified cross-media panel; acquisition runs smallest-first._
 
@@ -573,15 +573,15 @@ _99 discovery candidates are outside the active reviewed scope and are not count
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
-| `r/scifi` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/scifi` | General discussion and criticism | 🟢 Complete | `████████` 100% | 484 MiB |
 | `r/sciencefiction` | General discussion and criticism | 🟢 Complete | `████████` 100% | 109 MiB |
 | `r/printSF` | General discussion and criticism | 🟢 Complete | `████████` 100% | 171 MiB |
-| `r/AskScienceFiction` | General discussion and criticism | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/AskScienceFiction` | General discussion and criticism | 🟢 Complete | `████████` 100% | 477 MiB |
 | `r/ScienceFictionBooks` | General discussion and criticism | 🟢 Complete | `████████` 100% | 5 MiB |
 | `r/ScienceFictionMovies` | General discussion and criticism | 🟢 Complete | `████████` 100% | 205 KiB |
 | `r/SciFiTV` | General discussion and criticism | 🟢 Complete | `████████` 100% | 3 MiB |
 | `r/scifiwriting` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 87 MiB |
-| `r/worldbuilding` | Writing, worldbuilding, and publishing | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/worldbuilding` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 1.3 GiB |
 | `r/SpeculativeEvolution` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 86 MiB |
 | `r/ImaginaryTechnology` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 21 MiB |
 | `r/ImaginaryFuturism` | Writing, worldbuilding, and publishing | 🟢 Complete | `████████` 100% | 5 MiB |
@@ -607,11 +607,11 @@ _99 discovery candidates are outside the active reviewed scope and are not count
 | `r/alien` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 25 MiB |
 | `r/predator` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 49 MiB |
 | `r/TheExpanse` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 209 MiB |
-| `r/Stargate` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/Stargate` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 279 MiB |
 | `r/BSG` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 46 MiB |
 | `r/babylon5` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 67 MiB |
 | `r/farscape` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 12 MiB |
-| `r/doctorwho` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/doctorwho` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 601 MiB |
 | `r/RedDwarf` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 36 MiB |
 | `r/firefly` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 56 MiB |
 | `r/fringe` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 23 MiB |
@@ -621,138 +621,134 @@ _99 discovery candidates are outside the active reviewed scope and are not count
 | `r/ForAllMankindTV` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 46 MiB |
 | `r/12Monkeys` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 8 MiB |
 | `r/alteredcarbon` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 11 MiB |
-| `r/westworld` | Major literary and screen universes | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Gundam` | Science-fiction anime | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/westworld` | Major literary and screen universes | 🟢 Complete | `████████` 100% | 208 MiB |
+| `r/Gundam` | Science-fiction anime | 🟢 Complete | `████████` 100% | 557 MiB |
 | `r/evangelion` | Science-fiction anime | 🟢 Complete | `████████` 100% | 228 MiB |
 | `r/Ghost_in_the_Shell` | Science-fiction anime | 🟢 Complete | `████████` 100% | 31 MiB |
-| `r/masseffect` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/halo` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DestinyTheGame` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/NoMansSkyTheGame` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/EliteDangerous` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Stellaris` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/RimWorld` | Science-fiction games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/StarWars` | Star Wars ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/masseffect` | Science-fiction games | 🟢 Complete | `████████` 100% | 944 MiB |
+| `r/halo` | Science-fiction games | 🟢 Complete | `████████` 100% | 1.6 GiB |
+| `r/DestinyTheGame` | Science-fiction games | 🟢 Complete | `████████` 100% | 4.9 GiB |
+| `r/NoMansSkyTheGame` | Science-fiction games | 🟢 Complete | `████████` 100% | 1.5 GiB |
+| `r/EliteDangerous` | Science-fiction games | 🟢 Complete | `████████` 100% | 1.1 GiB |
+| `r/Stellaris` | Science-fiction games | 🟢 Complete | `████████` 100% | 741 MiB |
+| `r/RimWorld` | Science-fiction games | 🟢 Complete | `████████` 100% | 866 MiB |
+| `r/StarWars` | Star Wars ecosystem | 🟢 Complete | `████████` 100% | 2.3 GiB |
 | `r/MawInstallation` | Star Wars ecosystem | 🟢 Complete | `████████` 100% | 171 MiB |
 | `r/StarWarsEU` | Star Wars ecosystem | 🟢 Complete | `████████` 100% | 166 MiB |
-| `r/startrek` | Star Trek ecosystem | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/startrek` | Star Trek ecosystem | 🟢 Complete | `████████` 100% | 946 MiB |
 | `r/DaystromInstitute` | Star Trek ecosystem | 🟢 Complete | `████████` 100% | 208 MiB |
 | `r/Treknobabble` | Star Trek ecosystem | 🟢 Complete | `████████` 100% | 13 MiB |
 
 </details>
 
 <details>
-<summary><strong>Tabletop games</strong> — 0/65 complete · 0%</summary>
+<summary><strong>Tabletop games</strong> — 60/60 complete · 100%</summary>
 
-_Catalogue created from the supplied tabletop-games taxonomy; selection is not complete._
+_Reviewed 60-subreddit tabletop census across ten supplied taxonomy strata; acquisition runs smallest-first._
+
+_5 discovery candidates are outside the active reviewed scope and are not counted as pending._
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
-| `r/boardgames` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tabletop` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/boardgamegeek` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/soloboardgaming` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Boardgamedeals` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/boardgamerecommender` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/boardgamephotos` | General tabletop gaming, discovery, and reviews | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tabletopgamedesign` | Design, publishing, crowdfunding, and print-and-play | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BoardgameDesign` | Design, publishing, crowdfunding, and print-and-play | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/gamedesign` | Design, publishing, crowdfunding, and print-and-play | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/kickstarter` | Design, publishing, crowdfunding, and print-and-play | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/printandplay` | Design, publishing, crowdfunding, and print-and-play | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/rpg` | General tabletop RPGs and RPG design | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/RPGdesign` | General tabletop RPGs and RPG design | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/osr` | General tabletop RPGs and RPG design | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/NSRRPG` | General tabletop RPGs and RPG design | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/rpg_gamers` | General tabletop RPGs and RPG design | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DnD` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/dndnext` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DMAcademy` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DnDBehindTheScreen` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DnDHomebrew` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/UnearthedArcana` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/adnd` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/DungeonsAndDragons35e` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/4eDnD` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/dnd4e` | Dungeons & Dragons | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Pathfinder_RPG` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Pathfinder2e` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/callofcthulhu` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WhiteWolfRPG` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Shadowrun` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/traveller` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/cyberpunkred` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/40krpg` | Pathfinder and other RPG systems | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/minipainting` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/PrintedMinis` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TerrainBuilding` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wargaming` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Warhammer` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Warhammer40k` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/ageofsigmar` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/killteam` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/historicalgaming` | Miniatures, terrain, and wargames | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Catan` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/TerraformingMarsGame` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/spiritisland` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Gloomhaven` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/arkhamhorrorlcg` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/rootgame` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wingspan` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/twilightimperium` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/dominion` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Carcassonne` | Individual board games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/magicTCG` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/EDH` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/spikes` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/pkmntcg` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/yugioh` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/FleshandBloodTCG` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Lorcana` | Collectible card games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/chess` | Classic and abstract games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/baduk` | Classic and abstract games | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/tabletopsimulator` | Digital tabletop adaptations | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/BGA` | Digital tabletop adaptations | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/boardgames` | General tabletop gaming, discovery, and reviews | 🟢 Complete | `████████` 100% | 1.3 GiB |
+| `r/tabletop` | General tabletop gaming, discovery, and reviews | 🟢 Complete | `████████` 100% | 16 MiB |
+| `r/soloboardgaming` | General tabletop gaming, discovery, and reviews | 🟢 Complete | `████████` 100% | 83 MiB |
+| `r/Boardgamedeals` | General tabletop gaming, discovery, and reviews | 🟢 Complete | `████████` 100% | 26 MiB |
+| `r/tabletopgamedesign` | Design, publishing, crowdfunding, and print-and-play | 🟢 Complete | `████████` 100% | 100 MiB |
+| `r/BoardgameDesign` | Design, publishing, crowdfunding, and print-and-play | 🟢 Complete | `████████` 100% | 29 MiB |
+| `r/gamedesign` | Design, publishing, crowdfunding, and print-and-play | 🟢 Complete | `████████` 100% | 138 MiB |
+| `r/kickstarter` | Design, publishing, crowdfunding, and print-and-play | 🟢 Complete | `████████` 100% | 71 MiB |
+| `r/printandplay` | Design, publishing, crowdfunding, and print-and-play | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/rpg` | General tabletop RPGs and RPG design | 🟢 Complete | `████████` 100% | 945 MiB |
+| `r/RPGdesign` | General tabletop RPGs and RPG design | 🟢 Complete | `████████` 100% | 201 MiB |
+| `r/osr` | General tabletop RPGs and RPG design | 🟢 Complete | `████████` 100% | 163 MiB |
+| `r/NSRRPG` | General tabletop RPGs and RPG design | 🟢 Complete | `████████` 100% | 755 KiB |
+| `r/rpg_gamers` | General tabletop RPGs and RPG design | 🟢 Complete | `████████` 100% | 152 MiB |
+| `r/DnD` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 3.1 GiB |
+| `r/dndnext` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 1.5 GiB |
+| `r/DMAcademy` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 1012 MiB |
+| `r/DnDBehindTheScreen` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 108 MiB |
+| `r/DnDHomebrew` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 172 MiB |
+| `r/UnearthedArcana` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 278 MiB |
+| `r/adnd` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 23 MiB |
+| `r/DungeonsAndDragons35e` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 7 MiB |
+| `r/4eDnD` | Dungeons & Dragons | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/Pathfinder_RPG` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 565 MiB |
+| `r/Pathfinder2e` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 564 MiB |
+| `r/callofcthulhu` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 62 MiB |
+| `r/WhiteWolfRPG` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 201 MiB |
+| `r/Shadowrun` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 148 MiB |
+| `r/traveller` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 34 MiB |
+| `r/cyberpunkred` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 72 MiB |
+| `r/40krpg` | Pathfinder and other RPG systems | 🟢 Complete | `████████` 100% | 34 MiB |
+| `r/minipainting` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 526 MiB |
+| `r/PrintedMinis` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 82 MiB |
+| `r/TerrainBuilding` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 88 MiB |
+| `r/wargaming` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 47 MiB |
+| `r/Warhammer` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 443 MiB |
+| `r/Warhammer40k` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 1.6 GiB |
+| `r/ageofsigmar` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 310 MiB |
+| `r/killteam` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 212 MiB |
+| `r/historicalgaming` | Miniatures, terrain, and wargames | 🟢 Complete | `████████` 100% | 6 KiB |
+| `r/Catan` | Individual board games | 🟢 Complete | `████████` 100% | 40 MiB |
+| `r/TerraformingMarsGame` | Individual board games | 🟢 Complete | `████████` 100% | 14 MiB |
+| `r/spiritisland` | Individual board games | 🟢 Complete | `████████` 100% | 32 MiB |
+| `r/Gloomhaven` | Individual board games | 🟢 Complete | `████████` 100% | 103 MiB |
+| `r/arkhamhorrorlcg` | Individual board games | 🟢 Complete | `████████` 100% | 97 MiB |
+| `r/rootgame` | Individual board games | 🟢 Complete | `████████` 100% | 27 MiB |
+| `r/wingspan` | Individual board games | 🟢 Complete | `████████` 100% | 12 MiB |
+| `r/twilightimperium` | Individual board games | 🟢 Complete | `████████` 100% | 66 MiB |
+| `r/dominion` | Individual board games | 🟢 Complete | `████████` 100% | 32 MiB |
+| `r/Carcassonne` | Individual board games | 🟢 Complete | `████████` 100% | 6 MiB |
+| `r/magicTCG` | Collectible card games | 🟢 Complete | `████████` 100% | 2.4 GiB |
+| `r/EDH` | Collectible card games | 🟢 Complete | `████████` 100% | 1.7 GiB |
+| `r/spikes` | Collectible card games | 🟢 Complete | `████████` 100% | 203 MiB |
+| `r/pkmntcg` | Collectible card games | 🟢 Complete | `████████` 100% | 121 MiB |
+| `r/yugioh` | Collectible card games | 🟢 Complete | `████████` 100% | 983 MiB |
+| `r/FleshandBloodTCG` | Collectible card games | 🟢 Complete | `████████` 100% | 46 MiB |
+| `r/Lorcana` | Collectible card games | 🟢 Complete | `████████` 100% | 97 MiB |
+| `r/chess` | Classic and abstract games | 🟢 Complete | `████████` 100% | 838 MiB |
+| `r/baduk` | Classic and abstract games | 🟢 Complete | `████████` 100% | 74 MiB |
+| `r/tabletopsimulator` | Digital tabletop adaptations | 🟢 Complete | `████████` 100% | 20 MiB |
 
 </details>
 
 <details>
-<summary><strong>TV series</strong> — 0/1 complete · 0%</summary>
+<summary><strong>TV series</strong> — 1/1 complete · 100%</summary>
 
-_Catalogue and selection are not complete._
+_Deliberately bounded one-subreddit TV-series collection: r/bigbangtheory only._
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
-| `r/bigbangtheory` | Explicit show-level inclusion | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/bigbangtheory` | Uncategorised | 🟢 Complete | `████████` 100% | 106 MiB |
 
 </details>
 
 <details>
-<summary><strong>Wikipedia</strong> — 1/19 complete · 5%</summary>
+<summary><strong>Wikipedia</strong> — 16/16 complete · 100%</summary>
 
-_Wikipedia and Wikimedia catalogue; discovery and panel selection are not complete._
+_Reviewed 16-subreddit Wikipedia/Wikimedia ecosystem panel; acquisition runs smallest-first._
+
+_3 discovery candidates are outside the active reviewed scope and are not counted as pending._
 
 | Subreddit | Category | Status | Progress | Raw size |
 | --- | --- | --- | ---: | ---: |
 | `r/wikipedia` | General Wikipedia and Wikimedia discussion | 🟢 Complete | `████████` 100% | 157 MiB |
-| `r/wikimedia` | General Wikipedia and Wikimedia discussion | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wikipedians` | Contributors, editing, and governance | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/CreepyWikipedia` | Article discovery and themed excerpts | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WikipediaRandomness` | Article discovery and themed excerpts | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WCommons` | Wikimedia Commons and structured data | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WData` | Wikimedia Commons and structured data | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Wikidata` | Wikimedia Commons and structured data | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wiktionary` | Wikimedia sister projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wikisource` | Wikimedia sister projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wikivoyage` | Wikimedia sister projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Wikibooks` | Wikimedia sister projects | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/mediawiki` | Software, offline access, and preservation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/Kiwix` | Software, offline access, and preservation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/internetarchive` | Software, offline access, and preservation | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wikipedia_answer_bot` | Wikipedia bots and tools | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/opendata` | Adjacent open knowledge and data | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/WikipediaVandalism` | Vandalism, humour, and cultural response | ⚪ Pending | `░░░░░░░░` 0% | — |
-| `r/wikipediamemes` | Vandalism, humour, and cultural response | ⚪ Pending | `░░░░░░░░` 0% | — |
+| `r/wikimedia` | General Wikipedia and Wikimedia discussion | 🟢 Complete | `████████` 100% | 61 KiB |
+| `r/CreepyWikipedia` | Article discovery and themed excerpts | 🟢 Complete | `████████` 100% | 14 MiB |
+| `r/WikipediaRandomness` | Article discovery and themed excerpts | 🟢 Complete | `████████` 100% | 1 MiB |
+| `r/WCommons` | Wikimedia Commons and structured data | 🟢 Complete | `████████` 100% | 13 KiB |
+| `r/WData` | Wikimedia Commons and structured data | 🟢 Complete | `████████` 100% | 25 KiB |
+| `r/wiktionary` | Wikimedia sister projects | 🟢 Complete | `████████` 100% | 101 KiB |
+| `r/wikisource` | Wikimedia sister projects | 🟢 Complete | `████████` 100% | 26 KiB |
+| `r/wikivoyage` | Wikimedia sister projects | 🟢 Complete | `████████` 100% | 7 KiB |
+| `r/Wikibooks` | Wikimedia sister projects | 🟢 Complete | `████████` 100% | 4 KiB |
+| `r/mediawiki` | Software, offline access, preservation, and tools | 🟢 Complete | `████████` 100% | 1 MiB |
+| `r/Kiwix` | Software, offline access, preservation, and tools | 🟢 Complete | `████████` 100% | 1 MiB |
+| `r/internetarchive` | Software, offline access, preservation, and tools | 🟢 Complete | `████████` 100% | 5 MiB |
+| `r/wikipedia_answer_bot` | Software, offline access, preservation, and tools | 🟢 Complete | `████████` 100% | 248 KiB |
+| `r/WikipediaVandalism` | Vandalism, humour, and cultural response | 🟢 Complete | `████████` 100% | 15 MiB |
+| `r/wikipediamemes` | Vandalism, humour, and cultural response | 🟢 Complete | `████████` 100% | 243 KiB |
 
 </details>
 

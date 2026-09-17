@@ -1,1 +1,2 @@
-# No reviewed acquisition targets yet.
+# Deliberately bounded case study approved 2026-08-13.
+bigbangtheory

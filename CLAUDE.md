@@ -5,8 +5,8 @@ Guidance for coding agents working in this repository.
 ## Purpose and source of truth
 
 This is a research-planning and data-collection workspace, not a Python
-library. It supports nine domain collections: OSS, Linux, movies, science
-fiction, music, comics, TV series, beer, and tabletop games.
+library. It supports ten domain collections: OSS, Linux, movies, science
+fiction, music, comics, TV series, beer, tabletop games, and Wikipedia.
 
 Use these documents in order:
 

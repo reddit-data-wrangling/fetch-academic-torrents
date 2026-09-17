@@ -30,7 +30,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=bigbangtheory"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     }

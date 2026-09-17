@@ -1,6 +1,6 @@
 # Science fiction subreddit collection dashboard
 
-_Refreshed 2026-08-10 13:06 UTC from MongoDB, the sci-fi catalogue, `targets.txt`, and `data/raw/`._
+_Refreshed 2026-08-17 12:20 UTC from MongoDB, the sci-fi catalogue, `targets.txt`, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux worker refreshes this file after every successful load.
 
@@ -8,9 +8,9 @@ _Refreshed 2026-08-10 13:06 UTC from MongoDB, the sci-fi catalogue, `targets.txt
 
 | Panel | Complete | Active capture/load | Partial raw | Remaining | Expected records | Raw data | Workflow |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 65 | 49 | 0 | 0 | 16 | 174,577,127 | 2.9 GiB | `active` |
+| 65 | 65 | 0 | 0 | 0 | 174,577,127 | 21.5 GiB | `active` |
 
-**MongoDB completion:** `██████████████████░░░░░░` 75%
+**MongoDB completion:** `████████████████████████` 100%
 
 - tmux session: `reddit_scifi_collection`
 - runtime log: `data/logs/scifi-collection.log`
@@ -22,36 +22,22 @@ _Refreshed 2026-08-10 13:06 UTC from MongoDB, the sci-fi catalogue, `targets.txt
 
 | # | Subreddit | Stratum | Status | Expected records | Existing raw |
 | ---: | --- | --- | --- | ---: | ---: |
-| 1 | `r/westworld` | Major literary and screen universes | ⚪ Pending | 1,801,100 | 0/2 files |
-| 2 | `r/Stargate` | Major literary and screen universes | ⚪ Pending | 2,159,535 | 0/2 files |
-| 3 | `r/AskScienceFiction` | General discussion and criticism | ⚪ Pending | 3,356,255 | 0/2 files |
-| 4 | `r/scifi` | General discussion and criticism | ⚪ Pending | 3,984,602 | 0/2 files |
-| 5 | `r/Gundam` | Science-fiction anime | ⚪ Pending | 4,237,557 | 0/2 files |
-| 6 | `r/doctorwho` | Major literary and screen universes | ⚪ Pending | 5,087,363 | 0/2 files |
-| 7 | `r/Stellaris` | Science-fiction games | ⚪ Pending | 5,422,488 | 0/2 files |
-| 8 | `r/worldbuilding` | Writing, worldbuilding, and publishing | ⚪ Pending | 6,043,213 | 0/2 files |
-| 9 | `r/RimWorld` | Science-fiction games | ⚪ Pending | 6,781,814 | 0/2 files |
-| 10 | `r/masseffect` | Science-fiction games | ⚪ Pending | 7,314,585 | 0/2 files |
-| 11 | `r/startrek` | Star Trek ecosystem | ⚪ Pending | 7,616,164 | 0/2 files |
-| 12 | `r/EliteDangerous` | Science-fiction games | ⚪ Pending | 9,092,907 | 0/2 files |
-| 13 | `r/NoMansSkyTheGame` | Science-fiction games | ⚪ Pending | 11,631,414 | 0/2 files |
-| 14 | `r/halo` | Science-fiction games | ⚪ Pending | 13,803,721 | 0/2 files |
-| 15 | `r/StarWars` | Star Wars ecosystem | ⚪ Pending | 21,406,425 | 0/2 files |
+| — | Queue complete | — | — | — | — |
 
 ## Progress by stratum
 
 | Stratum | Complete | Tracked | Progress | Expected records | Raw data |
 | --- | ---: | ---: | --- | ---: | ---: |
 | Art, collecting, and genre culture | 5 | 5 | `██████████` 100% | 200,647 | 35 MiB |
-| General discussion and criticism | 5 | 7 | `███████░░░` 71% | 9,351,010 | 288 MiB |
-| Major literary and screen universes | 17 | 20 | `████████░░` 85% | 15,941,772 | 902 MiB |
+| General discussion and criticism | 7 | 7 | `██████████` 100% | 9,351,010 | 1.2 GiB |
+| Major literary and screen universes | 20 | 20 | `██████████` 100% | 15,941,772 | 1.9 GiB |
 | Science, technology, space, and futures | 2 | 2 | `██████████` 100% | 604,790 | 113 MiB |
-| Science-fiction anime | 2 | 3 | `███████░░░` 67% | 6,180,386 | 259 MiB |
-| Science-fiction games | 0 | 7 | `░░░░░░░░░░` 0% | 98,399,621 | 0 B |
-| Star Trek ecosystem | 2 | 3 | `███████░░░` 67% | 8,834,054 | 221 MiB |
-| Star Wars ecosystem | 2 | 3 | `███████░░░` 67% | 23,595,214 | 338 MiB |
+| Science-fiction anime | 3 | 3 | `██████████` 100% | 6,180,386 | 816 MiB |
+| Science-fiction games | 7 | 7 | `██████████` 100% | 98,399,621 | 11.5 GiB |
+| Star Trek ecosystem | 3 | 3 | `██████████` 100% | 8,834,054 | 1.1 GiB |
+| Star Wars ecosystem | 3 | 3 | `██████████` 100% | 23,595,214 | 2.7 GiB |
 | Subgenres and movements | 10 | 10 | `██████████` 100% | 4,356,526 | 628 MiB |
-| Writing, worldbuilding, and publishing | 4 | 5 | `████████░░` 80% | 7,113,107 | 199 MiB |
+| Writing, worldbuilding, and publishing | 5 | 5 | `██████████` 100% | 7,113,107 | 1.5 GiB |
 
 ## Selection boundary
 
@@ -83,22 +69,22 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>General discussion and criticism</strong> — 5/7 complete</summary>
+<summary><strong>General discussion and criticism</strong> — 7/7 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/AskScienceFiction` | ⚪ Pending | 3,356,255 | 0/2 | — |
+| `r/AskScienceFiction` | 🟢 Complete | 3,356,255 | 2/2 | 477 MiB |
 | `r/printSF` | 🟢 Complete | 1,248,629 | 2/2 | 171 MiB |
 | `r/sciencefiction` | 🟢 Complete | 713,226 | 2/2 | 109 MiB |
 | `r/ScienceFictionBooks` | 🟢 Complete | 37,697 | 2/2 | 5 MiB |
 | `r/ScienceFictionMovies` | 🟢 Complete | 481 | 2/2 | 205 KiB |
-| `r/scifi` | ⚪ Pending | 3,984,602 | 0/2 | — |
+| `r/scifi` | 🟢 Complete | 3,984,602 | 2/2 | 484 MiB |
 | `r/SciFiTV` | 🟢 Complete | 10,120 | 2/2 | 3 MiB |
 
 </details>
 
 <details>
-<summary><strong>Major literary and screen universes</strong> — 17/20 complete</summary>
+<summary><strong>Major literary and screen universes</strong> — 20/20 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
@@ -108,7 +94,7 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 | `r/babylon5` | 🟢 Complete | 495,855 | 2/2 | 67 MiB |
 | `r/bladerunner` | 🟢 Complete | 318,418 | 2/2 | 43 MiB |
 | `r/BSG` | 🟢 Complete | 338,124 | 2/2 | 46 MiB |
-| `r/doctorwho` | ⚪ Pending | 5,087,363 | 0/2 | — |
+| `r/doctorwho` | 🟢 Complete | 5,087,363 | 2/2 | 601 MiB |
 | `r/dune` | 🟢 Complete | 1,381,314 | 2/2 | 186 MiB |
 | `r/farscape` | 🟢 Complete | 100,013 | 2/2 | 12 MiB |
 | `r/firefly` | 🟢 Complete | 529,598 | 2/2 | 56 MiB |
@@ -119,9 +105,9 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 | `r/RedDwarf` | 🟢 Complete | 317,854 | 2/2 | 36 MiB |
 | `r/severanceTVshow` | 🟢 Complete | 115,095 | 2/2 | 16 MiB |
 | `r/SiloSeries` | 🟢 Complete | 253,122 | 2/2 | 37 MiB |
-| `r/Stargate` | ⚪ Pending | 2,159,535 | 0/2 | — |
+| `r/Stargate` | 🟢 Complete | 2,159,535 | 2/2 | 279 MiB |
 | `r/TheExpanse` | 🟢 Complete | 1,615,733 | 2/2 | 209 MiB |
-| `r/westworld` | ⚪ Pending | 1,801,100 | 0/2 | — |
+| `r/westworld` | 🟢 Complete | 1,801,100 | 2/2 | 208 MiB |
 
 </details>
 
@@ -136,48 +122,48 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>Science-fiction anime</strong> — 2/3 complete</summary>
+<summary><strong>Science-fiction anime</strong> — 3/3 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
 | `r/evangelion` | 🟢 Complete | 1,736,517 | 2/2 | 228 MiB |
 | `r/Ghost_in_the_Shell` | 🟢 Complete | 206,312 | 2/2 | 31 MiB |
-| `r/Gundam` | ⚪ Pending | 4,237,557 | 0/2 | — |
+| `r/Gundam` | 🟢 Complete | 4,237,557 | 2/2 | 557 MiB |
 
 </details>
 
 <details>
-<summary><strong>Science-fiction games</strong> — 0/7 complete</summary>
+<summary><strong>Science-fiction games</strong> — 7/7 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/DestinyTheGame` | ⚪ Pending | 44,352,692 | 0/2 | — |
-| `r/EliteDangerous` | ⚪ Pending | 9,092,907 | 0/2 | — |
-| `r/halo` | ⚪ Pending | 13,803,721 | 0/2 | — |
-| `r/masseffect` | ⚪ Pending | 7,314,585 | 0/2 | — |
-| `r/NoMansSkyTheGame` | ⚪ Pending | 11,631,414 | 0/2 | — |
-| `r/RimWorld` | ⚪ Pending | 6,781,814 | 0/2 | — |
-| `r/Stellaris` | ⚪ Pending | 5,422,488 | 0/2 | — |
+| `r/DestinyTheGame` | 🟢 Complete | 44,352,692 | 2/2 | 4.9 GiB |
+| `r/EliteDangerous` | 🟢 Complete | 9,092,907 | 2/2 | 1.1 GiB |
+| `r/halo` | 🟢 Complete | 13,803,721 | 2/2 | 1.6 GiB |
+| `r/masseffect` | 🟢 Complete | 7,314,585 | 2/2 | 944 MiB |
+| `r/NoMansSkyTheGame` | 🟢 Complete | 11,631,414 | 2/2 | 1.5 GiB |
+| `r/RimWorld` | 🟢 Complete | 6,781,814 | 2/2 | 866 MiB |
+| `r/Stellaris` | 🟢 Complete | 5,422,488 | 2/2 | 741 MiB |
 
 </details>
 
 <details>
-<summary><strong>Star Trek ecosystem</strong> — 2/3 complete</summary>
+<summary><strong>Star Trek ecosystem</strong> — 3/3 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/startrek` | ⚪ Pending | 7,616,164 | 0/2 | — |
+| `r/startrek` | 🟢 Complete | 7,616,164 | 2/2 | 946 MiB |
 | `r/DaystromInstitute` | 🟢 Complete | 1,116,053 | 2/2 | 208 MiB |
 | `r/Treknobabble` | 🟢 Complete | 101,837 | 2/2 | 13 MiB |
 
 </details>
 
 <details>
-<summary><strong>Star Wars ecosystem</strong> — 2/3 complete</summary>
+<summary><strong>Star Wars ecosystem</strong> — 3/3 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
-| `r/StarWars` | ⚪ Pending | 21,406,425 | 0/2 | — |
+| `r/StarWars` | 🟢 Complete | 21,406,425 | 2/2 | 2.3 GiB |
 | `r/MawInstallation` | 🟢 Complete | 1,034,209 | 2/2 | 171 MiB |
 | `r/StarWarsEU` | 🟢 Complete | 1,154,580 | 2/2 | 166 MiB |
 
@@ -202,7 +188,7 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 </details>
 
 <details>
-<summary><strong>Writing, worldbuilding, and publishing</strong> — 4/5 complete</summary>
+<summary><strong>Writing, worldbuilding, and publishing</strong> — 5/5 complete</summary>
 
 | Subreddit | Status | Expected records | Raw files | Raw size |
 | --- | --- | ---: | ---: | ---: |
@@ -210,7 +196,7 @@ Expand a stratum below. Use VS Code search to jump directly to a subreddit.
 | `r/SpeculativeEvolution` | 🟢 Complete | 469,435 | 2/2 | 86 MiB |
 | `r/ImaginaryTechnology` | 🟢 Complete | 169,014 | 2/2 | 21 MiB |
 | `r/ImaginaryFuturism` | 🟢 Complete | 25,114 | 2/2 | 5 MiB |
-| `r/worldbuilding` | ⚪ Pending | 6,043,213 | 0/2 | — |
+| `r/worldbuilding` | 🟢 Complete | 6,043,213 | 2/2 | 1.3 GiB |
 
 </details>
 

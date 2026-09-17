@@ -1,4 +1,4 @@
-# Candidate discovery frame — verify before selection.
+# Deliberately bounded TV-series frame approved 2026-08-13.
 
-## Explicit show-level inclusion
+## Selected series community
 bigbangtheory

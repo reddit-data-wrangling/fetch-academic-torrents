@@ -1,6 +1,6 @@
 # Comics and movies collection dashboard
 
-_Refreshed 2026-08-10 13:06 UTC from MongoDB, the two reviewed catalogues, `targets.txt`, worker state, and `data/raw/`._
+_Refreshed 2026-08-17 12:20 UTC from MongoDB, the two reviewed catalogues, `targets.txt`, worker state, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The shared tmux worker refreshes this file at every fetch, validation, and load transition.
 

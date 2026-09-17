@@ -1,6 +1,6 @@
 # Open-source software subreddit collection dashboard
 
-_Refreshed 2026-08-10 13:06 UTC from the OSS worker state, catalogue, `targets.txt`, MongoDB evidence, and `data/raw/`._
+_Refreshed 2026-08-17 12:20 UTC from the OSS worker state, catalogue, `targets.txt`, MongoDB evidence, and `data/raw/`._
 
 > Open with **Markdown: Open Preview** (`Ctrl+Shift+V` / `Cmd+Shift+V`). The tmux worker refreshes this file at each acquisition stage.
 

@@ -30,7 +30,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=40krpg"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -62,7 +62,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=4eDnD"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -94,7 +94,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=adnd"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -126,7 +126,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=ageofsigmar"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -158,7 +158,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=arkhamhorrorlcg"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -190,7 +190,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=baduk"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -222,7 +222,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=BGA"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -254,7 +254,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=boardgamedeals"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -286,7 +286,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=BoardgameDesign"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -318,7 +318,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=boardgamegeek"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -350,7 +350,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=boardgamephotos"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -382,7 +382,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Boardgamerecommender"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -414,7 +414,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=boardgames"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -446,7 +446,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=callofcthulhu"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -478,7 +478,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Carcassonne"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -510,7 +510,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Catan"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -542,7 +542,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=chess"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -574,7 +574,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=cyberpunkred"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -606,7 +606,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DMAcademy"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -638,7 +638,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DnD"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -670,7 +670,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=dnd4e"
       },
       "selection": {
-        "selected": null
+        "selected": false
       },
       "notes": ""
     },
@@ -702,7 +702,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DnDBehindTheScreen"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -734,7 +734,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DnDHomebrew"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -766,7 +766,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=dndnext"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -798,7 +798,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=dominion"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -830,7 +830,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DungeonsAndDragons35e"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -862,7 +862,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=EDH"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -894,7 +894,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=FleshandBloodTCG"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -926,7 +926,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=gamedesign"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -958,7 +958,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Gloomhaven"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -990,7 +990,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=historicalgaming"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1022,7 +1022,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=kickstarter"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1054,7 +1054,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=killteam"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1086,7 +1086,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Lorcana"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1118,7 +1118,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=magicTCG"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1150,7 +1150,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=minipainting"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1182,7 +1182,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=nsrrpg"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1214,7 +1214,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=osr"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1246,7 +1246,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Pathfinder2e"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1278,7 +1278,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Pathfinder_RPG"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1310,7 +1310,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=pkmntcg"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1342,7 +1342,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=printandplay"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1374,7 +1374,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=PrintedMinis"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1406,7 +1406,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=rootgame"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1438,7 +1438,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=rpg"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1470,7 +1470,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=rpg_gamers"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1502,7 +1502,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=RPGdesign"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1534,7 +1534,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Shadowrun"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1566,7 +1566,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=soloboardgaming"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1598,7 +1598,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=spikes"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1630,7 +1630,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=spiritisland"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1662,7 +1662,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=tabletop"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1694,7 +1694,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=tabletopgamedesign"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1726,7 +1726,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TabletopSimulator"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1758,7 +1758,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TerraformingMarsGame"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1790,7 +1790,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=TerrainBuilding"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1822,7 +1822,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=traveller"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1854,7 +1854,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=twilightimperium"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1886,7 +1886,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=UnearthedArcana"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1918,7 +1918,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=wargaming"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1950,7 +1950,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Warhammer"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -1982,7 +1982,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Warhammer40k"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2014,7 +2014,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=WhiteWolfRPG"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2046,7 +2046,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=wingspan"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     },
@@ -2078,7 +2078,7 @@
         "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=yugioh"
       },
       "selection": {
-        "selected": null
+        "selected": true
       },
       "notes": ""
     }
