@@ -1,0 +1,573 @@
+:PROPERTIES:
+:ID: 1e1b5eb0-3590-4a6d-9920-4e81e3354ed6
+:END:
+#+title: Theory-Testing Paper Canvas
+#+author: Simone Santoni
+#+startup: content indent
+#+options: toc:nil num:t H:4 todo:nil tasks:nil tags:nil ^:nil
+#+property: header-args :eval never-export
+#+latex_class: research-notes
+#+latex_compiler: lualatex
+
+#+begin_abstract
+A theory-testing paper lives or dies by the honesty of its risk: hypotheses stated
+before the data speak, tested in ways that could genuinely prove them wrong. This canvas
+is where that risk is set down---the research question, the candidate hypotheses, the
+empirical strategy, the dataset, the references, the target journal---while you can
+still be surprised by the results. Writing these commitments out forces the decisions
+that stay comfortably vague in your head, and an ambiguity resolved here costs an
+afternoon, not a compromised test. The canvas culminates, in its final section, in the
+structured draft of the working paper: the anchor from which the paper is developed,
+checked against the key points recorded in the preceding sections. None of this is
+expected to be polished prose---it is a working blueprint that makes your intentions
+explicit. Each section below explains what is needed and why. Write your responses in
+the Org sections (or edit the =main.org= source at the corresponding headings);
+keep the headings intact.
+#+end_abstract
+
+* Research Question
+:PROPERTIES:
+:CUSTOM_ID: research-question
+:END:
+State the central question your paper seeks to answer. A well-formed research question
+constrains the scope of the literature search, guides hypothesis development, and
+determines the empirical strategy. It should be specific enough to be testable yet broad
+enough to sustain a meaningful theoretical contribution.
+
+Points to cover:
+
+- The precise question, phrased as a question
+
+How do participation constraints aiming to reduce digital harm affect a collaborative,
+online community's participation and contribution patterns?
+
+- The phenomenon or relationship under investigation
+
+Wikipedia Protection Policy (WPP) is the particular kind of participation constraint we
+study.  Mainly, WPP is a set of organizational actions that differ in terms of temporal
+extension, restriction type and intensity. Typically, WPP is a responsive organizational
+action, which users ask and administrators grant.
+
+The study focuses on the following relationships: first, the impact of WPP on the
+network mechanisms underlying the attachement of editors with pages; second, the impact
+of WPP on the small group dynamics underlying page editing and its quality.
+
+- The level of analysis (individual, firm, industry, country, etc.)
+
+The level of analysis is the network. Specifically, we're studying two networks: first,
+the two-mode network concerning the association between users and pages; second, the
+one-mode network concerning the discussion/information exchange among those involved
+in the editing of a page.
+
+- The theoretical domain the question belongs to
+
+The theoretical domain is the intersection of digital organizing (of online,
+collaborative communities) and digital harm.
+
+- Why the question matters (brief motivation---the full case is built later)
+
+Although temporary, WPP negates the open, colloborative ethos of Wikipedia. Not only we
+know a little about that set of organizational actions - e.g., how they are received by
+different groups within a large and complex collaborative project like Wikipedia - we
+also have limited evidence of their impact and possible trade-offs (like trading one
+kind of digital harm for another).
+
+* Candidate Hypotheses or Propositions
+:PROPERTIES:
+:CUSTOM_ID: candidate-hypotheses-or-propositions
+:END:
+Present the tentative theoretical claims the paper will evaluate. These are
+candidates---the literature review may refine, split, merge, or discard them. The terms
+“hypothesis” and “proposition” are used interchangeably here; use whichever convention
+fits your discipline.[fn:1]
+
+For each hypothesis or proposition, cover:
+
+- A clear directional statement (e.g., “\(X\) is positively associated with \(Y\)”)
+
+This work proposes some propositions more than hypotheses. Namely, we expect that:
+WPP changes the baseline network mechanisms underlying the attachment of users and
+pages  and the edit discussion dynamics occurring in the group of users as they
+collaborate to edit a page.
+
+- The explanatory variable (\(X\)) and outcome variable (\(Y\))
+
+  X: WPP
+
+  Y1: network mechanisms concerning the attachment of users with pages 
+
+  Y2: network mechanisms concerning the collaboration discussion among users editing a
+  page.
+
+  Y3: the quality of the edited page.
+
+- Any mediating variable (\(M\)), if applicable
+
+  Although Y1, Y2, and Y3 are logically connected, we don't envision a mediation model
+  for this study.
+
+- Any moderating variable (\(Z\)), if applicable
+
+  Although we may propose some post-hoc analyses regarding the variation of network
+  effects across contingencies, we don't envision a moderation mode for this study.
+
+- The theoretical reasoning behind the expected relationship (1--2 sentences)
+
+Argument 1: WPP may exclude good-faith users who may contribute to a page (e.g.,
+  specialists may know a subject well while not fullfiling the tenure required by WPP,
+  e.g., 500 edits). Argument 2: WPP may concentrate the editing power directly - as
+  incumbents may retain the privileges to edit a page - and indirectly - by altering the
+  incentives for users to get aboard the protected page. Connected to this second
+  argument, there is a kind of digital harm that WPP may not take into account: the
+  discretionary exclusion of certain categories of contributors based on gatekeeping
+  and, possibly, political behavior on the part of those who grant protection and
+  editing rights to themeselves and close others.
+
+- Whether the hypothesis is /primary/ (a headline claim of the paper) or /secondary/
+  (subsidiary or exploratory)
+
+  As we said, we don't have formal hypotheses. Certainly, the relationships presented
+  above should be up and front in the paper, a sort of headline claim if you will.
+
+- How multiple testing will be handled across the set: formal corrections (e.g.,
+  Bonferroni--Holm, Benjamini--Hochberg) or explicit definitions of the hypothesis
+  families within which inference is drawn.
+
+  We don't plan to deal with this problem at this stage - it may become a concern as we
+  keep working on this project.
+
+* Candidate Empirical Strategy
+:PROPERTIES:
+:CUSTOM_ID: candidate-empirical-strategy
+:END:
+Outline how you intend to test the hypotheses. This need not be final---it will be
+refined after the exploratory data analysis and literature review are complete---but it
+should be concrete enough for its feasibility to be assessed.[fn:2]
+
+Points to cover:
+
+- Type of model
+
+Relational event models + design based causal inference focusing on the impact of WPP
+(see judge-leniency IV).
+
+- Key variables and their operationalization (how abstract constructs become measurable
+  quantities)
+
+X: The study focuses on request for protection and WPP granting as the key explantory
+variables. From an organizational standpoint, these would be the actions targeting
+digital harm as per Wikipedia's governance. The lift of WPP may offer a second
+environmental variation.
+
+Two-mode network effects concerning the attachment of users and pages (Y1) and one-mode
+network effects concerning information exchange or discussion within pages (Y2) is what
+we aim to render. These are not canonical variables like in a traditional OLS
+model. Yet, are the quantities of interest.
+
+The quality of page edits (Y3) has been measured as using ORES scors; LLM-assisted
+ratings can also be used.
+
+- Expected identification challenges (endogeneity, selection bias, omitted variables,
+  reverse causality)
+
+The main issue is endogeneity: requests for protections, like protections are not
+randomly distributed; that is, there are pre-existing differences across pages showing
+different combinations of protection request (raised or not) and actual protection
+(granted or not). Luckily enough, we are not falling short of page attributes and
+timestamped relational events to make sure we're comparing apples and apples instead of
+apples and organges.
+
+- Planned identification strategy (instruments, natural experiments, controls)
+
+A judge-leniency IV design helps us attenuate this concern. See [[file:refs/page-protection-assessments.org::#claude-protection-data-support-at-least-seven-credible-designs][Protection data support
+at least seven credible designs]].
+
+- Anticipated robustness and sensitivity checks
+
+SUTVA violations are a concern: we shall ensure that we compare treated pages against
+pages that may not be indirectly receive the treatment as excluded users travel from a
+treated page to a pretended control page. Also, it is worth noticing that WPP can
+protect thematically associated pages instead of individual pages.
+
+In terms of sensitivity, it may be worth checking how WPP effects change across types of
+pages. For instance, the extent literature suggests that effects are stronger for
+humanity topics and weaker for STEM topics.
+
+* Preliminary Empirical Results
+:PROPERTIES:
+:CUSTOM_ID: preliminary-empirical-results
+:END:
+Report any results you have already obtained using the candidate empirical strategy.
+Preliminary results serve strictly to assess feasibility and statistical power and to
+reveal potential empirical obstacles early---not to calibrate the theoretical framing or
+to select the hypotheses most likely to find support.[fn:3]
+
+Points to cover:
+
+- Initial regression outputs or estimation results (coefficient estimates, standard
+  errors, significance levels)
+
+- Descriptive comparisons across groups, if applicable
+
+- Early difference-in-differences or other quasi-experimental estimates
+
+- Any unexpected findings, sign reversals, or null results
+
+- Known issues encountered so far (e.g., weak instruments, collinearity, insufficient
+  variation)
+  
+[To be produced by [2026-09-30 Wed]]
+
+* Key Peers and References
+:PROPERTIES:
+:CUSTOM_ID: key-peers-and-references
+:END:
+Identify the articles that are most directly relevant to your research question---the
+papers any competent reviewer would expect to see cited. These anchor the theoretical
+conversation. Place full-text PDFs in =input/refs/= so that hypotheses, findings, and
+conceptual frameworks can be extracted in detail rather than gleaned from abstracts
+alone.
+
+For each reference, cover:
+
+- Full citation (authors, year, title, journal)
+
+- Why this paper is a key peer (what it contributes to the conversation your paper
+  enters)
+
+- Whether the full-text PDF has been placed in =input/refs/=
+
+General clause: all key references' PDFs are available at the indicated path.
+
+Below are the key references by subject:
+
+a. Relational event models
+
+All works whose co-authors include Juergen Lerner and/or Alessandro Lomi. These are the
+relational event modeling estimation platform.
+
+b. Digital harm in wikipedia
+
+All academic works mentioned in [[id:85a9d354-e09e-42fb-afaf-e6a3946283ad][S.103 — Preliminary assessments of digital harm research
+on Wikipedia]] - this helps to put WPP in perspective, clarifying what it is and what it
+is not, what it does and what it does not (that other organizational actions do).
+
+c. Wikipedia protection policy
+
+All academic works mentioned in  [[id:a1b7197b-a090-4dc0-924b-d306dd8202e3][S.103 — Preliminary assessments of Wikipedia page
+protection policy]] . Ultimately, this is key to provide a vivid description of the
+core phenomenon of the work.
+
+d. Digital harm
+
+All adhoc.bib works with the 'digital harm' in keywords.
+
+e. Collaboration in online communities (including network effects)
+
+All works by Faraj in adhoc.bib 
+
+f. Digital affordances
+
+Include all references in adhoc.bib with the word 'affordance*' in the title or
+keywords. 
+
+g. Communication
+
+Corporate communication handbook by Joep Cornelissen.
+
+* Sources of References
+:PROPERTIES:
+:CUSTOM_ID: sources-of-references
+:END:
+Base discovery on the enclosing workspace's =utilities/literature-search/index.org=
+and its =queries.org= guide. Specify OpenAlex, CORE, or entitled Scopus API searches;
+Scholar is a manual browser source. Identify required sources outside those adapters,
+who will supply exports, and any coverage limits. Record native queries, scope and
+stopping rules, a durable study review directory, and researcher inclusion decisions.
+Search hits and downloaded full text remain candidates until selected; only selected
+items enter the shared bibliography and canonical PDF library.
+
+List the outlets, databases, and repositories where additional references should be
+sought beyond the key peers. Listing sources up front ensures a systematic and
+reproducible search rather than an ad hoc one.
+
+Points to cover:
+
+- Local files already on disk (path to directory, if any)
+
+I collected and organized the following groups of *seed* references (see the keywords
+included in the individual records of input/refs/adhoc.bib 
+
+a. Relational event models
+
+b. Digital harm in wikipedia
+
+c. Wikipedia protection policy
+
+d. Digital harm
+
+e. Collaboration in online communities (including network effects)
+
+f. Digital affordances
+
+g. Communication
+
+- Online repositories to search (e.g., arXiv, OpenAlex, Google Scholar, Semantic
+  Scholar)
+
+  arXiv
+
+  OpenAlex
+
+  CORE
+
+  Insofar as possible, rely on ~/slimer/utilities/literature-search
+
+- Discipline-specific databases (e.g., SSRN, EconLit, Web of Science, JSTOR, PubMed)
+
+SSRN
+
+- Specific search terms or keyword combinations to use
+
+As keywords, use the names of the clusters of references d, e, and f 
+
+- Any filters or constraints (date range, language, journal list)
+
+Focus on the past ten years, considering all 4 and 4* journals in the ABS 2024 list.
+Also, consider top communication outlets like Communication Research and Journal of
+Communication. Finally, consider PNAS, Science, Nature, Nature Communications, Nature
+Human Behavior, and PlosONE.
+
+A note on full texts: collect PDFs if possible. We'll deal with
+uncollected full texts using a Google Chrome workflow. 
+
+* Target Journal
+:PROPERTIES:
+:CUSTOM_ID: target-journal
+:END:
+Provide background on the journal you are targeting. Each journal has its own norms
+regarding theoretical framing, empirical standards, and the type of contribution it
+rewards. This context shapes the tone, structure, and ambition of the paper.
+
+Points to cover:
+
+- Journal name
+
+Journal of Management Studies. It is worth noticing that I'm sending the paper to a
+special issue, aka, . Learn the expectations of the special issue guest editorial team
+carefully.
+
+- Type of contribution the journal values (theoretical novelty, empirical rigor,
+  practical relevance, methodological innovation)
+
+Theoretical and empirical novelty.
+
+- Research design standards (does it require causal identification? pre-registration?
+  replication data?)
+
+For quant studies, Journal of Management Studies wellcomes causally identified studies.
+Replication package would be requires; less so a pre-registration (I may pre-register
+the next wave of analyses in case of revise and resubmit an extensive theoretical
+changes).
+  
+- Whether you intend to pre-register the hypotheses and analysis plan[fn:4]
+
+Nope, I don't intend to pre-register my hps.
+
+- Typical paper structure and length
+
+10,000 to 12,000 words; structure changes depending on the kind of paper: qualitative or
+quantitative 
+
+- 2--3 recently published articles that exemplify the kind of paper you aim to produce
+  (provide citations; place PDFs in =input/refs/= if available)
+
+The JMS special issue I'm targeting, see [[id:371ed564-92a3-4c67-b9d5-50223575cd5a:::ID: 371ed564-92a3-4c67-b9d5-50223575cd5a][JMS SI call]], has clear expectations. I suggest
+to prioritize those over the JMS' expectations for a regular pipeline article.
+
+Commenting on the special issue call for paper, the reference AE Beatrice D'Ippolito
+stressed the importance that a submission engages with the previous body of work in
+JMS.
+
+That said, jms-examples dir contains three quant articles recently published in JMS.
+
+* Dataset and Preliminary Exploratory Data Analysis
+:PROPERTIES:
+:CUSTOM_ID: dataset-and-preliminary-exploratory-data-analysis
+:END:
+Describe the dataset that will be profiled and explored. Include any preliminary
+analyses you have already conducted. Place dataset files (CSV, Parquet, Stata =.dta=,
+etc.) in =input/data/=.
+
+Points to cover:
+
+- Data source and how the dataset was obtained
+
+- Data provenance and licensing (who collected the data, under what terms it may be used
+  and shared, and any attribution requirements)
+
+- IRB/ethics status (whether the data involve human subjects, whether ethics approval
+  was obtained or is required, and any confidentiality or de-identification constraints)
+
+- Sampling frame and external validity (what population the sample was drawn from, how,
+  and to which populations the findings can credibly generalize)
+
+- Unit of observation (individual, firm-year, country-quarter, etc.)
+
+- Time coverage (cross-section, panel, time series; start and end dates)
+
+- Sample size (number of observations, number of entities if panel)
+
+- Key variables and how they map to the constructs in your hypotheses
+
+- Known limitations (missingness patterns, selection bias, measurement error, coding
+  inconsistencies)
+
+- Preliminary exploratory analyses already conducted (descriptive statistics,
+  correlation matrices, distributional diagnostics, preliminary
+  visualizations)---include outputs or reference files in =input/data/=
+
+** Data source
+:PROPERTIES:
+:CUSTOM_ID: data-source
+:END:
+/Write here./
+
+\newpage
+
+** Provenance, ethics, and sampling frame
+:PROPERTIES:
+:CUSTOM_ID: provenance-ethics-and-sampling-frame
+:END:
+/Write here./
+
+\newpage
+
+** Unit of observation and coverage
+:PROPERTIES:
+:CUSTOM_ID: unit-of-observation-and-coverage
+:END:
+/Write here./
+
+\newpage
+
+** Key variables
+:PROPERTIES:
+:CUSTOM_ID: key-variables
+:END:
+/Write here./
+
+\newpage
+
+** Known limitations
+:PROPERTIES:
+:CUSTOM_ID: known-limitations
+:END:
+/Write here./
+
+\newpage
+
+** Preliminary analyses
+:PROPERTIES:
+:CUSTOM_ID: preliminary-analyses
+:END:
+/Write here./
+
+\newpage
+
+** Route and evidence decisions
+
+Select the workflow route: =exploratory=, =confirmatory=. Record why it fits the
+question, what evidence can challenge your initial ideas, and the limits of data access.
+Identify the researcher-owned checkpoints and who can independently check the work.
+Changes to approved inputs or designs require an amendment before dependent work resumes.
+
+For each primary hypothesis specify population, contrast, outcome/horizon, estimand,
+identification assumptions, theory/measurement levels, aggregation and uncertainty unit.
+Before data access, identify the confirmation sample/custodian or label work exploratory.
+
+/Write here./
+
+\newpage
+\null
+\newpage
+
+* Structured Draft of the Working Paper
+:PROPERTIES:
+:CUSTOM_ID: structured-draft-of-the-working-paper
+:END:
+Lay out the structured draft of the paper you want to develop. This is the single most
+important anchor of the project: the paper is developed from /this/ draft, checked and
+enriched against the key points collected in the preceding sections.[fn:5] Sketch the
+intended skeleton of the paper: a working title, an abstract sketch, a
+section-by-section outline with the key claims and arguments of each section, an
+indication of where evidence, analyses, and literature will be placed, and the tables
+and figures you anticipate.
+
+Points to cover:
+
+- Working title
+
+- Abstract sketch (a few sentences conveying question, approach, and intended
+  contribution)
+
+- Ordered section headings
+
+- For each section: the key claims and arguments it advances, and the supporting
+  material expected (evidence, analyses, literature)
+
+- Planned tables, figures, and other data displays
+
+- Open questions still to be resolved
+
+** Working title and abstract sketch
+:PROPERTIES:
+:CUSTOM_ID: working-title-and-abstract-sketch
+:END:
+/Write here./
+
+\newpage
+
+** Section-by-section outline
+:PROPERTIES:
+:CUSTOM_ID: section-by-section-outline
+:END:
+/Write here./
+
+\newpage
+\null
+\newpage
+\null
+\newpage
+\null
+\newpage
+
+** Planned tables, figures, and open questions
+:PROPERTIES:
+:CUSTOM_ID: planned-tables-figures-and-open-questions
+:END:
+/Write here./
+
+\newpage
+\null
+\newpage
+
+[fn:1] Each hypothesis should decompose into an explanatory variable (\(X\)), an outcome
+       variable (\(Y\)), a mediator (\(M\)), a moderator (\(Z\)), and an expected
+       direction, so that it can be compared like for like with hypotheses extracted
+       from the literature.
+
+[fn:2] Typical models include OLS, fixed effects, difference-in-differences,
+       instrumental variables, matching, and regression discontinuity.
+
+[fn:3] Tailoring theory to results already glimpsed---hypothesizing after the results
+       are known, or HARKing---undermines the evidential value of the test. Any
+       hypothesis revised after preliminary evidence has been seen must be documented,
+       with its rationale, and disclosed in the paper.
+
+[fn:4] The refined empirical strategy can later be distilled into a pre-registration
+       document and timestamped at OSF or AsPredicted before the confirmatory analysis
+       is run.
+
+[fn:5] Explicitness matters more than polish: the draft need not be polished prose, but
+       every intended section, claim, and display should be stated.

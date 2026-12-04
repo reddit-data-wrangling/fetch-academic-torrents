@@ -1,0 +1,182 @@
+#+title: Wikipedia protection policy — exploratory topic-model findings
+#+date: 2026-09-30
+#+startup: content
+
+* Result
+
+The final comparison selects *50 topics* from the requested grid of 5, 10, ..., 50.
+Its mean validation document-completion perplexity is *825.03*. The retained training
+fit uses seed 1729 and has test perplexity *878.28*. A separate 50-topic model was
+refitted on all 747 usable threads for interpretation.
+
+This is the best predictive fit *within the tested grid and final protocol*. Because
+the winner is the upper boundary, the analysis does not establish a global optimum.
+The model does not establish that protection policy has exactly 50 distinct meanings.
+
+Read the [[file:../../data/derived/wikipedia-protection/lda/report.org][full topic report]] for all 50 provisional labels, word lists, and reading
+anchors. The [[file:../../data/derived/wikipedia-protection/lda/model-comparison.png][comparison figure]] and [[file:../../data/derived/wikipedia-protection/lda/model-comparison.csv][comparison CSV]] are exportable.
+[[file:README.org][The workflow guide]] documents reproduction and every artifact.
+
+The [[file:../../data/derived/wikipedia-protection/lda/representative-excerpts.org][representative-passage anthology]] adds *28 verbatim excerpts from 15 threads*,
+covering topics 2, 6, 10, 13, 15, 21, 27, 34, 44, 45, and 50. Eight reading themes
+preserve exchanges about safeguards, eligibility, review, edit requests, authority,
+accuracy, templates, and move protection. Every passage includes context, a source
+link and date, selection rationale, and thread-level topic weight/rank. The
+[[file:../../data/derived/wikipedia-protection/lda/representative-excerpts.json][JSON companion]] records exact source offsets and hashes. Three lower-ranked
+illustrative cases are explicitly distinguished from high-weight examples.
+These excerpts support close reading; they are not an independent validation of
+the topic labels or a representative sample of public attitudes.
+
+* Corpus
+
+The read-only MongoDB scan covered *1,502,594 submissions and comments* in all 16
+communities in the Wikipedia collection's reviewed panel. The final lexical rules
+retrieved *1,402 matching records in 942 threads*. Their available discussion context
+includes 64,247 non-bot comments. No date or numerical sampling cap was imposed.
+
+Of the 942 threads, 193 had fewer than 20 cleaned tokens. The remaining 749 form the
+tokenized corpus; two more had fewer than ten tokens after projection into the training
+vocabulary. The fitted corpus therefore has *747 threads, 94,640 tokens, and 2,237 terms*.
+Eligible thread dates span *5 November 2008 through 12 August 2026*. These are archive
+coverage dates, not evidence that later Reddit discussions did not exist.
+
+The final split contains 527 training threads, 110 validation threads, and 110 test
+threads. Vocabulary filtering removes 25.3% of validation and 26.2% of test tokens;
+the reported likelihood is conditional on the retained vocabulary.
+
+The corpus is dominated by r/wikipedia and r/WikipediaVandalism. The other qualifying
+communities are r/CreepyWikipedia, r/wikipediamemes, and r/mediawiki. The analysis is
+about discourse in these archives; it does not identify speakers as Wikipedia editors
+or represent the Wikipedia contributor population.
+
+* Model comparison
+
+Each K received three seeded collapsed-Gibbs fits with 1,000 sweeps, 200 burn-in,
+optimized alpha, eta 0.01, and posterior averaging. Each fit was evaluated using the
+same five validation token splits. K minimizes exp(-mean validation log likelihood
+per token across seeds and token splits). The fit seed is selected within the winning
+K; only then is that training fit scored on the final run's reserved test partition.
+
+| Topics | Mean validation perplexity | Mean training NPMI | Top-25 diversity |
+|--------+----------------------------+--------------------+------------------|
+|      5 |                     935.87 |              0.204 |            0.851 |
+|     10 |                     881.90 |              0.202 |            0.804 |
+|     15 |                     859.03 |              0.232 |            0.779 |
+|     20 |                     851.40 |              0.233 |            0.758 |
+|     25 |                     842.13 |              0.241 |            0.737 |
+|     30 |                     835.50 |              0.242 |            0.725 |
+|     35 |                     830.16 |              0.245 |            0.710 |
+|     40 |                     831.28 |              0.253 |            0.687 |
+|     45 |                     833.41 |              0.261 |            0.674 |
+|     50 |                     825.03 |              0.268 |            0.673 |
+
+The 50-topic fits have validation perplexities 823.83, 825.69, and 825.57. Their
+predictive scores are similar, but matched topic-word distributions vary substantially:
+mean total-variation distances from the chosen training fit are 0.558 and 0.579 for the
+other seeds (zero means identical; one means disjoint). The strongest interpretation
+is a set of provisional reading directions, not a stable fifty-category taxonomy.
+
+The test perplexity is for the selected *training* model. It is not an out-of-sample
+score for the subsequent all-thread refit. Trace and topic-matching diagnostics are
+available in [[file:../../data/derived/wikipedia-protection/lda/diagnostics.json][diagnostics.json]]; they do not certify MCMC convergence.
+
+* Meanings useful to the study
+
+The interpretations below combine word distributions with targeted reading of archived
+threads. They are assistant-generated provisional interpretations, not independently
+validated qualitative codes. Topic numbers refer to the final all-thread refit.
+
+| Interpretive direction | Relevant topics | What the discourse helps distinguish |
+|------------------------+-----------------+--------------------------------------|
+| Safeguarding and containment | 50, 15, 21 | Locking pages or templates can be described as a response to vandalism and a demonstration of institutional integrity. |
+| Conditional eligibility | 2, 10, 13 | Protection is experienced through account age, edit counts, protection tiers, and uncertainty about who may edit. |
+| Redirected participation | 34, 27 | Users unable to edit directly seek help, edit requests, talk-page discussion, or assistance with permissions. |
+| Disputed procedural authority | 6, 45 | Speakers disagree over whether administrators enforce consensus fairly or protect established editors and outcomes. |
+| Epistemic legitimacy | 44, 46, 31 | Disputes concern neutrality, admissible evidence, reliable sources, and whether a lock preserves accuracy or prevents correction. |
+| Adjacent forms of governance | 17, 23, 29, 35 | Account sanctions, article creation, deletion, and paid editing must be distinguished from page protection itself. |
+
+** Protection as a safeguard, and as a disputed safeguard
+
+In [[https://www.reddit.com/comments/1nsanjw/][thread 1nsanjw]], a commenter presents locking a vandalized article as evidence
+of Wikipedia's integrity. In [[https://www.reddit.com/comments/5161x2/][thread 5161x2]], the initiating post instead characterizes
+a protected biography as blocking rightful correction; replies defend the article's
+use of documented institutional terminology. These are competing accounts of what
+counts as vandalism, correction, and justified protection—not verified findings about
+the administrators or article concerned.
+
+** Eligibility rules also create uncertainty about access
+
+[[https://www.reddit.com/comments/1gq3jgg/][Thread 1gq3jgg]] begins with a new user interpreting the four-day threshold as a
+general prohibition on editing. Replies distinguish semi-protected pages from other
+articles and recommend another contribution route. [[https://www.reddit.com/comments/x7ibbw/][Thread x7ibbw]] likewise combines an
+attempted correction, uncertainty about eligibility, and suggestions to use the talk
+page. For the study, perceived eligibility and knowledge of alternatives may matter
+alongside the formal restriction level. This is a mechanism to investigate, not an
+estimated participation effect.
+
+** The procedure can relocate interaction
+
+Topic 34's edit-request and talk-page vocabulary supports examining whether restricted
+contributors shift from direct edits to requests mediated by other users. The study's
+two-mode attachment network and discussion network could therefore change in different
+ways. The Reddit evidence motivates separating direct editing, requesting assistance,
+negotiating a change, and abandoning an attempt in subsequent measurement.
+
+** Authority and the protected version are contested
+
+[[https://www.reddit.com/comments/6x1g3q/][Thread 6x1g3q]] juxtaposes allegations of administrator favoritism with defenses
+of consensus procedures, appeals, and temporary locking. [[https://www.reddit.com/comments/bjiqr5/][Thread bjiqr5]] debates whether
+protection freezes a misleading article or accompanies legitimate source removal.
+This connects protection to procedural legitimacy and control over the current version,
+while preserving disagreement within each thread.
+
+** Source disputes overlap with protection without being the same mechanism
+
+[[https://www.reddit.com/comments/1kx8rp1/][Thread 1kx8rp1]] describes difficulty correcting biographical information and
+conflict over acceptable sources. Its evidentiary dispute should not automatically be
+coded as an effect of protection. A useful reading codebook should separately record
+the formal mechanism, affected contribution, invoked harm, legitimacy claim, and remedy
+requested. Topics provide reading anchors; these variables require document-level coding.
+
+* Boundaries and audit history
+
+- Retrieval identifies lexical candidates. Spot checks improved precision, but a full
+  independent relevance audit is unfinished. Use the seeded positive and negative review
+  files; the nonmatching-record reservoir does not estimate thread-level recall.
+- The first reading checks removed general legal protection, unsupported editing errors,
+  unrelated URL slugs, achievement jokes, and Library-only edit thresholds. Earlier exports
+  remain locally for audit. No model score was used to define these exclusions.
+- A later evaluation audit found two repeated-title families crossing train/test because
+  their replies differed. The final grouping includes crossposts, exact token duplicates,
+  and identical normalized titles with at least ten words. The superseded split selected
+  40 topics; regrouping changed the partition and selected 50. This demonstrates sensitivity
+  to evaluation design, not a robust discovery of a uniquely correct K. Earlier results
+  are retained in =lda-initial-split/= and are not the reported final evaluation.
+- Topic 49 is weekly-help-thread boilerplate (5.10% mean document share); topic 22 is
+  formatting residue (0.12%). Several other topics contain general conversational words,
+  event-specific content, or repeated recruitment posts. Do not label all fifty as policy
+  meanings or interpret their shares as percentages of people supporting a position.
+- Repeated posts remain in the all-thread corpus because all qualifying threads were
+  requested. Grouping controls the identified evaluation leakage; it does not make their
+  contributions independent or remove every near duplicate.
+- Bag-of-words LDA does not resolve irony, negation scope, stance, or causal relationships.
+  English-oriented retrieval misses other languages and implicit/image-only references.
+  Reddit archives can omit comments and contain outdated policy claims.
+
+This is an exploratory study component with documented revisions, not a preregistered
+or confirmatory analysis. Its useful contribution is an auditable corpus and a provisional
+map of how protection is discussed, to complement the study's proposed causal network work.
+
+* Reproducibility
+
+Package: [[https://simonesantoni.github.io/TopicModeling.jl/dev/][TopicModeling.jl]], pinned to commit
+=0350e021b3997f3483d479eab9d1d93ea7dcb4db=. Final models used Julia 1.12.6 and eight threads.
+
+Corpus SHA-256: =f4d105e335d8fd7060e2f9adaa66955a6a3b60fa3c5d6a2ca5a2a5f6b27724c8=.
+Model signature: =7dacf19b8338ec1e521e29879e68d2b4a7f62586594744608d1bf3ab56ecaaa8=.
+
+The final workflow passed 27 Python tests and 17 Julia assertions, including synthetic
+end-to-end selection/refitting and mocked MongoDB export. The real-data run completed
+all 30 candidate fits, final test scoring, and the all-thread refit. Raw discussion text,
+review samples, and models stay under Git-ignored =data/=; study code and aggregate
+interpretation are in this directory.

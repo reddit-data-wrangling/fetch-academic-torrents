@@ -1,0 +1,1075 @@
+:PROPERTIES:
+:ID:       a1b7197b-a090-4dc0-924b-d306dd8202e3
+:END:
+#+title: S.103 — Preliminary assessments of Wikipedia page protection policy
+#+bibliography: adhoc.bib
+
+The three source assessments are reproduced below, with formatting converted to Org.
+Their claims and source-provided verification labels are preserved as supplied.
+The combined bibliography normalizes keys and formatting and merges duplicate records.
+BibTeX comments retain source provenance and conflicting metadata alternatives.
+
+* Gemini
+
+Original assessment: =wikipedia_page_protection_policy_safeguarding_the_open_encyclopedia.md= (consolidated; upload removed).
+Original bibliography: =references_on_wikipedia_page_protection.bib= (consolidated; upload removed).
+
+** Wikipedia Page Protection Policy: Safeguarding the Open Encyclopedia
+:PROPERTIES:
+:CUSTOM_ID: gemini-wikipedia-page-protection-policy-safeguarding-the-open-encyclopedia
+:END:
+*** 1. Introduction
+:PROPERTIES:
+:CUSTOM_ID: gemini-introduction
+:END:
+The fundamental premise of Wikipedia is that it is “the encyclopedia anyone can edit.”
+However, this radically open model creates vulnerabilities to digital harm, including
+coordinated harassment, defamation, doxxing, and vandalism. To balance open
+collaboration with the need to protect users and the integrity of information, the
+Wikimedia community developed the *Page Protection Policy*. Page protection acts as a
+form of “peer-produced friction,” restricting editing privileges on specific articles
+based on user experience and account age to mitigate active or anticipated harm.
+
+*** 2. Tiers of Page Protection
+:PROPERTIES:
+:CUSTOM_ID: gemini-tiers-of-page-protection
+:END:
+Wikipedia does not utilize a one-size-fits-all approach to locking articles. Instead,
+administrators apply escalating tiers of protection based on the severity of the threat:
+
+- *Pending Changes:* A lightweight protection where unregistered (IP) and new users can
+  still edit the page, but their edits do not become visible to the public until
+  reviewed and accepted by an established editor. This prevents immediate public
+  exposure to defamatory or harmful content.
+- *Semi-Protection:* The most common intervention. It restricts editing to
+  “autoconfirmed” users (accounts that are at least four days old and have made at least
+  10 edits). This effectively blocks hit-and-run vandalism, automated bot attacks, and
+  anonymous harassment from IP addresses.
+- *Extended Confirmed Protection (30/500):* A stringent level of protection requiring an
+  account to be at least 30 days old with over 500 edits. This is typically reserved for
+  highly contentious topic areas (like geopolitical conflicts or polarizing social
+  issues) mandated by Wikipedia's Arbitration Committee to prevent entrenched edit
+  warring and community toxicity.
+- *Full Protection:* Restricts editing entirely to administrators. This is usually
+  applied temporarily to stop severe edit wars, forcing involved parties to resolve
+  their disputes on the article's “Talk” page rather than weaponizing the article
+  itself.
+- *Creation Protection (Salting):* Prevents a deleted page from being repeatedly
+  recreated. This is crucial for stopping targeted digital harm, such as the repeated
+  creation of attack pages targeting a specific individual.
+
+*** 3. Page Protection as a Defense Against Digital Harm
+:PROPERTIES:
+:CUSTOM_ID: gemini-page-protection-as-a-defense-against-digital-harm
+:END:
+While often viewed as a quality-control measure, page protection is fundamentally a
+trust and safety tool.
+
+**** 3.1 Biographies of Living Persons (BLPs)
+:PROPERTIES:
+:CUSTOM_ID: gemini-biographies-of-living-persons-blps
+:END:
+Wikipedia maintains a strict policy regarding the biographies of living people, given
+the high legal and ethical risks of publishing false information. Unprotected BLPs are
+frequent targets for internet trolls and harassment campaigns. Semi-protection is
+heavily utilized on the pages of politicians, celebrities, and individuals experiencing
+sudden media scrutiny to prevent the insertion of libel, doxxing (publishing private
+addresses or phone numbers), and hate speech.
+
+**** 3.2 Stopping Harassment Campaigns
+:PROPERTIES:
+:CUSTOM_ID: gemini-stopping-harassment-campaigns
+:END:
+When public figures or marginalized individuals become the target of off-platform
+harassment (such as campaigns originating on social media or forums like 4chan),
+attackers often migrate to Wikipedia to vandalize the target's page. Page protection
+acts as a digital shield, locking down the asset before the mob can inflict reputational
+or psychological harm.
+
+*** 4. The Academic Perspective: Trade-offs and “Friction”
+:PROPERTIES:
+:CUSTOM_ID: gemini-the-academic-perspective-trade-offs-and-friction
+:END:
+Academic research highlights a distinct trade-off inherent in Wikipedia's protection
+policy. Researchers conceptualize page protection as a form of deliberate “friction.”
+While successful at locking out bad actors, this friction can conflict with Wikipedia's
+goal of continuous growth.
+
+Studies (such as those analyzing the impacts of page protection on Internet Culture
+articles) indicate that while protection successfully halts vandalism, it can also
+increase “editor churn” and negatively impact the retention of well-meaning newcomers
+who hit a permission barrier and leave the platform. Consequently, Wikipedia policy
+mandates that protection should rarely be preemptive; it must be applied in response to
+active disruption and removed once the threat of harm has passed.
+
+*** 5. Conclusion
+:PROPERTIES:
+:CUSTOM_ID: gemini-conclusion
+:END:
+Wikipedia's page protection policy is a vital, localized moderation tool. By restricting
+edit access dynamically, the community can quarantine toxic behavior, protect vulnerable
+subjects from targeted digital harm, and force dispute resolution, all while attempting
+to preserve the open ethos of the encyclopedia as much as possible.
+
+* ChatGPT
+
+Original assessment: =wikipedia_page_protection_report.md= (consolidated; upload removed).
+Original bibliography: =wikipedia_page_protection_references.bib= (consolidated; upload removed).
+
+** Wikipedia page protection: policy, evidence and trade-offs
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-wikipedia-page-protection-policy-evidence-and-trade-offs
+:END:
+*Focused report | 27 September 2026*
+
+*** Executive summary
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-executive-summary
+:END:
+English Wikipedia's page protection policy permits administrators to restrict editing,
+page creation, moves or file uploads when disruption cannot be handled adequately by
+less restrictive means. Its stated preference is the shortest duration and lowest level
+sufficient to stop disruption. Protection is generally reactive, not preemptive. The
+policy is not a determination that the current article is correct, and it should not be
+used to give one side of a genuine content dispute an advantage. People barred from
+direct editing can usually propose changes through talk pages and edit requests.
+Exceptions and special rules apply to high-risk pages, templates, contentious topics and
+Wikimedia Foundation office actions.
+
+Research identifies a real trade-off. A 2025 quasi-experimental analysis finds that
+protection tends to preserve quality in already high-quality articles while impeding
+improvement in lower-quality ones. A 2023 study finds changes in editor engagement and
+concentration among a selected set of protected articles. Research on prepublication
+review across 17 language editions suggests that screening can keep low-quality edits
+from public view, with moderate aggregate effects on contribution volume and quality,
+but it is a different intervention from ordinary edit restriction. These findings
+support case-specific, time-limited decisions rather than a blanket assumption that
+protection always helps.
+
+*** Scope
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-scope
+:END:
+This report concerns *English Wikipedia's current protection policy*. It draws on the
+policy, request and edit-request pages inspected on 27 September 2026 and on directly
+relevant peer-reviewed research. Other language editions can configure protection and
+review differently. This is a focused evidence review, not a legal analysis or an audit
+of individual administrator decisions.
+
+*** What protection does
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-what-protection-does
+:END:
+Protection has three dimensions: *type* (edit, create, move or upload), *level* (who may
+act), and *duration* (fixed period or indefinite). An administrator applies the
+technical restriction and records it in the protection log. Any user can request
+protection. The page's source remains readable even when editing is restricted. The
+policy says to try less restrictive approaches, such as blocking disruptive users, where
+they suffice. Preemptive protection is generally disallowed, subject to specified
+exceptions such as the Main Page, Today's Featured Article and some arbitration
+remedies.
+
+| Edit restriction    | What happens on English Wikipedia                                                                                                                        | Typical policy rationale                                                                 |
+|---------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------|
+| Pending changes     | New or unregistered editors can save edits, but a reviewer must accept them before they appear to most readers; logged-in users may see pending versions | Persistent vandalism, living-person or copyright violations on pages suitable for review |
+| Semi-protection     | Unregistered and unconfirmed accounts cannot edit directly; autoconfirmation normally requires an account at least four days old and ten edits           | Persistent disruption by new or unregistered users                                       |
+| Extended confirmed  | Accounts without at least 30 days and more than 500 edits cannot edit directly                                                                           | Escalation when semi-protection fails, or authorized contentious-topic restrictions      |
+| Template protection | Only template editors and administrators can edit                                                                                                        | High-risk, widely transcluded templates or modules                                       |
+| Full protection     | Only administrators can edit directly                                                                                                                    | Serious multi-party edit wars or persistent disruption                                   |
+
+The policy also provides move, creation, upload, cascading, interface and office
+protection for distinct technical or governance problems. These levels are not
+interchangeable: pending changes delays public display, while semi-protection prevents
+an affected contributor from saving a direct article edit at all.
+
+*** Decision rules and procedure
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-decision-rules-and-procedure
+:END:
+The policy calls for the lowest effective level and shortest workable duration. A
+temporary burst of vandalism may justify temporary semi-protection or pending changes
+when individual blocks are impractical; persistent, severe abuse may justify longer
+protection. Pending changes is generally more appropriate on lower-volume pages where
+reviewers can identify the problem. The policy favors semi-protection for high edit
+rates and for subtle misinformation or other violations that pending-changes reviewers
+may have difficulty spotting. It explicitly rejects pending changes or semi-protection
+as a way to disadvantage unregistered contributors in genuine content disputes.
+
+Extended confirmed protection is ordinarily an escalation after semi-protection has
+failed. There are distinct authorizations for designated contentious topics and general
+restrictions; these should not be confused with routine escalation from vandalism. Full
+protection may pause a multi-party edit war so that changes require discussion and
+consensus. When selecting a version to protect, administrators must avoid leaving
+policy-violating content in place, including vandalism, defamation, copyright violations
+or poor coverage of living people. The padlock freezes editing access, not the truth of
+the protected revision.
+
+Requests go to the
+[[https://en.wikipedia.org/wiki/Wikipedia:Requests_for_page_protection][requests for page protection]]
+forum. An affected contributor may propose a specific change on the article talk page
+and use an [[https://en.wikipedia.org/wiki/Wikipedia:Edit_requests][edit request]] to
+bring it to an eligible editor's attention. Talk pages should usually remain open; if
+both page and talk page are protected, another edit-request route should remain
+available. The policy allows a request to unprotect or lower the level once the
+rationale no longer applies, generally first contacting the protecting administrator,
+with a further request route if that is not workable. Protection and removal are logged.
+
+*** Empirical evidence
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-empirical-evidence
+:END:
+*Article quality.* Ruprechter, Horta Ribeiro, West and Helic analysed 299,721 edit
+protections and 127,098 protection requests from October 2012 to March 2023. For the
+quasi-experiment, they matched articles whose protection requests were granted to
+similar articles whose requests were declined, then used a dynamic
+difference-in-differences design. The quality outcome was an automated ORES score based
+on article features, rather than direct verification of every factual claim.
+High-quality articles benefited on this measure; low-quality articles fared worse under
+protection than comparison pages. The authors suggest that restricting damage helps
+mature articles while restricting useful contributions slows developing ones. They also
+report that protection is often brief, and that protected pages accounted for about 15%
+of English Wikipedia article views in 2022. The last figure describes their data and
+should not be treated as a current live rate.
+
+The comparison improves on merely observing that protected pages differ from other
+pages: all compared pages had a request, so both groups faced some perceived risk.
+Nevertheless, administrators did not assign protection at random. Unmeasured differences
+in threat severity, editor attention or article context could still affect outcomes.
+ORES quality is a useful structural proxy, not an independent fact-check or a measure of
+fairness. The authors discuss this proxy and robustness checks.
+
+*Editor participation.* Ajmani, Vincent and Chancellor studied 6,264 Internet Culture
+articles, 108 of them edit-protected, and qualitatively examined 150 protection
+requests. Requesters cited article activity, topic and visibility. Matched comparisons
+showed differing patterns of editor engagement and contributor concentration after
+protection. The narrow topical sample and modest number of protected pages constrain
+generalization; the published abstract does not warrant a universal numerical claim
+about lost editors. Its contribution is to foreground who can participate and whether
+contribution becomes concentrated among established editors.
+
+*Review before publication.* Tran, Champion, Hill and Greenstadt examined FlaggedRevs
+deployments across 17 Wikipedia language editions. They report that prepublication
+moderation was effective at preventing low-quality contributions from becoming visible,
+with some evidence of discouraged participation by unregistered users and moderate
+aggregate effects on volume and quality. English Wikipedia's pending changes uses a
+related review mechanism on selected pages; implementations across languages are not
+identical. The study therefore informs the trade-off between reader exposure and
+contributor friction, but does not estimate the effect of English Wikipedia
+semi-protection or full protection.
+
+*Broader context.* Halfaker and colleagues' historical study links increasingly
+restrictive quality control and rejection of newcomers with declining retention in
+English Wikipedia. It addresses a broader moderation system, not page protection alone,
+but supplies a plausible reason to count false exclusions and discouraging experiences
+alongside vandalism stopped.
+
+*** Policy assessment through a digital-harm lens
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-policy-assessment-through-a-digital-harm-lens
+:END:
+Protection can reduce reader exposure to vandalism, unsourced claims about living people
+and instability during an edit war. It can also delay corrections, exclude an anonymous
+subject-matter expert, increase the work required to propose an edit, and concentrate
+authority among experienced accounts. For a low-quality page, restricting contributions
+may preserve inadequacy. The policy's safeguards---reactive use, proportional level and
+duration, open talk pages, edit requests, logs and reduction requests---directly address
+those costs, but their practical success requires measurement.
+
+An evaluation should separate at least four outcomes: (1) harmful edits that reach
+readers and their visibility time; (2) good-faith contributions blocked, delayed or
+abandoned; (3) article quality before and after protection, stratified by starting
+quality; and (4) whether talk-page requests are answered and protection ends when no
+longer needed. Counts of protected pages or reverted edits alone cannot show that the
+right pages were protected. Selection bias matters because administrators tend to
+protect pages already experiencing unusual disruption.
+
+*** Conclusion
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-conclusion
+:END:
+The English Wikipedia policy treats page protection as a proportionate, reversible
+response to demonstrated disruption. The best directly relevant study finds
+heterogeneous effects: protection can safeguard mature pages while slowing the
+improvement of weaker ones. Research on participation and review reinforces the need to
+consider whose edits are screened or excluded. A sound decision records the specific
+disruption, considers narrower remedies, leaves an accessible proposal route, sets a
+reviewable duration, and revisits the restriction as the page changes. This final
+sentence is a synthesis of the policy and studies, not a measured claim that every
+administrator follows it.
+
+*** References
+:PROPERTIES:
+:CUSTOM_ID: chatgpt-references
+:END:
+- Ajmani, L., Vincent, N., & Chancellor, S. (2023). “Peer Produced Friction: How Page
+  Protection on Wikipedia Affects Editor Engagement and Concentration.” /Proceedings of
+  the ACM on Human-Computer Interaction/, 7(CSCW2), article 3610198.
+  https://doi.org/10.1145/3610198
+- Halfaker, A., Geiger, R. S., Morgan, J. T., & Riedl, J. (2013). “The Rise and Decline
+  of an Open Collaboration System.” /American Behavioral Scientist/, 57(5), 664--688.
+  https://doi.org/10.1177/0002764212469365
+- Ruprechter, T., Horta Ribeiro, M., West, R., & Helic, D. (2025). “Protection from Evil
+  and Good: The Differential Effects of Page Protection on Wikipedia Article Quality.”
+  /ICWSM/, 19(1), 1704--1718. https://doi.org/10.1609/icwsm.v19i1.35896
+- Tran, C., Champion, K., Hill, B. M., & Greenstadt, R. (2022). “The Risks, Benefits,
+  and Consequences of Prepublication Moderation: Evidence from 17 Wikipedia Language
+  Editions.” /Proceedings of the ACM on Human-Computer Interaction/, 6(CSCW2),
+  article 333. https://doi.org/10.1145/3555225
+- English Wikipedia.
+  [[https://en.wikipedia.org/wiki/Wikipedia:Protection_policy][Protection policy]];
+  [[https://en.wikipedia.org/wiki/Wikipedia:Requests_for_page_protection][Requests for page protection]];
+  [[https://en.wikipedia.org/wiki/Wikipedia:Pending_changes][Pending changes]];
+  [[https://en.wikipedia.org/wiki/Wikipedia:Edit_requests][Edit requests]]. Accessed 27
+  September 2026.
+
+* Claude
+
+Original assessment: =Wikipedia page protection policy.md= (consolidated; upload removed).
+Original bibliography: =wikipedia_page_protection.bib= (consolidated; upload removed).
+
+** Wikipedia's page locks outrun their causal evidence
+:PROPERTIES:
+:CUSTOM_ID: claude-wikipedias-page-locks-outrun-their-causal-evidence
+:END:
+Page protection is Wikipedia's most-used structural defence against digital harm. It is
+also one of its least-evaluated. What began in late 2005 as a response to a biographical
+hoax has become a six-tier ladder of edit restrictions: pending changes, semi,
+extended-confirmed, template, full and interface protection, plus create, move, upload,
+cascade and office locks. The Arbitration Committee (ArbCom) has turned the
+extended-confirmed tier (30 days, 500 edits) into a *topic-wide entry barrier* for the
+Arab--Israeli conflict and other contentious areas. Reader exposure is concentrated
+where protection sits: protected pages are *fewer than 1% of articles but about 14--15%
+of all page views* [cite:@hill2015page; @ruprechter2025protection]. Only four
+quasi-experimental studies evaluate these tools, and none is randomised or has a clean
+never-treated control. Together they support two findings. First, prepublication review
+(FlaggedRevs) *almost eliminates the visibility of bad edits*, and its costs to
+participation are moderate at most, with a roughly 2% drop in newcomer return
+[cite:@tran2022the]. Second, page protection *helps high-quality articles and slightly
+harms low-quality ones* [cite:@ruprechter2025protection], and it *churns and
+concentrates the editor pool* [cite:@ajmani2023peer]. No study estimates whether
+protection reduces harm to readers or to the people written about. In the political
+fights of 2025, over Israel--Palestine and the “Gaza genocide” article, the frozen
+version itself became the thing being fought over. The protection logs, the parsed
+request archive and the staggered FlaggedRevs rollout already support
+regression-discontinuity, judge-leniency, staggered-adoption and relational-event
+designs, and none of these has yet been used.
+
+*** Scope, grading and relation to the earlier review
+:PROPERTIES:
+:CUSTOM_ID: claude-scope-grading-and-relation-to-the-earlier-review
+:END:
+This report extends the earlier review,
+[[file:digital-harm-assessments.org][Digital harm on Wikipedia]]. That review mapped the
+harm literature in six streams, from toxicity and gendered exclusion to state censorship
+and regulation. It treated page protection only in passing. This report does not repeat
+that material. It links back where the two overlap, especially on governance capture,
+identity-based regulation and generative AI.
+
+The evidence base is three research dossiers compiled on 27 September 2026. Access to
+Wikipedia project-space pages was blocked, which covered the protection policy, the
+pending-changes RfCs, ArbCom case pages and the Signpost. Policy mechanics are therefore
+sourced to cached Wikipedia articles, ArbCom's “Rough guide to extended confirmed
+protection”, Phabricator, the WMF, and peer-reviewed papers that describe the system.
+Dates and rules that could not be checked against a source are kept out of the main text
+and listed in Appendix A.
+
+Studies are graded on the same five-point identification scale as the earlier review:
+
+- *A*: randomised or natural experiment with credibly exogenous variation.
+- *B*: longitudinal design with an explicit counterfactual (matching, comparison groups,
+  interrupted time series) that still rests on untestable assumptions.
+- *C*: observational regression or descriptive quantitative analysis.
+- *D*: qualitative, historical or interpretive work.
+- *P*: predictive or measurement work that is not causal by construction.
+
+Citations in this consolidated version use Org syntax and normalized keys from
+=page-protection-references.bib=.
+
+*** Six edit tiers grew out of three harm crises
+:PROPERTIES:
+:CUSTOM_ID: claude-six-edit-tiers-grew-out-of-three-harm-crises
+:END:
+**** The ladder ties protection to the user-rights hierarchy
+:PROPERTIES:
+:CUSTOM_ID: claude-the-ladder-ties-protection-to-the-user-rights-hierarchy
+:END:
+On English Wikipedia, protection restricts who can edit a page by account tenure and
+role. It does not restrict what they can write. *Semi-protection* admits only
+autoconfirmed accounts, “at least four days old with at least ten edits”.
+*Extended-confirmed protection (ECP)* requires accounts “at least thirty days old with
+at least 500 edits”. *Full protection* means “only administrators” can edit
+[cite:@wikipediacontributorsndvandalism]
+([[https://en.wikipedia.org/wiki/Vandalism_on_Wikipedia][Vandalism on Wikipedia]]).
+Ruprechter, Horta Ribeiro, West and Helic list the levels in force in September 2023:
+none, pending changes, semi, extended confirmed, template, full and interface
+[cite:@ruprechter2025protection] ([[https://arxiv.org/pdf/2310.12696][arXiv]]). A
+practitioner summary adds the non-edit restrictions: create protection (“salting”),
+move, upload and cascading protection (which extends a lock to transcluded templates and
+media), and *office protection*. Office protection is applied by WMF staff for copyright
+or libel reasons and overrides community consensus [cite:@reputationxndwikipedia]
+([[https://www.reputationx.com/blog/wikipedia-protection][ReputationX]]). That summary
+is secondary and undated, so treat it as a map of the system, not as policy text.
+
+The structure matters for identification. ECP, template protection and interface
+protection each arrived with a new user group: extended-confirmed users, template
+editors and interface administrators. Each protection level is therefore bound up with
+an eligibility threshold, and every threshold is a potential running variable.
+Protection is also mostly *reactive*. “Protection is generally instituted after one or
+more editors make a request on a special page”, Requests for Page Protection (RfPP), and
+“an administrator... chooses whether or not to fulfill this request based on the
+guidelines” [cite:@wikipediacontributorsndvandalism]. The RfPP archive is
+machine-readable. Ruprechter et al. parsed *127,098 requests (2012--2023)*, of which
+*65.69% were granted*, alongside *299,721 edit protections*
+[cite:@ruprechter2025protection] ([[https://arxiv.org/html/2310.12696v1][arXiv HTML]]).
+A one-in-three refusal rate among requested pages is a large and underused source of
+variation.
+
+*Table 1. Protection levels on English Wikipedia (verified requirements only)*
+
+| Level                    | Who can edit                                           | Typical use                                         | Source                                                                       |
+|--------------------------+--------------------------------------------------------+-----------------------------------------------------+------------------------------------------------------------------------------|
+| Pending changes          | Anyone; edits by unconfirmed users are held for review | Selective, per page; lighter alternative to semi    | [cite:@wikipediacontributorsndflagged]                                       |
+| Semi-protection          | Autoconfirmed (≥4 days, ≥10 edits)                     | Persistent IP/newcomer vandalism, BLPs, news spikes | [cite:@wikipediacontributorsndvandalism]                                     |
+| Extended-confirmed (ECP) | ≥30 days, ≥500 edits                                   | ArbCom contentious areas; semi proven insufficient  | [cite:@wikipediacontributorsndvandalism; @wikipediacontributorsndwikipediab] |
+| Template                 | Admins and template editors                            | High-risk templates                                 | [cite:@reputationxndwikipedia]                                               |
+| Full                     | Administrators only                                    | Edit wars, severe disruption                        | [cite:@wikipediacontributorsndvandalism]                                     |
+| Interface                | Interface administrators                               | Site-wide CSS/JS                                    | [cite:@reputationxndwikipedia]                                               |
+| Office                   | WMF staff                                              | Legal (copyright, libel)                            | [cite:@reputationxndwikipedia]                                               |
+
+**** Three harm crises set the sequence
+:PROPERTIES:
+:CUSTOM_ID: claude-three-harm-crises-set-the-sequence
+:END:
+The history is a series of responses to harm episodes. In each, a harm to a living
+person or a media-amplified attack produced a new tier (Table 2).
+
+*Seigenthaler, 2005.* On 26 May 2005 an unregistered editor added a hoax to John
+Seigenthaler's biography claiming he was a suspect in the Kennedy assassinations. His
+USA Today op-ed of 29 November 2005 turned the hoax into a credibility crisis. Jimmy
+Wales announced on 6 December that unregistered users could no longer create articles,
+and the *Biographies of Living Persons (BLP) policy was created on 17 December 2005*
+[cite:@wikipediacontributorsndwikipedia]
+([[https://en.wikipedia.org/wiki/Wikipedia_Seigenthaler_biography_incident][Seigenthaler incident]]).
+Wikipedia's own history article records that semi-protection followed the controversy.
+It “proved more popular than expected, with *over 1,000 pages being semi-protected at
+any given time in 2006*” [cite:@wikipediacontributorsndhistory]
+([[https://en.wikipedia.org/wiki/History_of_Wikipedia][History of Wikipedia]]). The
+exact switch-on date and the original thresholds could not be confirmed and are in
+Appendix A. The Main Page itself has been protected since February 2006
+[cite:@hill2015page] ([[https://communitydata.science/wiki-protection/][CDSC]]).
+
+*Kennedy and Byrd, 2009.* On 20 January 2009, after Obama's inauguration luncheon,
+editors falsely reported the deaths of Senators Ted Kennedy and Robert Byrd. Wales
+pushed Flagged Revisions for biographies. Under it anyone could still edit, but a
+trusted editor would approve changes before readers saw them. He claimed it would have
+“100% prevented” the incident. The Register described it as a middle ground between full
+protection and open editing, and warned that “trusted” reviewers might be biased
+[cite:@theregister2009wikipedia]
+([[https://www.theregister.com/2009/01/22/wikipedia_vandalism_crackdown/][The Register]]).
+The August 2009 plan was widely misreported as a tightening. The community had agreed to
+trial two things: *“flagged protection”*, meant to /replace/ full or semi-protection so
+that locked pages would become editable again, and *“patrolled revisions”* for living
+people. The New York Times conflated the two, and the WMF issued a clarification on 26
+August [cite:@iposgoode2009the]
+([[https://www.yorku.ca/osgoode/iposgoode/2009/09/02/the-truth-about-wikipedias-flagged-revisions/][IPOsgoode]]).
+The gap between that framing and the design recurs throughout this history:
+prepublication review can /widen/ access relative to a lock.
+
+*Pending changes, 2010--2021.* English Wikipedia began a two-month *pending changes
+trial on 14 June 2010*. It removed the feature from all articles in *May 2011*, reached
+consensus to reinstate it in *2012*, and by 2021 the feature was described as “not
+widely used on biographies of living people and... unmaintained”
+[cite:@wikipediacontributorsndflagged]
+([[https://en.wikipedia.org/wiki/Flagged_Revisions][Flagged Revisions]]). Tran, Take,
+Champion, Hill and Greenstadt describe roughly *eight years of discussion ending in a
+scaled-back Pending Changes* that overlaps with semi-protection
+[cite:@tran2024challenges] ([[https://par.nsf.gov/servlets/purl/10565773][NSF PAR]]).
+
+*Table 2. Verified milestones in protection policy and practice*
+
+| Date                          | Event                                                                                           | Harm trigger                | Source                                                                    |
+|-------------------------------+-------------------------------------------------------------------------------------------------+-----------------------------+---------------------------------------------------------------------------|
+| 26 May -- Dec 2005            | Seigenthaler hoax → no anonymous article creation (6 Dec), BLP policy (17 Dec), semi-protection | False, defamatory biography | [cite:@wikipediacontributorsndwikipedia; @wikipediacontributorsndhistory] |
+| 2006                          | >1,000 pages semi-protected at any given time                                                   | Routine vandalism           | [cite:@wikipediacontributorsndhistory]                                    |
+| Feb 2006                      | Main Page protected (continuously since)                                                        | High-visibility target      | [cite:@hill2015page]                                                      |
+| Jul--Aug 2006                 | About 20 elephant pages locked after Colbert's “wikiality” call                                 | Televised brigading         | [cite:@cbsnews2006stephen]                                                |
+| May 2008                      | German Wikipedia enables FlaggedRevs on all articles                                            | Quality control             | [cite:@wikipediacontributorsndgerman; @wikipediacontributorsndflagged]    |
+| 20 Jan 2009                   | Kennedy/Byrd false death reports → push for Flagged Revisions                                   | BLP misinformation          | [cite:@theregister2009wikipedia]                                          |
+| 14 Jun 2010 -- May 2011; 2012 | Pending changes trial, removal, consensus to reinstate                                          | BLP vandalism               | [cite:@wikipediacontributorsndflagged]                                    |
+| 7 Aug 2012                    | US vice-presidential candidate pages semi-protected after Colbert call                          | Televised brigading         | [cite:@wikipediacontributorsndvandalism]                                  |
+| Jan 2015                      | Gamergate ArbCom remedies (discretionary sanctions incl. gender-related disputes)               | Harassment of living people | [cite:@whitendgamergate]                                                  |
+| Apr 2017                      | WMF moratorium on new FlaggedRevs deployments (24 editions enabled)                             | Maintenance burden          | [cite:@tran2022the; @wikimediaphabricator2017t163197]                     |
+| Nov 2020                      | About 2,000 US election pages protected                                                         | Election disinformation     | [cite:@wikimediafoundation2020what]                                       |
+| 24 Feb 2022                   | Ukraine invasion article semi- then extended-confirmed-protected within hours                   | War disinformation          | [cite:@wikimediaeurope2022wikipedia]                                      |
+| Jan 2025                      | ArbCom PIA5: eight editors topic-banned; “balanced editing restriction”                         | Contentious-topic capture   | [cite:@jewishjournal2025wikipedia]                                        |
+| Late Oct -- Nov 2025          | “Gaza genocide” article locked amid founder intervention                                        | Neutrality dispute          | [cite:@thetimesofisrael2025wikipedia]                                     |
+
+**** Extended-confirmed restrictions turned a page lock into a topic border
+:PROPERTIES:
+:CUSTOM_ID: claude-extended-confirmed-restrictions-turned-a-page-lock-into-a-topic-border
+:END:
+ECP began in the *Palestine--Israel arbitration remedies*. ArbCom's rough guide
+attributes the 30/500 rule to ARBPIA3 and refers to a later RfC “that allowed ECP to be
+used outside topics specified by ArbCom” [cite:@wikipediacontributorsndwikipediab]
+([[https://en.wikipedia.org/wiki/Wikipedia:Rough_guide_to_extended_confirmed_protection][Rough guide]]).
+The origin date is contested. Tertiary Wikipedia articles say that 2008 conduct rules
+already required 500 edits and 30 days, “reaffirmed and expanded in 2009 and 2015”
+[cite:@wikipediacontributorsndwikipediaa; @wikipediacontributorsndarbitration]. The
+rough guide points to 2015. The conflict is logged in Appendix A. The rough guide lists
+four ArbCom areas using ECP: the Arab--Israeli conflict, the history of Jews and
+antisemitism in Poland during the Second World War, *Gamergate (2016)* and Indian caste
+articles [cite:@wikipediacontributorsndwikipediab].
+
+What sets the *extended-confirmed restriction (ECR)* apart is scope. It is no longer a
+property of a page. It is an entry requirement for a topic, enforced by ECP on articles
+and by reverting non-qualifying edits elsewhere. The January 2025 *PIA5* case reaffirmed
+that editors “can't edit in the Israel-Palestine topic area until they've been an editor
+for at least 30 days and have made at least 500 edits”. It topic-banned *eight editors
+(six described as pro-Palestinian, two as pro-Israeli)* and added a *balanced editing
+restriction*: sanctioned editors may devote no more than one third of their content
+edits to PIA articles in any rolling 30-day window [cite:@jewishjournal2025wikipedia]
+([[https://jewishjournal.com/news/worldwide/378546/wikipedias-supreme-court-on-the-verge-of-topic-banning-8-editors-from-israel-palestine-area/][Jewish Journal]]).
+The Times of Israel reported ECR as if it were new in 2025
+[cite:@thetimesofisrael2025edit]. That shows how poorly press coverage tracks the
+policy's history. The Holocaust-in-Poland area shows the same logic. After Grabowski and
+Klein's article [cite:@grabowski2023wikipedia], ArbCom opened a case on its own motion
+in 2023, issued topic bans, and held that “source manipulation is a conduct issue”
+[cite:@wikipediacontributorsndarbitration]
+([[https://en.wikipedia.org/wiki/Arbitration_Committee_(Wikimedia)][ArbCom article]]).
+The earlier review covered the capture dynamics in that case and in the Croatian edition
+[cite:@kharazian2024governance]; see
+[[file:Digital%20harm%20on%20Wikipedia.md#crude-manipulation-fails-capture-of-governance-succeeds][the governance-capture section]].
+
+The regime also spreads *by analogy*. On 24 February 2022 an administrator
+semi-protected the Ukraine invasion article at 04:10 UTC. Another raised it to
+extended-confirmed, citing “precedent from Wikipedia's Arbitration Committee for Eastern
+Europe articles”, before any formal remedy covered the war
+[cite:@wikimediaeurope2022wikipedia]
+([[https://wikimedia.brussels/wikipedia-covers-the-ukraine-invasion-a-look-at-breaking-news-editing/][Wikimedia Europe]]).
+Norms written for one conflict became the default for the next.
+
+ArbCom's toolkit is also layering constraints. The *topic ban* is individual, the *ECR*
+is population-level, and the *balanced editing restriction* is a proportional quota.
+They operate at different units of analysis: editor, topic, and editor-by-topic share.
+Each creates a distinct threshold that can be studied.
+
+**** Language editions chose different architectures, then froze
+:PROPERTIES:
+:CUSTOM_ID: claude-language-editions-chose-different-architectures-then-froze
+:END:
+The biggest cross-edition difference is *where the gate sits*. German Wikipedia
+announced Flagged Revisions (“sighted versions”) at Wikimania 2006 and *went live in May
+2008 on all articles*. Active sighters mark versions as reviewed, and readers see
+whether the current version has been checked. The edition had historically relied
+heavily on full protection
+[cite:@wikipediacontributorsndgerman; @wikipediacontributorsndflagged]
+([[https://en.wikipedia.org/wiki/German_Wikipedia][German Wikipedia]]). By the WMF's
+*April 2017 moratorium*, *24 Wikipedia language editions had enabled FlaggedRevs*
+[cite:@tran2022the]. A Phabricator task records the decision: “no deploying Flagged
+Revisions on new wikis” [cite:@wikimediaphabricator2017t163197]
+([[https://phabricator.wikimedia.org/T163197][T163197]]). English Wikipedia uses only
+the per-page, opt-in pending-changes variant.
+
+Configurations differ widely even among FlaggedRevs editions. German Wikipedia's
+auto-promotion to trusted status requires, among other things, *at least 300 revisions
+with at least 30 comments*. The *median review delay was about 2 hours on German
+Wikipedia and more than 13 days on Russian Wikipedia* [cite:@tran2022the]
+([[https://arxiv.org/pdf/2202.05548][arXiv]]). On some wikis the 95th-percentile wait
+exceeded *1,000 hours* [cite:@tran2024challenges]. A thirteen-day queue is not a lighter
+version of a two-hour queue. It is a different treatment, one that suppresses
+contributions by leaving them in limbo. Protection-prediction models trained on English,
+German, French and Italian Wikipedia all reach AUROC and average precision of at least
+0.93 [cite:@spezzano2019detecting]. That implies similar edit dynamics drive protection
+decisions across editions, even where the gatekeeping architecture differs. No verified
+source describes ECR-style topic restrictions outside English Wikipedia (Appendix A).
+
+*** Protection is the default reflex in harm episodes, and a flashpoint
+:PROPERTIES:
+:CUSTOM_ID: claude-protection-is-the-default-reflex-in-harm-episodes-and-a-flashpoint
+:END:
+**** Brigading and elections: reactive locks, then pre-emptive scale
+:PROPERTIES:
+:CUSTOM_ID: claude-brigading-and-elections-reactive-locks-then-pre-emptive-scale
+:END:
+Media-triggered brigading is the oldest documented use. When Stephen Colbert urged
+viewers to claim the elephant population had tripled, an administrator locked *about 20
+elephant-related pages* and blocked an account believed to be Colbert or an impostor
+[cite:@cbsnews2006stephen]
+([[https://www.cbsnews.com/news/stephen-colbert-sparks-wiki-war/][CBS News]]). The
+pattern repeated on 7 August 2012, when US vice-presidential candidate pages were
+semi-protected after another Colbert call [cite:@wikipediacontributorsndvandalism].
+Gamergate brought ArbCom in. The case was requested on 10 November 2014 and closed on 29
+January 2015, with discretionary sanctions over Gamergate and “any gender-related
+dispute or controversy”, 11 topic bans and one site ban. ArbCom stressed that it rules
+on conduct, not content [cite:@whitendgamergate]
+([[https://blog.mollywhite.net/gamergate-faq/][Molly White]]). ECP followed in 2016
+[cite:@wikipediacontributorsndwikipediab].
+
+The *2020 US election* is the best-quantified episode, and the first to use protection
+pre-emptively at scale. Before the vote the community debated extending protection, and
+adopted editorial rules: no state winner until three reputable sources agreed, and no
+winner posted until at least 12 hours after polls closed. A cross-functional WMF task
+force stood by [cite:@wikimediafoundation2020how]
+([[https://wikimediafoundation.org/news/2020/10/30/how-wikipedia-is-preparing-for-election/][WMF]]).
+Afterwards the WMF reported *about 2,000 protected election pages*, the main article
+restricted to experienced editors, *more than 56,000 volunteers watching protected
+pages*, *18 potential influence activities, all “swiftly reversed”*, nearly *800
+problematic edits removed between 3 and 7 November*, and only *33 reversions* on the
+main article [cite:@wikimediafoundation2020what]
+([[https://wikimediafoundation.org/news/2020/12/17/what-wikipedia-saw-during-election-week/][WMF]]).
+These are outcome counts with no counterfactual. They cannot show that protection
+/caused/ the calm, only that protection coincided with it, alongside sourcing rules and
+mass watchlisting.
+
+A counter-example marks the limit of the tool. In the three weeks before the 2020
+vice-presidential pick, Kamala Harris's article took *408 edits, mostly from one
+account*, which removed criticism of her prosecutorial record. The Intercept's report
+does not mention protection [cite:@theintercept2020kamala]
+([[https://theintercept.com/2020/07/02/kamala-harris-wikipedia/][The Intercept]]).
+Tenure gates stop floods. They cannot stop a patient, established account doing slow
+reputation management. The ECR thresholds were built for exactly the opposite threat
+model.
+
+**** War and Israel--Palestine: the frozen version becomes the contest
+:PROPERTIES:
+:CUSTOM_ID: claude-war-and-israelpalestine-the-frozen-version-becomes-the-contest
+:END:
+In conflict areas, protection works mostly as intended against drive-by disruption, at a
+high labour cost. Kurek and colleagues interviewed 13 experienced editors of
+Russia--Ukraine war articles. They found “no clear evidence of a state-backed
+information operation” but did find disruptive edits from both sides, which existing
+policies and processes countered at substantial volunteer cost
+[cite:@kurek2025wikipedia] ([[https://arxiv.org/abs/2409.02304][arXiv]]).
+
+Israel--Palestine shows the other side. Once a topic is fenced, the question shifts from
+/whether/ to protect to /who holds the fence/. The ADL's “Editing for Hate” (March 2025)
+accepts ECP as the gate. It claims that about *13% of edits on locked Israel--Palestine
+articles violated the requirement*, criticises admins who “make decisions by headcount,
+rather than following policy” with “only 837 English-language administrators”, and asks
+for pre-screened expert closers and admins rather than looser access
+[cite:@antidefamationleague2025editing]
+([[https://www.adl.org/resources/report/editing-hate-how-anti-israel-and-anti-jewish-bias-undermines-wikipedias-neutrality][ADL]]).
+The report is not peer-reviewed, and the earlier review noted inconsistencies in how its
+figures are cited; see
+[[file:Digital%20harm%20on%20Wikipedia.md#crude-manipulation-fails-capture-of-governance-succeeds][Crude manipulation fails; capture of governance succeeds]].
+
+The *“Gaza genocide”* episode reverses the grievance. The article had been retitled in
+July 2024 after months of debate [cite:@nationofchange2025wikipedia]. In late October or
+early November 2025 it was locked “until Tuesday night or until editing disputes have
+been resolved”. Jimmy Wales publicly said it “fails to meet our high standards”, called
+the lead's genocide assertion “highly contested”, urged editors to “attribute, don't
+assert”, and proposed a replacement opening [cite:@thetimesofisrael2025wikipedia]
+([[https://www.timesofisrael.com/wikipedia-co-founder-locks-edits-on-gaza-genocide-page-citing-anti-israel-bias/][Times of Israel]]).
+The Times of Israel headline says the co-founder locked the page. The article body says
+editors did, so the headline's attribution is not supported. Editors pushed back
+(“Wikipedia has never, ever treated all voices as equal, nor does policy demand we do”),
+and *over 40 civil society groups* accused Wales and Larry Sanger of bypassing normal
+process in “attempted censorship and genocide denial”
+[cite:@nationofchange2025wikipedia]
+([[https://www.nationofchange.org/2025/12/16/wikipedia-founders-face-backlash-over-push-to-rewrite-gaza-genocide-entry/][NationofChange]]).
+Every lock freezes some version. In a dispute where the text itself is the harm alleged
+by each side, the choice of /which/ version is frozen becomes a political act. This is
+also where protection's legitimacy is weakest, because it depends on the protector being
+seen as neutral.
+
+Political pressure in the United States has largely bypassed protection. The House
+Oversight letter of 27 August 2025 sought records on “systematic operations” to advance
+antisemitic and pro-Russian content
+[cite:@ushousecommitteeonoversightandgovernmentreform2025comer]. The Heritage
+Foundation's reported plan targeted editors' identities [cite:@theforward2025heritage].
+Both focus on /who edits/, not on how pages are locked. The earlier review analyses that
+identity-centred turn in depth; see
+[[file:Digital%20harm%20on%20Wikipedia.md#external-regimes-treat-editor-identity-as-the-lever][External regimes treat editor identity as the lever]].
+
+**** Critiques converge on incumbency
+:PROPERTIES:
+:CUSTOM_ID: claude-critiques-converge-on-incumbency
+:END:
+The critiques come from opposite political directions but make the same structural
+complaint: protection *entrenches incumbents*. The Register's 2009 warning about biased
+“trusted editors” [cite:@theregister2009wikipedia], the ADL's charge that a coordinated
+in-group holds ECP areas, and the Gaza coalition's charge of top-down freezing all
+describe gatekeeping power captured by whoever holds the gate. The empirical literature
+gives this a measurable form. Protection sharply raises the concentration of editing
+(next section). An older correlational finding is that articles with a high share of
+female editors were *protected more often (5.20% vs 2.39%)* [cite:@lam2011wp]. That is
+consistent with gendered topics attracting more attack, with protection landing
+unevenly, or with both. The design cannot tell which (grade C). Champion and Hill's life
+histories of the “Clitoris” and “Menstruation” articles show protection persisting for
+long periods on taboo topics, where it limited “particularly vile” vandalism but
+“decrease[d] the number of people who can participate”. On the comparison articles,
+protection lapsed [cite:@champion2024life]
+([[https://arxiv.org/html/2408.16099v2][arXiv]]). For harm to marginalised topics,
+protection is both shield and fence.
+
+**** Regulators and AI policy overlook the tool doing the work
+:PROPERTIES:
+:CUSTOM_ID: claude-regulators-and-ai-policy-overlook-the-tool-doing-the-work
+:END:
+Protection is almost invisible in external regulation. The WMF's DSA publication archive
+lists an audit report, an implementation report and a Systemic Risk Assessment and
+Mitigation report. The fetched summary names documentation, transparency reporting,
+Terms of Use updates and incident reporting as mitigations. It does not name page
+protection [cite:@wikimediafoundationnddsa]
+([[https://foundation.wikimedia.org/wiki/Legal:EU_Compliance/DSA_Publication_Archive][WMF]]).
+The full report was not read, so this remains open. In the UK Online Safety Act
+litigation, the WMF argued that identity verification “could expose contributors to data
+breaches, stalking, lawsuits, or even imprisonment by authoritarian regimes”, and lost
+[cite:@theregister2025wikimedia; @highcourtofjusticeadministrativecourt2025wikimedia].
+Our inference, which no source states, is that tenure-based trust (semi, ECP, ECR) is
+the community's /alternative/ to identity-based trust. It delivers graded access without
+real names. That makes evidence on protection's effectiveness directly relevant to
+regulatory proportionality arguments.
+
+Generative AI has so far drawn deletion and cleanup, not protection: WikiProject AI
+Cleanup and the August 2025 speedy-deletion criterion
+[cite:@404media2024the; @winbuzzer2025wikipedia]; see the
+[[file:Digital%20harm%20on%20Wikipedia.md#internal-governance-centralised-under-external-pressure][earlier review's policy timeline]].
+No source links protection to LLM-assisted editing. One testable hypothesis is that
+edit-count thresholds weaken when edits become cheap to produce. The 500-edit bar prices
+entry in labour, and LLM assistance lowers that price.
+
+*** Four quasi-experiments, none with a clean counterfactual
+:PROPERTIES:
+:CUSTOM_ID: claude-four-quasi-experiments-none-with-a-clean-counterfactual
+:END:
+**** Prepublication review hides vandalism at a small participation cost
+:PROPERTIES:
+:CUSTOM_ID: claude-prepublication-review-hides-vandalism-at-a-small-participation-cost
+:END:
+*Tran, Champion, Hill and Greenstadt (2022)* [cite:@tran2022the] is the strongest study
+of prepublication moderation. It is an *interrupted time series, not a
+difference-in-differences design*. It fits segmented regressions (level and slope
+change) to panel data from *17 editions*, using 12-month windows either side of each
+wiki's FlaggedRevs adoption. It adds a logistic GLMM with wiki random effects for
+newcomer return. Comparisons run across user groups (IP, newcomer, registered) within
+wikis, not against untreated wikis ([[https://arxiv.org/pdf/2202.05548][arXiv]]).
+*Visible rejected contributions by IP editors fell by 1.78 SD* (p<0.001). Reverted IP
+contributions fell by 0.54 SD and IP contribution volume by 0.63 SD, but neither
+survives Bonferroni correction. There was no significant effect on the revert rate.
+*Newcomer return fell by about 2%* (p=0.020). A post-hoc power analysis puts the minimum
+detectable effect at *0.4 SD with 80% power*. The authors conclude that the system “was
+very effective at keeping low-quality contributions from ever becoming visible” and that
+fears of large negative effects “may be overstated”
+([[https://par.nsf.gov/biblio/10472058][NSF PAR]]).
+
+/Grade B./ Staggered calendar timing across wikis helps, because a global shock would
+not line up with every wiki's break. But three threats remain:
+
+- *Endogenous adoption.* Communities adopted FlaggedRevs when vandalism worried them. If
+  adoption followed a vandalism spike, mean reversion alone produces a post-adoption
+  drop in visible bad edits. That is an Ashenfelter-dip bias toward finding benefits.
+- *No never-treated editions in the model.* The platform-wide editor decline of the
+  period [cite:@halfaker2013the] is absorbed only by the linear pre-trend.
+- *Power.* With 17 clusters, “moderate at most” means effects below 0.4 SD cannot be
+  ruled out. The nulls on participation are bounded, not established.
+
+The headline visibility result is large enough, and mechanical enough, to be credible.
+The participation nulls are the fragile part.
+
+*Tran, Take, Champion, Hill and Greenstadt (2024)* [cite:@tran2024challenges] is the
+qualitative companion (/grade D/). It draws on 7 interviews with admins and WMF staff
+and on 67 archival documents (about 1.31M tokens). It identifies *eight challenges*:
+review backlogs, the 2017 suspension, English Wikipedia's slow path to Pending Changes,
+overlap with semi-protection, and communities deciding “on subjective grounds” without
+cross-community performance data. That last point is itself a finding. The 24 editions
+made a consequential governance choice with no shared evidence base.
+
+**** Page protection helps good articles, hurts weak ones, and reshuffles who edits
+:PROPERTIES:
+:CUSTOM_ID: claude-page-protection-helps-good-articles-hurts-weak-ones-and-reshuffles-who-edits
+:END:
+*Ruprechter, Horta Ribeiro, West and Helic (2025)* [cite:@ruprechter2025protection] has
+the most credible design for page protection. It compares *requested-and-granted pages
+with requested-but-declined pages* from 127,098 parsed RfPP requests. This conditions on
+selection into the request, which removes the biggest confound: whether anyone thought
+the page needed protecting. They then propensity-match exactly on topic and with a
+caliper on prior quality, reaching standardised mean differences below 0.1 across
+*24,154 matched pairs*. The outcome is ORES-predicted quality on a 0--5 scale
+[cite:@halfaker2020ores]. After 7-day protections, *high-quality articles gained about
++0.058 quality points by week 12, and low-quality articles lost about −0.043 to −0.045*.
+Effects were pronounced in Geography and History & Society and absent in STEM
+([[https://arxiv.org/html/2310.12696v1][arXiv HTML]]).
+
+/Grade B./ This is the best available design. The request-denied control is the
+protection analogue of rejected-applicant designs. Three issues limit it:
+
+- *Private information.* Admins decline on information not in the covariates, such as
+  the severity of the ongoing attack, the requester's history or off-wiki signals. The
+  direction of bias is not obvious and needs a formal sensitivity analysis. A Rosenbaum
+  bound or an ITCV-style threshold would show how strong an unobserved severity
+  confounder must be to erase the effect.
+- *What the outcome measures.* ORES quality is a text-feature model. It rewards length
+  and references, so “decline” for low-quality protected pages may partly mean “grew
+  less” rather than “degraded”.
+- *Small effects.* Effects of about 0.05 on a 0--5 scale are about 1% of the range. They
+  are statistically clear and substantively modest.
+
+The key contribution is the *heterogeneity*. It argues against blanket protection and
+for conditioning the decision on article maturity.
+
+*Ajmani, Vincent and Chancellor (2023)* [cite:@ajmani2023peer] study engagement in 6,264
+“Internet Culture” articles, *108 of them protected* (semi or ECP), using 1:1 matching
+to unprotected articles with ±7, 14 and 30-day windows
+([[https://assets.super.so/2163f8be-d554-4149-9dce-340d3e6381d6/files/788cb46e-9999-4211-b5ef-ee5967faf30a.pdf][author PDF]]).
+At 30 days, protected pages lost *29.5 editors vs 6.7* and gained *37.5 vs 6.6*, and
+*85% of post-protection editors were new to the article*. The *Hoover concentration
+index rose from 0.38 to 0.84* seven days after protection (p=1.3e−46), while matched
+pages stayed at 0.31--0.36. The precursor workshop paper found that *75--85% of
+pre-protection editors did not return* [cite:@ajmani2023the]
+([[https://wikiworkshop.org/2023/papers/WikiWorkshop2023_paper_1.pdf][Wiki Workshop]]).
+Effects “span both a negative and positive difference”. The authors cannot predict
+whether protection raises or lowers editing on a given page
+([[https://grouplens.org/blog/page-protection-the-blunt-instrument-of-wikipedia/][GroupLens]]).
+
+/Grade B--C./ The sample is small (108 treated pages) and confined to one topic. The
+balance threshold (SMD ≤ 0.5) is lenient against the usual 0.1. Selection is on
+observables for a treatment triggered by unobserved shocks. There is also a conceptual
+problem a network scientist will spot at once. Much of the drop-off and concentration is
+*mechanical*. Semi-protection and ECP remove IPs and new accounts from the eligible set
+by definition, so concentration over the remaining editors has to rise. The behavioural
+question is what happens /among editors who remain eligible/: whether incumbents
+intensify, coordinate or crowd out eligible newcomers. The paper does not separate the
+two.
+
+**** Older evidence: protection as authority, not as a switch
+:PROPERTIES:
+:CUSTOM_ID: claude-older-evidence-protection-as-authority-not-as-a-switch
+:END:
+Two earlier studies treat protection as an intervention in conflict dynamics. *DeDeo
+(2016)* [cite:@dedeo2016conflict] fits hidden Markov models to revert sequences on the
+62 most-edited pages over about 15 years. Of 1,545 protection events, only *8.8% fell
+within ten edits of a conflict-state transition*. Protection accounts for at most about
+10--11% of transitions, against 2.5% expected by chance. DeDeo concludes that top-down
+control has “at best only weak effects”
+([[https://www.mdpi.com/1999-5903/8/3/31][MDPI]]). /Grade C/: this is associational, and
+the null is partly an artefact of choosing extremely contested pages. *Klapper and
+Reitzig (2018)* [cite:@klapper2018on] treat protection as lateral authority across
+642,916 talk pages (2002--2014). Acceptance varies with conflict intensity, the
+protector's status and editor tenure, with shorter-tenure editors more accepting
+([[https://sms.onlinelibrary.wiley.com/doi/abs/10.1002/smj.2909][Wiley]]). /Grade C/ for
+protection causality. It is still the one study that treats /who/ protects as a
+variable, which is exactly the variation a leniency design needs.
+
+**** Measurement and prediction set the constraints for any design
+:PROPERTIES:
+:CUSTOM_ID: claude-measurement-and-prediction-set-the-constraints-for-any-design
+:END:
+*Hill and Shaw (2015)* [cite:@hill2015page] showed that protection is a “missing
+dimension” of Wikipedia research. Snapshots and current tables miss past states, so
+protection *spells* must be rebuilt from several logs. They released software and data
+[cite:@hill2015replication] ([[https://doi.org/10.7910/DVN/P1VECE][Dataverse]]). /Grade
+P./ Any study that uses only the current protection table has a measurement-validity
+problem. *Spezzano, Suyehira and Gundala (2019)* [cite:@spezzano2019detecting],
+extending DePP [cite:@suyehira2016depp], predict which pages get protected with *AUROC
+and average precision ≥ 0.93* in four languages
+([[https://link.springer.com/article/10.1007/s13278-019-0555-0][Springer]]). /Grade P./
+For causal work this cuts both ways. Protection is well explained by observable edit
+dynamics, which supports selection-on-observables in principle. But propensity scores
+that close to 0 or 1 imply *poor overlap*, and matching will quietly drop the pages
+where protection matters most.
+
+Protection is one layer of a stack. Edit filters give “finer level of control” than page
+protection. *Vaseva and Müller-Birn (2020)* [cite:@vaseva2020you] catalogue 954 filters
+(January 2019), about 75% of them targeting vandalism and 62% hidden, with hidden
+filters mostly disallowing edits and public filters mostly tagging them
+([[https://opensym.org/wp-content/uploads/2020/08/os20-paper-a4-vaseva.pdf][OpenSym PDF]]).
+/Grade C, descriptive./ Geiger and Halfaker used ClueBot NG downtime as a natural
+experiment on quality control [cite:@geiger2013when]
+([[https://dl.acm.org/doi/abs/10.1145/2491055.2491061][ACM DL]]). The design is the
+stack's only exogenous-shock study, but its estimates were not retrieved for this
+review, so it is not graded here. Nobody has modelled *substitution between layers*, for
+example whether filter hits or bot reverts rise when protection expires.
+
+*Table 3. Graded evidence on protection and prepublication moderation*
+
+| Study                                                                                                                        | Setting and n                          | Design                                                 | Grade | Headline                                                                   | Main threat                                        |
+|------------------------------------------------------------------------------------------------------------------------------+----------------------------------------+--------------------------------------------------------+-------+----------------------------------------------------------------------------+----------------------------------------------------|
+| Tran et al. 2022 [cite:@tran2022the]                                                                                         | FlaggedRevs, 17 editions               | Interrupted time series (segmented regression) + GLMM  | B     | Visible bad IP edits −1.78 SD; newcomer return −2%; other effects < 0.4 SD | Endogenous adoption; no never-treated wikis; power |
+| Ruprechter et al. 2025 [cite:@ruprechter2025protection]                                                                      | enwiki, 24,154 matched pairs           | Granted vs declined RfPP requests, propensity matching | B     | +0.058 (high quality) vs −0.045 (low quality) ORES points at 12 weeks      | Admin private information; ORES construct          |
+| Ajmani et al. 2023 [cite:@ajmani2023peer; @ajmani2023the]                                                                    | enwiki Internet Culture, 108 protected | 1:1 matching, pre/post                                 | B--C  | Hoover 0.38 → 0.84; 85% of editors new; 75--85% of prior editors gone      | Small n; lenient balance; mechanical concentration |
+| DeDeo 2016 [cite:@dedeo2016conflict]                                                                                         | 62 most-edited pages                   | HMM, associational                                     | C     | 8.8% of 1,545 protections near conflict transitions                        | Extreme-page selection                             |
+| Klapper & Reitzig 2018 [cite:@klapper2018on]                                                                                 | 642,916 talk pages                     | Observational panel                                    | C     | Acceptance depends on protector status, conflict, tenure                   | Confounding                                        |
+| Lam et al. 2011 [cite:@lam2011wp]                                                                                            | enwiki                                 | Descriptive                                            | C     | Female-heavy articles protected more (5.20% vs 2.39%)                      | Topic confounding                                  |
+| Hill & Shaw 2015 [cite:@hill2015page]                                                                                        | enwiki                                 | Measurement                                            | P     | Logs incomplete; spells must be reconstructed                              | ---                                                |
+| Spezzano et al. 2019 [cite:@spezzano2019detecting; @suyehira2016depp]                                                        | en, de, fr, it                         | Predictive ML                                          | P     | AUROC/AP ≥ 0.93                                                            | ---                                                |
+| Vaseva & Müller-Birn 2020 [cite:@vaseva2020you]                                                                              | enwiki edit filters                    | Content analysis                                       | C     | 954 filters, ~75% anti-vandalism                                           | Descriptive                                        |
+| Tran et al. 2024; Kurek et al. 2025; Champion & Hill 2024 [cite:@tran2024challenges; @kurek2025wikipedia; @champion2024life] | Various                                | Qualitative / mixed                                    | D     | Backlogs; high labour cost; long protection on taboo topics                | Interpretive                                       |
+
+**** What the evidence supports, and what it cannot
+:PROPERTIES:
+:CUSTOM_ID: claude-what-the-evidence-supports-and-what-it-cannot
+:END:
+Read across the studies, the evidence points to a *gradient of friction*. Prepublication
+review queues edits rather than refusing them. It removes nearly all visible vandalism,
+and its measured participation costs sit below detection thresholds. Tenure-gated
+protection refuses edits outright. It produces large churn and concentration, with
+quality effects that depend on the article's maturity. This contrast is inferred
+/across/ studies with different designs, editions and outcomes. No single study compares
+queuing with refusing, and German review delays of hours versus Russian delays of weeks
+show that “queuing” can itself become a de facto lock.
+
+Three questions stay unanswered. *First, harm itself.* No study uses reader exposure
+(views multiplied by the time a harmful revision stays live) or harm to BLP subjects as
+an outcome. That is the quantity protection exists to reduce, and the one most relevant
+to regulators. *Second, contentious-topic regimes.* There is no quantitative work on ECP
+or ECR in Israel--Palestine, Eastern Europe or elsewhere, so the most consequential use
+of protection is also the least studied. *Third, the long run.* No study follows
+excluded IP editors or newcomers to see whether they register, return or leave for good.
+The earlier review showed that quality-control rejection drives newcomer decline
+[cite:@halfaker2013the]. Protection is that rejection built into the software. Recent
+descriptive work reports that coordination and governance participation on English
+Wikipedia have declined relative to content production [cite:@reeves2026the]
+([[https://arxiv.org/abs/2609.16856][arXiv]]). That raises the question of whether a
+shrinking pool of extended-confirmed editors can sustain the growing number of fenced
+topics.
+
+*** Protection data support at least seven credible designs
+:PROPERTIES:
+:CUSTOM_ID: claude-protection-data-support-at-least-seven-credible-designs
+:END:
+Protection is an unusually good setting for modern identification. Assignment is logged
+with timestamps, expiry is set mechanically, requests are archived with the deciding
+administrator, eligibility thresholds are sharp, and rollouts are staggered across
+editions. The designs below use data that already exist: the protection log and spells
+[cite:@hill2015page; @hill2015replication], the RfPP archive
+[cite:@ruprechter2025protection], and the flaggedrevs dumps [cite:@tran2022the].
+Implementation details that could not be verified, such as specific API parameters, are
+in Appendix A.
+
+*Table 4. Research agenda: designs, identifying variation and threats*
+
+| Question                                                       | Identifying variation                                                                                                    | Design                                                                                                                                                               | Outcomes                                                                                                | Main threats and checks                                                                                                                                                                                                                                                                                      |
+|----------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| What happens when protection lifts?                            | Mechanically scheduled expiry of *196,240 temporary protections*                                                         | Regression discontinuity in time at expiry, by pre-set duration                                                                                                      | Vandalism, reverts, IP edits, newcomer entry, reader exposure (views × live time of reverted revisions) | Admins set durations based on expected disruption, so condition on duration and compare within it. Early unprotection and re-protection mean using intent-to-treat on the scheduled expiry. Layered levels (ECP stepping down to semi) must be reconstructed from logs. Use donut RD for anticipatory gaming |
+| Does protection /cause/ the quality and participation changes? | Which admin handles an RfPP request; leave-one-out grant rates across a *65.69% average approval*                        | Judge-leniency IV                                                                                                                                                    | ORES quality, human-rated quality samples, editor churn, time-to-revert                                 | Assignment is self-selected by topic and time, so test balance of request covariates on leniency within time-of-day × topic cells. Monotonicity. Exclusion: admins also choose level, duration and blocks, so treat these as multivalued treatment or use as separate instruments                            |
+| Is FlaggedRevs good or bad for participation?                  | Staggered adoption across 24 editions before April 2017; post-moratorium editions as never-treated                       | Staggered DiD with heterogeneity-robust estimators (Callaway--Sant'Anna, Sun--Abraham); synthetic control per edition                                                | Tran et al. outcomes, plus review-delay dose (2 h vs 13+ days)                                          | Ashenfelter dip before adoption; few clusters (use randomisation inference or wild-cluster bootstrap); different configurations per edition. Re-estimating Tran et al. with never-treated controls is the cheapest high-value project                                                                        |
+| Is post-protection concentration behavioural or mechanical?    | Eligibility change at protection; ECP 500-edit threshold                                                                 | Relational event models of edit, revert and talk-reply sequences before and after protection, restricted to still-eligible editors; SAOM/ERGM on co-editing networks | Reciprocity, inertia, triadic closure among incumbents; entry hazards of eligible newcomers             | Separate mechanical exclusion from behaviour by computing the counterfactual Hoover index over the pre-period eligible set. Network sampling at page boundaries                                                                                                                                              |
+| Do editors game the 500/30 and one-third thresholds?           | Sharp ECP eligibility (500 edits, 30 days); PIA5 balanced-editing quota (one third of content edits per rolling 30 days) | Bunching estimation of edit counts near 500 and of topic shares near 33%; dynamic RD on crossing 500                                                                 | Trivial-edit acceleration, first edits in ECR topics, sanction rates                                    | Manipulation of the running variable /is/ the estimand here. The ADL's claim that 13% of edits on locked Israel--Palestine articles violated ECP is a testable prior                                                                                                                                         |
+| Did pre-emptive election protection prevent harm?              | About 2,000 pages protected in the 2020 election window                                                                  | Event study against matched unprotected political pages; synthetic control                                                                                           | Problematic-edit counts, revert latency, pageview-weighted exposure                                     | Selection of pages by salience. Concurrent sourcing rules (three sources, 12-hour delay) confound, so estimate the joint package                                                                                                                                                                             |
+| Do defence layers substitute?                                  | Protection expiry and bot downtime [cite:@geiger2013when]                                                                | Stacked event study of edit-filter hits [cite:@vaseva2020you], bot and patroller reverts around expiry                                                               | Substitution elasticities between layers                                                                | Hidden filters (62%) limit observability; filter changes over time                                                                                                                                                                                                                                           |
+
+Three designs deserve priority. The *expiry RD* is the cleanest. Expiry times are set
+when protection is applied, so the cutoff is known in advance and not chosen in response
+to post-expiry conditions. The main task is modelling the admins who re-protect.
+Treating the /scheduled/ expiry as intent-to-treat handles that and yields a
+policy-relevant estimand: the effect of choosing a shorter duration. The *admin-leniency
+IV* turns the one-in-three refusal rate into exogenous variation. It also answers
+Klapper and Reitzig's question about protector identity with a causal design. And an
+RfPP decision is closer to a judge-style docket than most platform moderation, because
+requests queue and are picked up by whichever admin is active. The *relational-event
+reframing of concentration* matters most substantively. Ajmani et al.'s rise in the
+Hoover index from 0.38 to 0.84 could mean a small, stable team of experts or a captured
+page. Only an analysis of /who responds to whom/ after protection can tell these apart,
+and that dynamic sits at the centre of both the ADL and Gaza critiques. It connects
+directly to the earlier review's proposals for relational-event models of hounding and
+ERGMs of administrator cliques; see
+[[file:Digital%20harm%20on%20Wikipedia.md#evidence-gaps-and-a-research-agenda-built-on-staggered-shocks][its research agenda]].
+
+Two cross-cutting investments would strengthen every design. The first is a
+*reader-exposure outcome*: pageviews multiplied by the time each reverted or oversighted
+revision stayed live. It turns “vandalism” into harm and makes protection commensurable
+with the DSA's systemic-risk language. The second is *formal sensitivity analysis for
+the existing matched estimates*. Ruprechter et al.'s 24,154 pairs are a ready-made
+testbed. Reporting how much unobserved attack severity would be needed to overturn the
+high- versus low-quality asymmetry costs little and would settle how far the field can
+rely on selection-on-observables.
+
+*** Conclusion
+:PROPERTIES:
+:CUSTOM_ID: claude-conclusion
+:END:
+The literature has so far asked whether protection “works”. Its own mechanics say the
+better question is /which gate, for whom, for how long/. Protection is not one
+treatment. It is a family: queuing versus refusing, page versus topic, fixed duration
+versus indefinite. The small verified evidence base already shows the treatments behave
+differently. Queuing suppresses visible harm cheaply. Refusing reshuffles and
+concentrates editors and helps only mature articles. Extended-confirmed restrictions are
+the most consequential and least measured, and they have made protection a question of
+distributive politics: who may speak on a contested topic. That is why the 2025 disputes
+were about incumbency and neutrality, not about vandalism.
+
+For causal inference, Wikipedia's protection system is a well-instrumented institution
+that has barely been used. Its thresholds, timestamps, admin dockets and staggered
+rollouts together supply RD, IV, staggered-adoption and relational-event designs that
+are rarely available at platform scale. The first credible expiry-RD or leniency-IV
+estimate would do more than settle an internal policy debate. It would give regulators a
+benchmark on what tenure-based, non-identity access control achieves against harm, at a
+time when identity verification is being written into law.
+
+*** Appendix A. To verify (excluded from the main text)
+:PROPERTIES:
+:CUSTOM_ID: claude-appendix-a.-to-verify-excluded-from-the-main-text
+:END:
+These items appeared in the research notes but could not be confirmed against a source,
+or conflict between sources. They are excluded from the analysis above. None is included
+in the =.bib= file.
+
+*Unconfirmed works or metadata*
+
+| Item                                                                                                            | Issue                                                                                                                                                                                                                                                                                                                                                                                                            |
+|-----------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Schindler, M. & Vrandečić, D. “Introducing New Features to Wikipedia: Case Studies for Web Science”             | ResearchGate PDF exists; venue (possibly IEEE Intelligent Systems, c. 2011), DOI and quantitative content not confirmed                                                                                                                                                                                                                                                                                          |
+| Keegan & Tan (2020), arXiv:2006.08899                                                                           | This pass's notes give the title “A Quantitative Portrait of Wikipedia's High-Tempo Collaborations during the 2020 Coronavirus Pandemic”, about 4,000 articles and 6,000+ editors, and report that the main pandemic article was semi-protected “first intermittently and then indefinitely”. The earlier review saw a different title, no authors, and 4,032 articles / 78,548 editors. Reconcile before citing |
+| “Kolbe” WMF analyses of German flagged revisions                                                                | Not found                                                                                                                                                                                                                                                                                                                                                                                                        |
+| English Pending Changes trial metrics (“Pending changes/Metrics/Preliminary Analysis”, Trial and Closure pages) | Pages exist; content not fetched. No peer-reviewed causal study of English Pending Changes found                                                                                                                                                                                                                                                                                                                 |
+| Kurek et al. (2025) full author list; Champion & Hill (2024) DOI; Suyehira & Spezzano (2016) pages and DOI      | Not retrieved (entries marked verified-partial in the .bib)                                                                                                                                                                                                                                                                                                                                                      |
+| Geiger & Halfaker (2013) quantitative results                                                                   | Existence, venue and DOI confirmed; findings not retrieved                                                                                                                                                                                                                                                                                                                                                       |
+| Keegan, Gergle & Contractor (2013), /American Behavioral Scientist/ 57(5)                                       | Verified, but does not analyse protection; omitted as not relevant                                                                                                                                                                                                                                                                                                                                               |
+| Wikimedia Research Newsletter / Signpost reviews (2015-08, 2023-10, 2025-03)                                    | Could not be fetched; may contain further items                                                                                                                                                                                                                                                                                                                                                                  |
+| Automoderator and Revert Risk model evaluations                                                                 | Not searched in depth; no peer-reviewed evaluation found                                                                                                                                                                                                                                                                                                                                                         |
+
+*Unconfirmed policy dates*
+
+| Item                                                                                                                                                                                                                                                                              | Issue                                                                     |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------|
+| Semi-protection switched on about 21 Dec 2005 with a 4-day threshold; 10-edit requirement added about 2008                                                                                                                                                                        | Background knowledge; policy page history not fetchable                   |
+| Pending changes trial end (c. 14 Aug 2010, informally extended to the Feb--Apr 2011 RfC); 2012 RfC close (Apr--May 2012); PC1 re-enabled 1 Dec 2012; PC2 not approved for general use (2016--17 RfC)                                                                              | Unverified                                                                |
+| Template protection and template-editor right (RfC c. Sep--Oct 2013)                                                                                                                                                                                                              | Unverified                                                                |
+| Extended-confirmed group created c. Apr 2016; ECP RfC closed c. Aug 2016; ACPERM permanent 2018; interface admin c. Aug 2018                                                                                                                                                      | Unverified                                                                |
+| Create protection replacing “protected titles” (MediaWiki 1.10, 2007); cascading protection c. 2007                                                                                                                                                                               | No source found                                                           |
+| 2019 RfC and any 2023--26 broadening of ECP (e.g., pre-emptive ECP of high-risk pages)                                                                                                                                                                                            | Not verified at all                                                       |
+| Nature of the Nov 2017 technical limitation on semi/ECP expiry transitions                                                                                                                                                                                                        | Rough guide mentions it; details not captured                             |
+| 500/30 origin: 2008 (tertiary articles) vs ARBPIA3 2015 (Rough guide); ARBPIA3 close c. Dec 2015; ARBPIA4 c. Dec 2019 (edit-request-only wording)                                                                                                                                 | Conflicting sources                                                       |
+| PIA5 close date (23 Jan 2025) and full remedies                                                                                                                                                                                                                                   | Only a pre-decision news report was read; Signpost 2025-02-07 not fetched |
+| Gamergate 500/30 exact date (late 2015 vs 2016); Armenia--Azerbaijan ECR (AA3 c. 2023 or general sanctions); Russo-Ukrainian war general sanctions (c. Feb--Mar 2022) and any conversion to a contentious topic; Kurds and Kurdistan (c. 2023); India--Pakistan ECR (c. May 2025) | Unverified                                                                |
+| Holocaust in Poland: ECR amendment c. 2018--19; case vote (13 Feb 2023, per the earlier review) vs opening (13 Mar 2023, per tertiary article); May 2023 outcome with ECR reaffirmed                                                                                              | Partly conflicting                                                        |
+| Contentious-topics procedure replacing discretionary sanctions (Dec 2022, effective c. Jan 2023)                                                                                                                                                                                  | Unverified                                                                |
+| FlaggedRevs deployment dates by edition (Russian c. Dec 2008; Polish c. 2008; Finnish, Hungarian, Arabic later)                                                                                                                                                                   | Unverified                                                                |
+| Portuguese Wikipedia ban on IP editing (c. Oct 2020); editions with different protection defaults                                                                                                                                                                                 | Not sourced                                                               |
+| Whether WMF formally declared FlaggedRevs unmaintained                                                                                                                                                                                                                            | Only indirect support                                                     |
+| Level of support in the 2009 flagged-revisions poll: about 60% (The Register, Jan 2009) vs about 80% (Flagged Revisions article, Aug 2009 announcement)                                                                                                                           | Possibly different polls; unresolved                                      |
+
+*Unconfirmed policy content and data infrastructure*
+
+| Item                                                                                                                                                                                                                                                                                                   | Issue                                                               |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------|
+| Pre-emptive protection generally disallowed except for high-risk templates, the Main Page and Today's Featured Article (cascade), user pages on request, and ECR areas                                                                                                                                 | WP:PP not fetchable                                                 |
+| Proportionate durations; indefinite protection for long-term abuse                                                                                                                                                                                                                                     | Unverified                                                          |
+| “The Wrong Version” essay (m:The Wrong Version): protection does not endorse the frozen version                                                                                                                                                                                                        | Not sourced                                                         |
+| BLP-specific use of semi-protection and pending changes; failed “flagged BLPs” proposals                                                                                                                                                                                                               | Unverified                                                          |
+| Featured Articles protected on promotion                                                                                                                                                                                                                                                               | Reported on the CDSC project page; not cross-checked against policy |
+| MediaWiki API/SQL specifics: =prop=info&inprop=protection=, =list=protectedtitles=, =list=logevents&letype=protect=, =list=allpages&apprtype=edit=; =logging= table with =log_type='protect'= (protect, modify, unprotect, move_prot), =page_restrictions=, =protected_titles=; Special:ProtectedPages | Standard documentation knowledge; mediawiki.org not fetchable       |
+| Time series of the number of protected pages on English Wikipedia (any figure such as “50,000+”)                                                                                                                                                                                                       | No source; do not use                                               |
+| Public Quarry datasets on protection                                                                                                                                                                                                                                                                   | Not identified                                                      |
+
+*Unconfirmed episodes and claims*
+
+| Item                                                                                                                                                                                                                                                                                                                                                                          | Issue                                        |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------|
+| 4chan raids; 2016 US election and Brexit protection; 2024 US election                                                                                                                                                                                                                                                                                                         | No fetched source                            |
+| Exact protection level of the 2020 main election article (“experienced editors” implies ECP)                                                                                                                                                                                                                                                                                  | Not stated in the WMF text                   |
+| Protection of individual Gamergate targets' biographies (e.g., Zoë Quinn, Anita Sarkeesian)                                                                                                                                                                                                                                                                                   | Not verified at page level                   |
+| Protection history of the 2025 India--Pakistan conflict articles                                                                                                                                                                                                                                                                                                              | No source                                    |
+| Protection of Israel--Palestine articles after 7 Oct 2023, beyond the ADL's general statement                                                                                                                                                                                                                                                                                 | No source                                    |
+| Final resolution of the “Gaza genocide” lock and subsequent lead changes                                                                                                                                                                                                                                                                                                      | Not verified                                 |
+| Claim that Wales personally locked the “Gaza genocide” page (Times of Israel headline)                                                                                                                                                                                                                                                                                        | Contradicted by the article body             |
+| Whether the WMF's DSA risk assessments name protection, ECP or contentious-topic regimes as mitigations                                                                                                                                                                                                                                                                       | SRAM PDFs not read                           |
+| 2025--26 Online Safety Act developments after the High Court ruling                                                                                                                                                                                                                                                                                                           | Not verified in this pass                    |
+| LLM-assisted accounts farming edit counts to pass tenure thresholds                                                                                                                                                                                                                                                                                                           | Speculative; no source                       |
+| Title-only coverage: Washington Post (6 Aug 2006), Techdirt (2006), Diff (8 Sep 2015) on Colbert; Signpost 2009-01-24; Fox News and Times West Virginian (2009); Slate (Mar 2022) on Ukraine; WMF appeal of Russian court order (13 Jun 2022); Deccan Herald/AFP (2020); CNN (20 Mar 2025); Digital Journal on Gamergate; Common Dreams and Raw Story on the Oversight letter | Seen as search titles only; content not read |
+
+*** References
+:PROPERTIES:
+:CUSTOM_ID: claude-references
+:END:

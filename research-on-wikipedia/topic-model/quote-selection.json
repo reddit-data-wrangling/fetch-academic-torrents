@@ -1,0 +1,425 @@
+{
+  "model_signature": "7dacf19b8338ec1e521e29879e68d2b4a7f62586594744608d1bf3ab56ecaaa8",
+  "selection_method": "Purposive, assistant-curated close reading of the final model. The selection prioritizes policy-relevant passages in high-weight threads, preserves nearby exchanges where they clarify disagreement, and adds explicitly labeled lower-ranked contrasts. Eight reading themes cover eleven topics (2, 6, 10, 13, 15, 21, 27, 34, 44, 45, 50). These themes organize interpretation; they are not additional fitted topics, a random sample, an exhaustive review, or validated qualitative codes. Topic relevance was assessed through top/distinctive words and archived thread content, not prevalence alone.",
+  "sections": [
+    {
+      "title": "Safeguarding and its limits",
+      "topics": [
+        50,
+        15
+      ],
+      "purpose": "Contain vandalism, claim integrity, and recognize circumvention.",
+      "interpretation": "These passages describe protection as a response to disruption. The third complicates the safeguard account: an eligibility threshold is described as something a vandal can acquire. The archive establishes that these claims were made, not that every reported incident happened as described.",
+      "passages": [
+        {
+          "id": "Q01",
+          "fullname": "t1_mc8k2s4",
+          "field": "body",
+          "field_sha256": "a0d0de61e0a4c86a9445dc772c49500c4cf4da39e89268470043409444568315",
+          "start": 25,
+          "end": 244,
+          "quote_sha256": "56e5920787ae0dd0d4b2618e7d6d8f51f259b7551c114768c58c0b38e239cf02",
+          "role": "Locking as a response to repeated repair",
+          "context": "A reply in the thread “They protected it” explains why repeated vandalism can lead to a lock.",
+          "rationale": "A direct mechanism account in the sixth-ranked T50 thread: repair work precedes restriction."
+        },
+        {
+          "id": "Q02",
+          "fullname": "t1_ngyqn40",
+          "field": "body",
+          "field_sha256": "ee473e4cc2c0db43a843eb55ff3eeae1be6db62e77af29aa8d0277295307e980",
+          "start": 206,
+          "end": 303,
+          "quote_sha256": "4d56b77d5130b781dfd002ed6d51b0d3741463aa7783697d464cbad90b09e42e",
+          "role": "Locking as evidence of institutional integrity",
+          "context": "A later reply in an image-vandalism thread defends Wikipedia against blame for a vandal’s changes.",
+          "rationale": "An illustrative T15 contrast (rank 24), selected for its unusually explicit legitimacy claim rather than a top-ranked topic weight."
+        },
+        {
+          "id": "Q03",
+          "fullname": "t1_n7mfxuw",
+          "field": "body",
+          "field_sha256": "d373c3ed6652f5203f6bdabfdc99eaa0df1f74fac6db8b49c6e31103253a7c35",
+          "start": 0,
+          "end": 134,
+          "quote_sha256": "d373c3ed6652f5203f6bdabfdc99eaa0df1f74fac6db8b49c6e31103253a7c35",
+          "role": "Eligibility can be acquired by a disruptive editor",
+          "context": "A commenter explains a reported vandalism incident on the US Senate page.",
+          "rationale": "A negative case within the highest-ranked T50 thread: account eligibility is distinguished from good intentions. The reported edit count and timing are unverified."
+        }
+      ]
+    },
+    {
+      "title": "Conditional eligibility and newcomer uncertainty",
+      "topics": [
+        2
+      ],
+      "purpose": "Separate general editing access from restricted-page eligibility.",
+      "interpretation": "Protection is encountered as an eligibility puzzle: users can edit some pages but not others, or mistake a page-specific threshold for a universal waiting period. These accounts suggest studying perceived access and procedural knowledge alongside formal permissions.",
+      "passages": [
+        {
+          "id": "Q04",
+          "fullname": "t3_mtya5p",
+          "field": "selftext",
+          "field_sha256": "d352c4ddac97dbae9ea9f9a8ca5141bcc99b9d5314e676c10efeda1179c0f997",
+          "start": 0,
+          "end": 271,
+          "quote_sha256": "d352c4ddac97dbae9ea9f9a8ca5141bcc99b9d5314e676c10efeda1179c0f997",
+          "role": "A would-be contributor asks what qualifies them",
+          "context": "The initiating post concerns a wrestler’s biography with a citation-needed marker.",
+          "rationale": "The second-ranked T2 thread connects a desired contribution directly to uncertainty about account age and edit counts."
+        },
+        {
+          "id": "Q05",
+          "fullname": "t1_gv2miin",
+          "field": "body",
+          "field_sha256": "fc1364eef5547f98eb7affd258df61af5da66a278a1b16a7dfc2f72c848c4ac4",
+          "start": 0,
+          "end": 223,
+          "quote_sha256": "cf216fa1d1ab2ab2773e819a4ffaf97efabd59844844217292b6b74453fd935b",
+          "role": "A respondent links eligibility to vandalism risk",
+          "context": "Direct reply to the preceding question; the rest of the comment lists protection levels.",
+          "rationale": "Preserves the explanation’s connection between restrictions and disruption without treating its historical tier descriptions as current policy."
+        },
+        {
+          "id": "Q06",
+          "fullname": "t1_lwv4796",
+          "field": "body",
+          "field_sha256": "58b56e023a0b52b0b8603a9aa4b1e9939519bf005672a2e4b1b16f3ab9e69c17",
+          "start": 0,
+          "end": 312,
+          "quote_sha256": "3d8fdf492cf5d3a2c81ba7ec8bc893f4a7271130fc5b0abda40ec3e7ad357b92",
+          "role": "Correcting a general misunderstanding of the waiting period",
+          "context": "In a separate thread, a new contributor facing a homework deadline believes a four-day wait prevents editing.",
+          "rationale": "The third-ranked T2 thread shows a practical correction and another contribution route. The quoted thresholds are the respondent’s historical account."
+        }
+      ]
+    },
+    {
+      "title": "Protection levels and exceptional rules",
+      "topics": [
+        13,
+        45
+      ],
+      "purpose": "Distinguish openness, review, and discretionary restrictions.",
+      "interpretation": "The Romania exchange differentiates open editing from systematic review. A separate contentious-topics explanation concerns special administrative powers. Pending changes, page protection, and restrictions on individual editors should be coded separately even when participants discuss them together.",
+      "passages": [
+        {
+          "id": "Q07",
+          "fullname": "t1_kt0ch4j",
+          "field": "body",
+          "field_sha256": "d17d39bfa2a81e30b7f584caa7119f6f86a1ebe1d6b7b178bdb127475e65ce1c",
+          "start": 0,
+          "end": 47,
+          "quote_sha256": "d17d39bfa2a81e30b7f584caa7119f6f86a1ebe1d6b7b178bdb127475e65ce1c",
+          "role": "Openness is described as the default",
+          "context": "A direct reply to “Why is the wikipedia page for Romania unprotected?”",
+          "rationale": "A concise baseline in the highest-ranked T13 thread."
+        },
+        {
+          "id": "Q08",
+          "fullname": "t1_kt0db15",
+          "field": "body",
+          "field_sha256": "3a4544eb73981fb76c1e4998a61b7fb830af1b44a0b1e14e11d4b7348681636d",
+          "start": 0,
+          "end": 56,
+          "quote_sha256": "3a4544eb73981fb76c1e4998a61b7fb830af1b44a0b1e14e11d4b7348681636d",
+          "role": "The user asks whether openness implies unreviewed changes",
+          "context": "Direct reply to the preceding default-protection explanation.",
+          "rationale": "Retains the intervening question, so the next explanation is read as an exchange rather than an isolated policy claim."
+        },
+        {
+          "id": "Q09",
+          "fullname": "t1_kt0h4gf",
+          "field": "body",
+          "field_sha256": "e76418345579a2fa37e59cae2a54257979daa632ebda2170986b9a3b1d684bb2",
+          "start": 0,
+          "end": 453,
+          "quote_sha256": "e76418345579a2fa37e59cae2a54257979daa632ebda2170986b9a3b1d684bb2",
+          "role": "A respondent distinguishes routine monitoring from pending changes",
+          "context": "Direct reply to the preceding question about review.",
+          "rationale": "Shows multiple oversight mechanisms and preserves the respondent’s “in theory” qualification."
+        },
+        {
+          "id": "Q10",
+          "fullname": "t1_jr5zu49",
+          "field": "body",
+          "field_sha256": "6b507a4912f6930ebf46b6fbf2fa2e7024e0650891f51df7ef4a0f04863d4efb",
+          "start": 233,
+          "end": 490,
+          "quote_sha256": "bf862dc5597385a643c7e3e14505cb30623357a015fb389b016c4ab9eaddc240",
+          "role": "Special rules for contentious topics",
+          "context": "An explanatory comment accompanies a posted list of designated contentious topics.",
+          "rationale": "The highest-ranked T45 thread supplies an explicit account of administrative discretion, adjacent to but broader than page protection."
+        }
+      ]
+    },
+    {
+      "title": "Redirected participation through requests and talk pages",
+      "topics": [
+        34
+      ],
+      "purpose": "Trace attempted correction, referral, and procedural learning.",
+      "interpretation": "The first three passages form a request–referral–acknowledgment sequence. They show a contribution being redirected from editing to discussion, including an explicit statement that the alternative was previously unknown. A second thread explains the extra specificity and sourcing work expected of a request; these exchanges do not establish whether every proposed edit was eventually made.",
+      "passages": [
+        {
+          "id": "Q11",
+          "fullname": "t3_13vmn35",
+          "field": "selftext",
+          "field_sha256": "376a55bed994e2710793d8f1f4fe8b7085cd26895330ad6be112abbf0ec472fa",
+          "start": 172,
+          "end": 220,
+          "quote_sha256": "9912ed4023f1c6c9b01f2b35ed45de1e7afc294bcac78f242ffdf27cc9fb123e",
+          "role": "A small correction becomes a request for another editor",
+          "context": "The post identifies grammatical errors in a protected Spider-Man article.",
+          "rationale": "The second-ranked T34 thread gives a clear instance of a blocked direct contribution."
+        },
+        {
+          "id": "Q12",
+          "fullname": "t1_jm79ea4",
+          "field": "body",
+          "field_sha256": "ccbee94a25d15dc8e48e92e09c53f84929b675733de1cce12dbe396d77e424b4",
+          "start": 0,
+          "end": 81,
+          "quote_sha256": "ccbee94a25d15dc8e48e92e09c53f84929b675733de1cce12dbe396d77e424b4",
+          "role": "A respondent points to the talk page",
+          "context": "Direct reply to the preceding request.",
+          "rationale": "Identifies the proposed channel through which the restricted contribution could proceed."
+        },
+        {
+          "id": "Q13",
+          "fullname": "t1_jm8gmg7",
+          "field": "body",
+          "field_sha256": "b4787993dfbe9e1ab383fb4d07dbe40afe1fc4592d4f638671960de937cbcb15",
+          "start": 0,
+          "end": 73,
+          "quote_sha256": "b4787993dfbe9e1ab383fb4d07dbe40afe1fc4592d4f638671960de937cbcb15",
+          "role": "The requester reports learning about that route",
+          "context": "Direct reply to the preceding talk-page recommendation.",
+          "rationale": "Retains the observable acknowledgment of unfamiliarity; it is not evidence of a completed edit."
+        },
+        {
+          "id": "Q14",
+          "fullname": "t1_inbusmb",
+          "field": "body",
+          "field_sha256": "964407156ab285b4586198222ee208b21a6ea881c0c07477c325ae7051bea92b",
+          "start": 0,
+          "end": 259,
+          "quote_sha256": "f55077ccdaaa4b2870cdcddcf76741516e5770189db309705b8aa76a2cb24728",
+          "role": "An edit request requires precision and supporting sources",
+          "context": "In “How can I get a protected Wikipedia page to be edited?”, a respondent describes how to submit a request.",
+          "rationale": "The third-ranked T34 thread makes the procedural work of indirect participation explicit."
+        }
+      ]
+    },
+    {
+      "title": "Contested authority and attempts to obtain a lock",
+      "topics": [
+        6,
+        10
+      ],
+      "purpose": "Compare perceived favoritism, consensus enforcement, and attempted purchase.",
+      "interpretation": "One thread disputes whether administrative intervention entrenches an established position or creates room for consensus. A separate reward offer treats a lock as a resource that might be procured; the reply challenges that premise. The offer does not establish that anyone accepted payment or that any article was actually locked.",
+      "passages": [
+        {
+          "id": "Q15",
+          "fullname": "t3_6x1g3q",
+          "field": "selftext",
+          "field_sha256": "125f11d3136965b70d17d359f8b6b0ff74295609bfa0851a6c9a935d98ca9e64",
+          "start": 0,
+          "end": 207,
+          "quote_sha256": "4de607262299d289141bb2ae88b16cc1da0815b032369ae00a2dfdab0a86b97b",
+          "role": "An initiating post alleges protection of the status quo",
+          "context": "The wider post describes content disputes, edit wars, and allegedly sympathetic administrators.",
+          "rationale": "The highest-ranked T6 thread provides a critical account while preserving its acknowledgment of administrators’ possible rationale. Account blocks and page locks remain distinct mechanisms."
+        },
+        {
+          "id": "Q16",
+          "fullname": "t1_dmd9dff",
+          "field": "body",
+          "field_sha256": "ed10b0df8f06d6d3dce9071e512618d7399b06db2228b86e640a88578bcb3e32",
+          "start": 1459,
+          "end": 1789,
+          "quote_sha256": "7e06a85a396225e947376618c89d3dc9bbd86a9e9d98a81a4348c54b77c73b59",
+          "role": "A later response presents locking as a pause for consensus",
+          "context": "This is a later reply in the same disagreement, not a direct reply to the selected opening passage.",
+          "rationale": "Preserves a competing interpretation within the same high-weight thread without resolving the dispute in either speaker’s favor."
+        },
+        {
+          "id": "Q17",
+          "fullname": "t3_8g30p3",
+          "field": "title",
+          "field_sha256": "e3dd8c2845b482ad51757d767ee4b66464c689c6f1608f650be2327bfc6ce66f",
+          "start": 0,
+          "end": 90,
+          "quote_sha256": "e3dd8c2845b482ad51757d767ee4b66464c689c6f1608f650be2327bfc6ce66f",
+          "role": "An offer treats protection as something that can be purchased",
+          "context": "Only the submission title is retained as evidence here; its body is marked removed in the archive.",
+          "rationale": "The highest-ranked T10 thread gives a stark instrumental meaning of a lock. The title is an offer, not proof of a transaction."
+        },
+        {
+          "id": "Q18",
+          "fullname": "t1_dy8l4em",
+          "field": "body",
+          "field_sha256": "ee66c7b2a19c94f9afe842a6f2592cf051334376cc2d8f63f03de66b74a70a64",
+          "start": 0,
+          "end": 89,
+          "quote_sha256": "9cf649a4a72da6589ca9b8da8430b8c6662078a9fb37abe226f06081699d696a",
+          "role": "A response rejects the offer and invokes discussion",
+          "context": "A response in the reward-offer thread.",
+          "rationale": "Keeps the community challenge adjacent to the offer, avoiding presentation of procurement as an accepted practice."
+        }
+      ]
+    },
+    {
+      "title": "Accuracy, correction, and the legitimacy of a protected version",
+      "topics": [
+        44
+      ],
+      "purpose": "Distinguish perceived concealment from disputes about sources and classification.",
+      "interpretation": "These cases show why a protected version’s meaning cannot be inferred from a lock alone. One reply says contested material was relocated within an article. Another thread disputes whether an institutional title is a factual classification or an endorsement. The second case is a deliberately lower-ranked contrast, not a statistically central exemplar of T44.",
+      "passages": [
+        {
+          "id": "Q19",
+          "fullname": "t3_jf3yiy",
+          "field": "title",
+          "field_sha256": "5826a21ba5131fc5308b09313826202c00b3c01bd2c7d20333525d6abd5e2d31",
+          "start": 0,
+          "end": 53,
+          "quote_sha256": "5826a21ba5131fc5308b09313826202c00b3c01bd2c7d20333525d6abd5e2d31",
+          "role": "A question links alteration with locking",
+          "context": "The retained submission title asks about Ellen DeGeneres’ article; the archived body is marked deleted.",
+          "rationale": "The fourth-ranked T44 thread explicitly links a change in content to protection, but the unavailable body limits interpretation."
+        },
+        {
+          "id": "Q20",
+          "fullname": "t1_g9i334t",
+          "field": "body",
+          "field_sha256": "1bde667a56b986db3a0b5c13394adc3a02adf397117faff1bc0bb8ea016a3b06",
+          "start": 0,
+          "end": 333,
+          "quote_sha256": "1bde667a56b986db3a0b5c13394adc3a02adf397117faff1bc0bb8ea016a3b06",
+          "role": "A response says the contested information remains",
+          "context": "A response to the preceding question explains where controversy-related content can be found.",
+          "rationale": "Preserves the respondent’s “I assume” qualification and the distinction between relocation and removal."
+        },
+        {
+          "id": "Q21",
+          "fullname": "t3_5161x2",
+          "field": "selftext",
+          "field_sha256": "8a8c3dd84f4ac414e956e48dce25ece8391a6e29951108c9a7cd5faef6f3c14f",
+          "start": 356,
+          "end": 479,
+          "quote_sha256": "a956b10ddd7abf14aa8af00ffa46edff7fe4bd2a35ec8299a13a6c620b36a578",
+          "role": "An initiating post characterizes protection as blocking correction",
+          "context": "The post objects to the description of Mother Teresa as a saint.",
+          "rationale": "An illustrative contrast at T44 rank 138, selected for its explicit opposition between preventing vandalism and preventing correction. This is the poster’s allegation."
+        },
+        {
+          "id": "Q22",
+          "fullname": "t1_d79kgsu",
+          "field": "body",
+          "field_sha256": "ea8f2109d165441a9d601ebce1b04df362089d74f0e9622c9715ec90b9a1befa",
+          "start": 0,
+          "end": 157,
+          "quote_sha256": "77cda6c92397f9a6087b4d7c155a93a1cd14d95df2e980bd02537b84cb0df46d",
+          "role": "A response separates documented status from moral approval",
+          "context": "Direct response in the same Mother Teresa thread.",
+          "rationale": "Pairs the critical claim with the competing sourcing rationale; neither is treated as a verified finding about protection decisions."
+        }
+      ]
+    },
+    {
+      "title": "Template protection and the reach of disruption",
+      "topics": [
+        21
+      ],
+      "purpose": "Connect protection thresholds to shared infrastructure.",
+      "interpretation": "A template discussion moves from a reported large downstream impact to competing proposals for assigning protection. The nested exchange is useful for studying the unit being governed: a reusable template can affect many pages. Counts and proposed remedies are historical participant claims, not verified implementation facts.",
+      "passages": [
+        {
+          "id": "Q23",
+          "fullname": "t1_h96b99t",
+          "field": "body",
+          "field_sha256": "98f0dfb5980ea8cd7426ffee3a41328cc7fd775d1d7cf72af34b343a132d9aec",
+          "start": 0,
+          "end": 95,
+          "quote_sha256": "98f0dfb5980ea8cd7426ffee3a41328cc7fd775d1d7cf72af34b343a132d9aec",
+          "role": "A shared template expands the possible impact of one edit",
+          "context": "A comment discusses a template involved in a reported vandalism incident.",
+          "rationale": "The second-ranked T21 thread connects access permissions to the scale of downstream exposure."
+        },
+        {
+          "id": "Q24",
+          "fullname": "t1_h97zor8",
+          "field": "body",
+          "field_sha256": "0326c8a780c6ed912e057ae02abeed8e8d565db8cbd1db9452d65cb82d51afb6",
+          "start": 192,
+          "end": 441,
+          "quote_sha256": "8e6534e3d75de454d3a60fc14b93d65ee9e62b0d55df39b4a3792c8fbfc89478",
+          "role": "A respondent proposes inheriting page protection",
+          "context": "Direct reply to the preceding account; this passage is the proposal’s second paragraph.",
+          "rationale": "Retains both the proposed safeguard and its acknowledged inconvenience."
+        },
+        {
+          "id": "Q25",
+          "fullname": "t1_h9ahwta",
+          "field": "body",
+          "field_sha256": "21eac10b5f9a3bba647ebbea5ff7ae6b4d8a4aa01a49f82d667ba95b9a2cdce9",
+          "start": 193,
+          "end": 461,
+          "quote_sha256": "55a5df8fba096525d6555f06978d02020a3110eafe4ee4ae6b5bcf9cc173c93f",
+          "role": "A further reply argues inheritance could weaken protection",
+          "context": "Direct reply to the preceding protection-inheritance proposal.",
+          "rationale": "Shows disagreement about how a safeguard should work, rather than treating the proposal as a consensus or a deployed rule."
+        }
+      ]
+    },
+    {
+      "title": "Move protection, edit protection, and changing states",
+      "topics": [
+        27
+      ],
+      "purpose": "Keep protected actions and observation times distinct.",
+      "interpretation": "These three nested replies debate what happened to a page about Slovenian Wikipedia. They show both action-specific protection and a possible change between observations. The initial attribution to administrative error is explicitly speculative. This T27 thread is an illustrative case at rank 12, chosen for policy clarity over higher-ranked generic permission requests.",
+      "passages": [
+        {
+          "id": "Q26",
+          "fullname": "t1_l3idh09",
+          "field": "body",
+          "field_sha256": "01428f5c963a6f8a242d0f2580af2573dff37193302f6148f8c34e3b6c89a33a",
+          "start": 0,
+          "end": 122,
+          "quote_sha256": "01428f5c963a6f8a242d0f2580af2573dff37193302f6148f8c34e3b6c89a33a",
+          "role": "An observer speculates about an accidental restriction",
+          "context": "A reply to a question about protection on the Slovenian Wikipedia article.",
+          "rationale": "Preserves “seems” and “probably”: this is an inference, not demonstrated administrative error."
+        },
+        {
+          "id": "Q27",
+          "fullname": "t1_l3lgtll",
+          "field": "body",
+          "field_sha256": "42edcf339e4d5ba5010efe0ce378d0d0e818261735eac8223c4c4ac0e1febe2c",
+          "start": 0,
+          "end": 70,
+          "quote_sha256": "42edcf339e4d5ba5010efe0ce378d0d0e818261735eac8223c4c4ac0e1febe2c",
+          "role": "A reply distinguishes moving from editing",
+          "context": "Direct reply to the preceding comment.",
+          "rationale": "Makes the protected action itself the object of disagreement."
+        },
+        {
+          "id": "Q28",
+          "fullname": "t1_l3lmhgm",
+          "field": "body",
+          "field_sha256": "c4cda7f552416c2ed97db07d81773da66a3e818989bf6833542b8dff40a9e138",
+          "start": 0,
+          "end": 130,
+          "quote_sha256": "c4cda7f552416c2ed97db07d81773da66a3e818989bf6833542b8dff40a9e138",
+          "role": "Another reply attributes the discrepancy to a state change",
+          "context": "Direct reply to the preceding distinction, posted later.",
+          "rationale": "Shows why action type and observation time should be recorded separately when interpreting a lock."
+        }
+      ]
+    }
+  ]
+}

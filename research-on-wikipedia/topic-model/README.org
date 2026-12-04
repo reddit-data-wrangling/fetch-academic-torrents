@@ -1,0 +1,163 @@
+#+title: Wikipedia protection-policy topic modeling
+#+startup: content
+
+* Purpose
+
+See [[file:FINDINGS.org][the completed 30 September 2026 analysis]] for the selected model,
+coverage, provisional meanings, and limitations; the full local topic report is
+[[file:../../data/derived/wikipedia-protection/lda/report.org][data/derived/wikipedia-protection/lda/report.org]].
+For close reading, use the [[file:../../data/derived/wikipedia-protection/lda/representative-excerpts.org][28 verified passages from 15 threads]],
+organized into eight themes covering eleven protection-related topics.
+
+This exploratory analysis supports [[file:../main.org][the study canvas]]: how participation
+constraints intended to reduce digital harm affect collaborative participation.
+It maps meanings associated with Wikipedia page protection in Reddit discussion.
+It does not estimate protection's causal effects or turn Reddit claims into policy facts.
+The [[file:../page-protection-assessments.org][protection assessments]] motivate reading questions about safeguards,
+newcomer exclusion, concentrated editing authority, and alternatives such as edit requests.
+These questions are not imposed as supervised labels or required topic content.
+
+* Run from the repository root
+
+Requires Python 3.11+ and Julia 1.12 (the committed manifest was resolved on 1.12.6).
+
+#+begin_src bash
+python -m venv research-on-wikipedia/topic-model/.venv
+research-on-wikipedia/topic-model/.venv/bin/python -m pip install -r research-on-wikipedia/topic-model/requirements.txt
+julia --project=research-on-wikipedia/topic-model -e 'using Pkg; Pkg.instantiate()'
+bash research-on-wikipedia/topic-model/run.sh
+#+end_src
+
+The source defaults to the Wikipedia collection manifest: MongoDB localhost:27017,
+database =reddit=. Set =MONGO_URI= to override the endpoint; =retrieve.py --db= overrides
+the database. The scripts issue reads only; they neither load data nor create MongoDB indexes.
+The existing instance configuration is =~/mongoConfigs/_1.conf=; it must be running first.
+
+The default output is =data/derived/wikipedia-protection/=, ignored by Git.
+Pass a fresh output directory to =run.sh= for a separate analysis. Retrieval refuses
+to overwrite a previous run. To resume modeling after interruption:
+
+#+begin_src bash
+julia --project=research-on-wikipedia/topic-model -t 8 research-on-wikipedia/topic-model/fit.jl data/derived/wikipedia-protection
+julia --project=research-on-wikipedia/topic-model research-on-wikipedia/topic-model/diagnose.jl data/derived/wikipedia-protection/lda
+research-on-wikipedia/topic-model/.venv/bin/python research-on-wikipedia/topic-model/report.py data/derived/wikipedia-protection
+#+end_src
+
+=fit.jl= accepts optional second and third arguments for model-output directory and
+configuration file. Checkpoints are reused only when corpus, protocol, model code,
+Julia version, package manifest, and thread count match. Keep the Julia thread count
+fixed to reproduce Gibbs chains. The final refit is recomputed on resume.
+
+* Corpus and discussion sampling
+
+- Scope: all available dates in the 16 reviewed communities in
+  =collections/wikipedia/targets.txt=; actual stored spelling is resolved from MongoDB.
+  Inventory records per-community counts, matching counts, and timestamp bounds.
+- Retrieval: explicit protection tiers, policy shortcuts, protection/locking near
+  page or editing terms, eligibility thresholds, and descriptions of editing barriers.
+  Outside core Wikipedia communities, a record must also mention Wikipedia/Wikimedia.
+  Editing-access matches additionally require protection, locking, or eligibility
+  evidence. Fandom/Wikia links without Wikipedia context are excluded. These checks
+  were tightened after inspecting the initial candidate sample, before selecting models;
+  the initial broader export is retained at =data/derived/wikipedia-protection-broad-candidates/=.
+  A second reading check removed unrelated URL slugs, achievement jokes, and Library-only
+  edit thresholds. The intermediate export remains in =data/derived/wikipedia-protection-retrieval-review/=.
+  These revisions used textual relevance checks, not comparative model fit.
+  Generic harm, censorship, and gatekeeping words alone do not qualify a record.
+- Unit: one Reddit thread. If its post matches, model its post and available comments.
+  If only comments match, model the post, matching comments, and their immediate parents.
+  All available comments in a retrieved thread are retained separately for contextual reading.
+- Inclusion: use *all* matching threads, as requested; there is no numerical sample cap.
+  Exclude fewer-than-20-token documents, then documents with fewer than ten tokens in
+  the training vocabulary. Every exclusion is recorded. Missing posts are flagged.
+- Cleaning: strip removed/deleted placeholders, common bot records, URLs, handles,
+  emails, and quoted blocks; remove a checked-in stoplist and join a small explicit
+  set of policy phrases. No stemming, automatic translation, or language classification.
+- Reading sample: up to 20 matched threads per subreddit and a uniform reservoir of
+  100 nonmatching records, both seeded. These review samples do not limit model fitting.
+  Candidate relevance remains provisional until reviewed; the negative sample does
+  not establish thread-level recall. Full data and review files remain local.
+
+* Statistical selection protocol
+
+[[file:config.toml][config.toml]] fixes the following choices before the comparison:
+
+1. Group crossposts, exact token-identical threads, and identical normalized titles
+   containing at least ten words, then partition groups randomly
+   into approximately 70% training, 15% validation, and 15% test. Group sizes mean
+   document proportions can differ. Save every assignment.
+   Title grouping was added after an evaluation audit found two repeated-post families
+   with different replies crossing train/test; the earlier fit is retained in =lda-initial-split/=.
+2. Learn the vocabulary from training threads only: document frequency at least five
+   and at most 85%. Project validation/test onto that vocabulary; report lost tokens.
+3. Fit [[https://simonesantoni.github.io/TopicModeling.jl/dev/][TopicModeling.jl]] collapsed-Gibbs LDA with K = 5, 10, ..., 50,
+   three fixed seeds each, 1,000 sweeps, 200 burn-in, alpha initially 0.1 with
+   optimization, eta 0.01, and 20 posterior samples ten sweeps apart.
+4. Score every fit on identical validation threads and five identical token splits
+   using the package's =heldout_perplexity= document-completion estimator.
+   Infer proportions from half a held-out thread and predict its remaining tokens.
+5. Select K minimizing exp(-mean validation log likelihood per token across fit seeds
+   and token splits). Within that K, retain the seed with best mean validation fit.
+   Report seed variability, NPMI coherence, and topic diversity as diagnostics.
+6. Evaluate the chosen training model once on untouched test threads with five fixed
+   token splits. Then refit the chosen K/seed on all eligible threads using the frozen
+   vocabulary. Keep both models; do not attribute the test score to the final refit.
+
+Statistical fit need not yield the clearest conceptual taxonomy. Inspect traces,
+seed variation, top words, distinctive words, and contrasting threads before labeling
+topics. Exact duplicate grouping cannot prevent every form of near-duplicate leakage.
+Long threads contribute more tokens to fit, although reported mean topic shares weight
+threads equally. Word counts do not identify negation scope, irony, or stance.
+The matched archive is not representative of Wikipedia editors.
+
+* Artifacts
+
+- =inventory.json=, =retrieval.json=: coverage, rules, dates, exclusions, and hashes.
+- =matches.jsonl=, =threads.jsonl=, =retrieval.sqlite=: retrieval evidence and full context.
+- =documents.jsonl=, =excluded.jsonl=: tokenized modeling corpus and short-thread exclusions.
+- =positive-review.jsonl=, =negative-review.jsonl=: reproducible relevance checks.
+- =lda/selection.json=, =runs.json=, =split-membership.json=: statistical audit trail.
+- =lda/diagnostics.json=: selected-K topic matching across seeds and trace sensitivity.
+- =lda/selected-training-model.jls= and =final-model.jls=: retained Julia models.
+- =lda/topic-word.json=, =document-topics.jsonl=, =topics.json=: portable model outputs.
+- =lda/report.org=, =model-comparison.csv=, =model-comparison.png/svg=: study report and figures.
+- =interpretation.json=: provisional topic labels, bound to the exact model signature
+  so they cannot silently transfer to a different fit.
+- =quote-selection.json=: curated source identifiers, exact spans, hashes, and rationales.
+- =lda/representative-excerpts.org/json=: verbatim passages, context, direct source links,
+  dates, parent identifiers (JSON), and thread-level topic weights/ranks.
+
+The package is pinned to commit =0350e021b3997f3483d479eab9d1d93ea7dcb4db= in
+=Manifest.toml=. Deserialize models using the same environment; portable JSON matrices
+are also supplied. Retrieval is a sequential read, not a transactionally frozen MongoDB snapshot.
+
+* Representative passages
+
+The excerpt anthology prioritizes high-weight threads with explicit policy content,
+preserves exchanges that show disagreement or procedural learning, and labels three
+lower-ranked illustrative cases. It is a purposive reading selection, not a random
+sample or an estimate of how common a view is. The model still uses all eligible threads.
+
+Regenerate the anthology from the retained archive without MongoDB or model refitting:
+
+#+begin_src bash
+python research-on-wikipedia/topic-model/export_quotes.py data/derived/wikipedia-protection
+#+end_src
+
+The exporter checks the model signature, source-field hashes, character offsets, and
+quote hashes before writing. Each passage is a contiguous source span with original
+spelling and markup. Topic weights describe threads, not individual quotations.
+Selections and interpretation remain provisional; historical policy descriptions
+and allegations are participants' accounts. Raw excerpts stay in Git-ignored =data/=.
+
+* Verification
+
+#+begin_src bash
+python -m unittest discover -s tests -v
+julia --project=research-on-wikipedia/topic-model -t 2 research-on-wikipedia/topic-model/test_fit.jl
+#+end_src
+
+Python checks retrieval specificity, context, cleaning, and reproducible review sampling.
+Julia checks grouping, vocabulary isolation, and a synthetic end-to-end LDA comparison,
+selection, test scoring, serialization, refit, and changed-input checkpoint rejection.
+Synthetic fixtures are test evidence only, never empirical findings.
